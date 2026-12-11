@@ -13,8 +13,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000663.919219,
-    "msg": "2884 guide channels, 24174 upcoming shows",
+    "time": 1797004062.8974946,
+    "msg": "2884 guide channels, 21765 upcoming shows",
     "until": 1797055648
    }
   },
@@ -31,8 +31,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000666.0522826,
-    "msg": "266 guide channels, 18009 upcoming shows",
+    "time": 1797004064.581106,
+    "msg": "266 guide channels, 17700 upcoming shows",
     "until": 1797325200
    }
   },
@@ -49,8 +49,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000666.8836374,
-    "msg": "178 guide channels, 9315 upcoming shows",
+    "time": 1797004065.2056441,
+    "msg": "178 guide channels, 9148 upcoming shows",
     "until": 1797231600
    }
   },
@@ -67,8 +67,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000668.4311147,
-    "msg": "144 guide channels, 11435 upcoming shows",
+    "time": 1797004066.4586039,
+    "msg": "144 guide channels, 11222 upcoming shows",
     "until": 1797248700
    }
   },
@@ -85,8 +85,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000672.278132,
-    "msg": "345 guide channels, 40420 upcoming shows",
+    "time": 1797004069.429114,
+    "msg": "345 guide channels, 40078 upcoming shows",
     "until": 1797472800
    }
   },
@@ -103,8 +103,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000674.296744,
-    "msg": "254 guide channels, 15446 upcoming shows",
+    "time": 1797004071.0240605,
+    "msg": "254 guide channels, 15095 upcoming shows",
     "until": 1797224400
    }
   },
@@ -121,8 +121,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000681.0859876,
-    "msg": "601 guide channels, 47365 upcoming shows",
+    "time": 1797004076.4228728,
+    "msg": "601 guide channels, 46583 upcoming shows",
     "until": 1797253200
    }
   },
@@ -139,8 +139,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000687.416126,
-    "msg": "751 guide channels, 55239 upcoming shows",
+    "time": 1797004081.438539,
+    "msg": "751 guide channels, 54426 upcoming shows",
     "until": 1797248700
    }
   },
@@ -157,8 +157,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000688.114629,
-    "msg": "138 guide channels, 7072 upcoming shows",
+    "time": 1797004081.9648726,
+    "msg": "138 guide channels, 6950 upcoming shows",
     "until": 1797220800
    }
   },
@@ -175,8 +175,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000688.933799,
-    "msg": "94 guide channels, 8297 upcoming shows",
+    "time": 1797004082.5856667,
+    "msg": "94 guide channels, 8156 upcoming shows",
     "until": 1797220800
    }
   },
@@ -193,8 +193,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000695.8415184,
-    "msg": "1096 guide channels, 61060 upcoming shows",
+    "time": 1797004087.9705153,
+    "msg": "1096 guide channels, 59963 upcoming shows",
     "until": 1797321600
    }
   },
@@ -211,8 +211,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000696.9466767,
-    "msg": "217 guide channels, 11962 upcoming shows",
+    "time": 1797004088.8605933,
+    "msg": "217 guide channels, 11840 upcoming shows",
     "until": 1797332400
    }
   },
@@ -229,8 +229,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000697.8292432,
-    "msg": "166 guide channels, 9628 upcoming shows",
+    "time": 1797004089.533372,
+    "msg": "166 guide channels, 9462 upcoming shows",
     "until": 0
    }
   },
@@ -247,8 +247,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000698.6213863,
-    "msg": "110 guide channels, 8885 upcoming shows",
+    "time": 1797004090.1654422,
+    "msg": "110 guide channels, 8772 upcoming shows",
     "until": 1797289200
    }
   },
@@ -265,8 +265,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000700.6800795,
-    "msg": "323 guide channels, 18453 upcoming shows",
+    "time": 1797004091.85107,
+    "msg": "323 guide channels, 18214 upcoming shows",
     "until": 1797304800
    }
   },
@@ -283,8 +283,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000701.7413774,
-    "msg": "143 guide channels, 12163 upcoming shows",
+    "time": 1797004092.6864607,
+    "msg": "143 guide channels, 12008 upcoming shows",
     "until": 1797284700
    }
   },
@@ -301,8 +301,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000703.5326955,
-    "msg": "213 guide channels, 15176 upcoming shows",
+    "time": 1797004094.150314,
+    "msg": "213 guide channels, 14872 upcoming shows",
     "until": 1797224280
    }
   },
@@ -319,8 +319,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000705.2765865,
-    "msg": "193 guide channels, 14526 upcoming shows",
+    "time": 1797004095.725783,
+    "msg": "193 guide channels, 14264 upcoming shows",
     "until": 1797220800
    }
   },
@@ -337,8 +337,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000706.2151973,
-    "msg": "283 guide channels, 11872 upcoming shows",
+    "time": 1797004096.4004664,
+    "msg": "283 guide channels, 11745 upcoming shows",
     "until": 1797300000
    }
   },
@@ -355,8 +355,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000707.059279,
-    "msg": "119 guide channels, 9145 upcoming shows",
+    "time": 1797004097.0380182,
+    "msg": "119 guide channels, 9000 upcoming shows",
     "until": 1797286200
    }
   },
@@ -373,8 +373,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000714.6708574,
-    "msg": "946 guide channels, 79117 upcoming shows",
+    "time": 1797004102.9585862,
+    "msg": "946 guide channels, 78044 upcoming shows",
     "until": 1797272999
    }
   },
@@ -391,8 +391,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000716.2891989,
-    "msg": "557 guide channels, 12600 upcoming shows",
+    "time": 1797004104.201433,
+    "msg": "557 guide channels, 11783 upcoming shows",
     "until": 1797272999
    }
   },
@@ -409,8 +409,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000717.7405367,
-    "msg": "195 guide channels, 12497 upcoming shows",
+    "time": 1797004105.348114,
+    "msg": "195 guide channels, 12295 upcoming shows",
     "until": 1797289200
    }
   },
@@ -427,8 +427,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000717.9158363,
-    "msg": "25 guide channels, 1719 upcoming shows",
+    "time": 1797004105.4779332,
+    "msg": "25 guide channels, 1684 upcoming shows",
     "until": 1797246000
    }
   },
@@ -445,8 +445,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000718.7287612,
-    "msg": "123 guide channels, 9443 upcoming shows",
+    "time": 1797004106.1024325,
+    "msg": "123 guide channels, 9323 upcoming shows",
     "until": 1797361200
    }
   },
@@ -463,8 +463,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000720.334635,
-    "msg": "261 guide channels, 17383 upcoming shows",
+    "time": 1797004107.4001749,
+    "msg": "261 guide channels, 17164 upcoming shows",
     "until": 1797273000
    }
   },
@@ -481,8 +481,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000721.0405903,
-    "msg": "89 guide channels, 7049 upcoming shows",
+    "time": 1797004107.9889147,
+    "msg": "89 guide channels, 6952 upcoming shows",
     "until": 1797303900
    }
   },
@@ -499,8 +499,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000721.9649663,
-    "msg": "105 guide channels, 9125 upcoming shows",
+    "time": 1797004108.7279468,
+    "msg": "105 guide channels, 8977 upcoming shows",
     "until": 1797241200
    }
   },
@@ -517,8 +517,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000723.3733237,
-    "msg": "192 guide channels, 15281 upcoming shows",
+    "time": 1797004109.8479903,
+    "msg": "192 guide channels, 15088 upcoming shows",
     "until": 1797319200
    }
   },
@@ -535,8 +535,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000724.3491576,
-    "msg": "163 guide channels, 9605 upcoming shows",
+    "time": 1797004110.6201704,
+    "msg": "163 guide channels, 9447 upcoming shows",
     "until": 1797303600
    }
   },
@@ -553,8 +553,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000725.5532248,
-    "msg": "146 guide channels, 8474 upcoming shows",
+    "time": 1797004111.5921216,
+    "msg": "146 guide channels, 8425 upcoming shows",
     "until": 1797220500
    }
   },
@@ -571,8 +571,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000725.7835593,
-    "msg": "164 guide channels, 2485 upcoming shows",
+    "time": 1797004111.7681956,
+    "msg": "164 guide channels, 2461 upcoming shows",
     "until": 1797293700
    }
   },
@@ -589,8 +589,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000726.1788418,
-    "msg": "110 guide channels, 4920 upcoming shows",
+    "time": 1797004112.064072,
+    "msg": "110 guide channels, 4845 upcoming shows",
     "until": 1797303600
    }
   },
@@ -607,8 +607,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000733.893316,
-    "msg": "636 guide channels, 77485 upcoming shows",
+    "time": 1797004118.2992659,
+    "msg": "636 guide channels, 76574 upcoming shows",
     "until": 1797372000
    }
   },
@@ -625,8 +625,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000735.543402,
-    "msg": "178 guide channels, 13046 upcoming shows",
+    "time": 1797004119.644054,
+    "msg": "178 guide channels, 12812 upcoming shows",
     "until": 1797238380
    }
   },
@@ -643,8 +643,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000738.7428148,
-    "msg": "370 guide channels, 29640 upcoming shows",
+    "time": 1797004122.1115725,
+    "msg": "370 guide channels, 29155 upcoming shows",
     "until": 1797239699
    }
   },
@@ -661,8 +661,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000745.2929425,
-    "msg": "721 guide channels, 68403 upcoming shows",
+    "time": 1797004127.2118568,
+    "msg": "721 guide channels, 67395 upcoming shows",
     "until": 1797323400
    }
   },
@@ -679,8 +679,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000746.2696407,
-    "msg": "165 guide channels, 11396 upcoming shows",
+    "time": 1797004127.934462,
+    "msg": "165 guide channels, 11240 upcoming shows",
     "until": 1797263880
    }
   },
@@ -697,8 +697,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000747.8132098,
-    "msg": "217 guide channels, 15295 upcoming shows",
+    "time": 1797004129.1154642,
+    "msg": "217 guide channels, 15108 upcoming shows",
     "until": 1797301800
    }
   },
@@ -715,8 +715,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000750.5427394,
-    "msg": "476 guide channels, 27388 upcoming shows",
+    "time": 1797004131.1547704,
+    "msg": "476 guide channels, 26913 upcoming shows",
     "until": 1797315720
    }
   },
@@ -733,8 +733,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000751.426031,
-    "msg": "178 guide channels, 11543 upcoming shows",
+    "time": 1797004131.7951934,
+    "msg": "178 guide channels, 11325 upcoming shows",
     "until": 1797287400
    }
   },
@@ -751,8 +751,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000753.688511,
-    "msg": "287 guide channels, 18821 upcoming shows",
+    "time": 1797004133.518622,
+    "msg": "287 guide channels, 18412 upcoming shows",
     "until": 1797224400
    }
   },
@@ -769,8 +769,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000756.8503683,
-    "msg": "521 guide channels, 21240 upcoming shows",
+    "time": 1797004135.9536343,
+    "msg": "521 guide channels, 20910 upcoming shows",
     "until": 1797256800
    }
   },
@@ -787,8 +787,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000757.4674873,
-    "msg": "151 guide channels, 3863 upcoming shows",
+    "time": 1797004136.4191864,
+    "msg": "151 guide channels, 3617 upcoming shows",
     "until": 1797055140
    }
   },
@@ -805,8 +805,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000758.6010764,
-    "msg": "145 guide channels, 8972 upcoming shows",
+    "time": 1797004137.3365006,
+    "msg": "145 guide channels, 8821 upcoming shows",
     "until": 1797220800
    }
   },
@@ -823,8 +823,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000764.373283,
-    "msg": "437 guide channels, 61207 upcoming shows",
+    "time": 1797004141.732431,
+    "msg": "437 guide channels, 60712 upcoming shows",
     "until": 1797570000
    }
   },
@@ -841,8 +841,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000765.8735726,
-    "msg": "174 guide channels, 14941 upcoming shows",
+    "time": 1797004142.864498,
+    "msg": "174 guide channels, 14779 upcoming shows",
     "until": 1797462120
    }
   },
@@ -859,8 +859,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000766.4214976,
-    "msg": "118 guide channels, 6568 upcoming shows",
+    "time": 1797004143.2821064,
+    "msg": "118 guide channels, 6536 upcoming shows",
     "until": 1798477200
    }
   },
@@ -877,8 +877,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000770.8513584,
-    "msg": "485 guide channels, 45777 upcoming shows",
+    "time": 1797004147.016328,
+    "msg": "485 guide channels, 52697 upcoming shows",
     "until": 1798185600
    }
   },
@@ -895,8 +895,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000772.776064,
-    "msg": "268 guide channels, 22523 upcoming shows",
+    "time": 1797004148.4375181,
+    "msg": "268 guide channels, 22151 upcoming shows",
     "until": 1797292800
    }
   },
@@ -913,8 +913,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000774.8337166,
-    "msg": "182 guide channels, 22560 upcoming shows",
+    "time": 1797004150.0073123,
+    "msg": "182 guide channels, 22411 upcoming shows",
     "until": 1797481800
    }
   },
@@ -931,9 +931,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000775.4643497,
-    "msg": "258 guide channels, 4842 upcoming shows",
-    "until": 1797055204
+    "time": 1797004150.544007,
+    "msg": "258 guide channels, 5954 upcoming shows",
+    "until": 1797075000
    }
   },
   {
@@ -949,8 +949,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000778.4656386,
-    "msg": "295 guide channels, 30034 upcoming shows",
+    "time": 1797004152.8709629,
+    "msg": "295 guide channels, 29838 upcoming shows",
     "until": 1797926400
    }
   },
@@ -967,9 +967,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000778.8780289,
-    "msg": "159 guide channels, 2939 upcoming shows",
-    "until": 1797058947
+    "time": 1797004153.2368176,
+    "msg": "159 guide channels, 3432 upcoming shows",
+    "until": 1797075000
    }
   },
   {
@@ -985,8 +985,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000780.918881,
-    "msg": "409 guide channels, 21624 upcoming shows",
+    "time": 1797004154.7625344,
+    "msg": "409 guide channels, 21231 upcoming shows",
     "until": 1797292800
    }
   },
@@ -1003,8 +1003,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000784.626053,
-    "msg": "485 guide channels, 36415 upcoming shows",
+    "time": 1797004157.4888494,
+    "msg": "485 guide channels, 36055 upcoming shows",
     "until": 1797375600
    }
   },
@@ -1021,8 +1021,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000799.238389,
-    "msg": "782 guide channels, 156788 upcoming shows",
+    "time": 1797004168.875856,
+    "msg": "782 guide channels, 156028 upcoming shows",
     "until": 1797753600
    }
   },
@@ -1039,8 +1039,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000801.8640938,
-    "msg": "306 guide channels, 32213 upcoming shows",
+    "time": 1797004170.9098232,
+    "msg": "306 guide channels, 32029 upcoming shows",
     "until": 1797580800
    }
   },
@@ -1057,8 +1057,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000804.912864,
-    "msg": "167 guide channels, 32696 upcoming shows",
+    "time": 1797004173.3899102,
+    "msg": "167 guide channels, 32496 upcoming shows",
     "until": 1797551940
    }
   },
@@ -1075,8 +1075,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000805.271517,
-    "msg": "38 guide channels, 4471 upcoming shows",
+    "time": 1797004173.6606674,
+    "msg": "38 guide channels, 4433 upcoming shows",
     "until": 1797552000
    }
   },
@@ -1093,8 +1093,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000815.6648183,
-    "msg": "1171 guide channels, 94453 upcoming shows",
+    "time": 1797004182.0506504,
+    "msg": "1171 guide channels, 93157 upcoming shows",
     "until": 1797285600
    }
   },
@@ -1111,8 +1111,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000817.0815647,
-    "msg": "158 guide channels, 18979 upcoming shows",
+    "time": 1797004183.130655,
+    "msg": "158 guide channels, 18849 upcoming shows",
     "until": 1797534037
    }
   },
@@ -1129,8 +1129,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000819.962565,
-    "msg": "225 guide channels, 36708 upcoming shows",
+    "time": 1797004185.3677897,
+    "msg": "225 guide channels, 36471 upcoming shows",
     "until": 1798149600
    }
   },
@@ -1147,8 +1147,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000823.6101315,
-    "msg": "297 guide channels, 43439 upcoming shows",
+    "time": 1797004188.2009237,
+    "msg": "297 guide channels, 43096 upcoming shows",
     "until": 1797580800
    }
   },
@@ -1165,8 +1165,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000828.7407393,
-    "msg": "223 guide channels, 40450 upcoming shows",
+    "time": 1797004192.419897,
+    "msg": "223 guide channels, 40176 upcoming shows",
     "until": 1797559200
    }
   },
@@ -1183,8 +1183,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000843.2752798,
-    "msg": "4291 guide channels, 107430 upcoming shows",
+    "time": 1797004203.9474256,
+    "msg": "4291 guide channels, 102186 upcoming shows",
     "until": 1797120000
    }
   },
@@ -1201,8 +1201,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000844.7516298,
-    "msg": "107 guide channels, 17385 upcoming shows",
+    "time": 1797004205.114398,
+    "msg": "107 guide channels, 17237 upcoming shows",
     "until": 1797564600
    }
   },
@@ -1219,8 +1219,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000853.1609628,
-    "msg": "1219 guide channels, 89350 upcoming shows",
+    "time": 1797004211.664893,
+    "msg": "1219 guide channels, 87773 upcoming shows",
     "until": 1797217140
    }
   },
@@ -1237,8 +1237,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000854.3825295,
-    "msg": "95 guide channels, 14699 upcoming shows",
+    "time": 1797004212.6076672,
+    "msg": "95 guide channels, 14610 upcoming shows",
     "until": 1797573600
    }
   },
@@ -1255,8 +1255,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000855.5482724,
-    "msg": "151 guide channels, 11406 upcoming shows",
+    "time": 1797004213.5179043,
+    "msg": "151 guide channels, 11295 upcoming shows",
     "until": 1797544800
    }
   },
@@ -1273,8 +1273,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000857.973938,
-    "msg": "312 guide channels, 21048 upcoming shows",
+    "time": 1797004215.4060037,
+    "msg": "312 guide channels, 20653 upcoming shows",
     "until": 1797258900
    }
   },
@@ -1291,8 +1291,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000864.6078005,
-    "msg": "912 guide channels, 76865 upcoming shows",
+    "time": 1797004220.6166134,
+    "msg": "912 guide channels, 75856 upcoming shows",
     "until": 1797339600
    }
   },
@@ -1309,8 +1309,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000864.737803,
-    "msg": "71 guide channels, 1269 upcoming shows",
+    "time": 1797004220.714762,
+    "msg": "71 guide channels, 1241 upcoming shows",
     "until": 1797227940
    }
   },
@@ -1327,8 +1327,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000865.353401,
-    "msg": "97 guide channels, 7268 upcoming shows",
+    "time": 1797004221.180978,
+    "msg": "97 guide channels, 7158 upcoming shows",
     "until": 1797228000
    }
   },
@@ -1345,8 +1345,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000868.178623,
-    "msg": "195 guide channels, 27154 upcoming shows",
+    "time": 1797004223.34214,
+    "msg": "195 guide channels, 26937 upcoming shows",
     "until": 1797497580
    }
   },
@@ -1363,8 +1363,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000869.2718737,
-    "msg": "127 guide channels, 11175 upcoming shows",
+    "time": 1797004224.1601841,
+    "msg": "127 guide channels, 11062 upcoming shows",
     "until": 1797393600
    }
   },
@@ -1381,8 +1381,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000872.8229363,
-    "msg": "212 guide channels, 36634 upcoming shows",
+    "time": 1797004226.9590728,
+    "msg": "212 guide channels, 36195 upcoming shows",
     "until": 1797552000
    }
   },
@@ -1399,8 +1399,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000875.8917396,
-    "msg": "443 guide channels, 20409 upcoming shows",
+    "time": 1797004229.2823875,
+    "msg": "443 guide channels, 19754 upcoming shows",
     "until": 1797136200
    }
   },
@@ -1417,8 +1417,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000877.80944,
-    "msg": "265 guide channels, 22623 upcoming shows",
+    "time": 1797004230.7435503,
+    "msg": "265 guide channels, 22282 upcoming shows",
     "until": 1797490800
    }
   },
@@ -1435,8 +1435,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000880.262251,
-    "msg": "152 guide channels, 26682 upcoming shows",
+    "time": 1797004232.6864412,
+    "msg": "152 guide channels, 26460 upcoming shows",
     "until": 1797480000
    }
   },
@@ -1453,8 +1453,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000883.3525589,
-    "msg": "258 guide channels, 29389 upcoming shows",
+    "time": 1797004235.1381056,
+    "msg": "258 guide channels, 29181 upcoming shows",
     "until": 1797575400
    }
   },
@@ -1471,8 +1471,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000885.047621,
-    "msg": "148 guide channels, 18660 upcoming shows",
+    "time": 1797004236.393817,
+    "msg": "148 guide channels, 18511 upcoming shows",
     "until": 1797478200
    }
   },
@@ -1489,8 +1489,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000886.9473934,
-    "msg": "154 guide channels, 19890 upcoming shows",
+    "time": 1797004237.840856,
+    "msg": "154 guide channels, 19696 upcoming shows",
     "until": 1797470400
    }
   },
@@ -1507,8 +1507,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000888.7329414,
-    "msg": "175 guide channels, 19615 upcoming shows",
+    "time": 1797004239.1920757,
+    "msg": "175 guide channels, 19461 upcoming shows",
     "until": 1797521400
    }
   },
@@ -1525,8 +1525,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000889.625166,
-    "msg": "87 guide channels, 9152 upcoming shows",
+    "time": 1797004239.863695,
+    "msg": "87 guide channels, 9057 upcoming shows",
     "until": 1797393600
    }
   },
@@ -1543,8 +1543,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000897.4575639,
-    "msg": "705 guide channels, 77789 upcoming shows",
+    "time": 1797004245.7891264,
+    "msg": "705 guide channels, 77195 upcoming shows",
     "until": 1797498000
    }
   },
@@ -1561,8 +1561,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000899.225034,
-    "msg": "174 guide channels, 18975 upcoming shows",
+    "time": 1797004247.1674294,
+    "msg": "174 guide channels, 18798 upcoming shows",
     "until": 1797575400
    }
   },
@@ -1579,8 +1579,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000902.0609248,
-    "msg": "248 guide channels, 29680 upcoming shows",
+    "time": 1797004249.3183062,
+    "msg": "248 guide channels, 29378 upcoming shows",
     "until": 1797469200
    }
   },
@@ -1597,8 +1597,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000902.4242198,
-    "msg": "142 guide channels, 192 upcoming shows",
+    "time": 1797004249.6662629,
+    "msg": "142 guide channels, 190 upcoming shows",
     "until": 1797462000
    }
   },
@@ -1615,9 +1615,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000944.9527178,
-    "msg": "6575 guide channels, 281254 upcoming shows",
-    "until": 1797526800
+    "time": 1797004287.5056517,
+    "msg": "6575 guide channels, 437402 upcoming shows",
+    "until": 1797552000
    }
   },
   {
@@ -1633,8 +1633,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000958.054834,
-    "msg": "738 guide channels, 100767 upcoming shows",
+    "time": 1797004298.7911332,
+    "msg": "738 guide channels, 99998 upcoming shows",
     "until": 1797526800
    }
   },
@@ -1651,8 +1651,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000971.0323997,
-    "msg": "1309 guide channels, 99613 upcoming shows",
+    "time": 1797004309.79396,
+    "msg": "1309 guide channels, 118990 upcoming shows",
     "until": 1797508200
    }
   },
@@ -1669,8 +1669,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000974.7621536,
-    "msg": "271 guide channels, 56956 upcoming shows",
+    "time": 1797004312.6304173,
+    "msg": "271 guide channels, 56633 upcoming shows",
     "until": 1797706800
    }
   },
@@ -1687,8 +1687,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000984.5034971,
-    "msg": "560 guide channels, 80109 upcoming shows",
+    "time": 1797004320.7455235,
+    "msg": "560 guide channels, 79568 upcoming shows",
     "until": 1797508200
    }
   },
@@ -1705,9 +1705,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000988.348947,
-    "msg": "696 guide channels, 33511 upcoming shows",
-    "until": 1797206400
+    "time": 1797004324.0738025,
+    "msg": "696 guide channels, 48902 upcoming shows",
+    "until": 1797292800
    }
   },
   {
@@ -1723,8 +1723,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000988.7734277,
-    "msg": "195 guide channels, 3838 upcoming shows",
+    "time": 1797004324.390659,
+    "msg": "195 guide channels, 3520 upcoming shows",
     "until": 1797072000
    }
   },
@@ -1741,8 +1741,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797000994.1229794,
-    "msg": "370 guide channels, 58099 upcoming shows",
+    "time": 1797004328.570185,
+    "msg": "370 guide channels, 57672 upcoming shows",
     "until": 1797492600
    }
   },
@@ -1759,9 +1759,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001054.0828524,
-    "msg": "9103 guide channels, 415684 upcoming shows",
-    "until": 1797526800
+    "time": 1797004380.3268902,
+    "msg": "9103 guide channels, 606861 upcoming shows",
+    "until": 1797591600
    }
   },
   {
@@ -1777,9 +1777,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001072.534716,
-    "msg": "2961 guide channels, 129037 upcoming shows",
-    "until": 1797526800
+    "time": 1797004395.8110862,
+    "msg": "2961 guide channels, 178276 upcoming shows",
+    "until": 1797591600
    }
   },
   {
@@ -1795,8 +1795,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001072.7507176,
-    "msg": "39 guide channels, 2442 upcoming shows",
+    "time": 1797004395.9766474,
+    "msg": "39 guide channels, 2414 upcoming shows",
     "until": 1797401700
    }
   },
@@ -1813,9 +1813,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001076.419773,
-    "msg": "759 guide channels, 27765 upcoming shows",
-    "until": 1797096600
+    "time": 1797004399.2479582,
+    "msg": "759 guide channels, 55301 upcoming shows",
+    "until": 1797190200
    }
   },
   {
@@ -1831,8 +1831,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001086.6839833,
-    "msg": "595 guide channels, 81555 upcoming shows",
+    "time": 1797004407.4286873,
+    "msg": "595 guide channels, 80949 upcoming shows",
     "until": 1797498240
    }
   },
@@ -1849,8 +1849,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001087.9411395,
-    "msg": "397 guide channels, 12385 upcoming shows",
+    "time": 1797004408.384058,
+    "msg": "397 guide channels, 12086 upcoming shows",
     "until": 1797195600
    }
   },
@@ -1867,8 +1867,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001089.4313157,
-    "msg": "240 guide channels, 10118 upcoming shows",
+    "time": 1797004409.5453227,
+    "msg": "240 guide channels, 9831 upcoming shows",
     "until": 1797192000
    }
   },
@@ -1885,8 +1885,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001090.672764,
-    "msg": "227 guide channels, 7979 upcoming shows",
+    "time": 1797004410.5034447,
+    "msg": "227 guide channels, 7675 upcoming shows",
     "until": 1797132600
    }
   },
@@ -1903,8 +1903,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001090.9845176,
-    "msg": "130 guide channels, 2477 upcoming shows",
+    "time": 1797004410.739825,
+    "msg": "130 guide channels, 2398 upcoming shows",
     "until": 1797109200
    }
   },
@@ -1921,8 +1921,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001111.4743574,
-    "msg": "3315 guide channels, 286861 upcoming shows",
+    "time": 1797004425.7865236,
+    "msg": "3315 guide channels, 284161 upcoming shows",
     "until": 1807322400
    }
   },
@@ -1939,8 +1939,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001116.5295033,
-    "msg": "1279 guide channels, 38945 upcoming shows",
+    "time": 1797004429.633927,
+    "msg": "1279 guide channels, 37625 upcoming shows",
     "until": 1798198800
    }
   },
@@ -1957,8 +1957,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001120.3752966,
-    "msg": "731 guide channels, 18878 upcoming shows",
+    "time": 1797004432.6486714,
+    "msg": "731 guide channels, 18181 upcoming shows",
     "until": 1797116400
    }
   },
@@ -1975,8 +1975,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001140.3320243,
-    "msg": "1664 guide channels, 112355 upcoming shows",
+    "time": 1797004448.7017045,
+    "msg": "1664 guide channels, 110357 upcoming shows",
     "until": 1798837221
    }
   },
@@ -1993,9 +1993,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001144.3861926,
-    "msg": "521 guide channels, 48531 upcoming shows",
-    "until": 1797597000
+    "time": 1797004451.7365117,
+    "msg": "521 guide channels, 47923 upcoming shows",
+    "until": 1797609600
    }
   },
   {
@@ -2011,8 +2011,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001150.672566,
-    "msg": "1015 guide channels, 55520 upcoming shows",
+    "time": 1797004456.739758,
+    "msg": "1025 guide channels, 56772 upcoming shows",
     "until": 1797292799
    }
   },
@@ -2029,7 +2029,7 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001150.708498,
+    "time": 1797004456.7597904,
     "msg": "707 guide channels, 2 upcoming shows",
     "until": 0
    }
@@ -2047,8 +2047,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001159.6140826,
-    "msg": "1405 guide channels, 83647 upcoming shows",
+    "time": 1797004463.5905848,
+    "msg": "1405 guide channels, 82212 upcoming shows",
     "until": 1797479940
    }
   },
@@ -2065,8 +2065,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001165.050952,
-    "msg": "638 guide channels, 52313 upcoming shows",
+    "time": 1797004467.808589,
+    "msg": "638 guide channels, 51587 upcoming shows",
     "until": 1797609600
    }
   },
@@ -2083,8 +2083,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001195.0232198,
-    "msg": "2672 guide channels, 144334 upcoming shows",
+    "time": 1797004492.995591,
+    "msg": "2672 guide channels, 140721 upcoming shows",
     "until": 1797248400
    }
   },
@@ -2101,8 +2101,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001199.225672,
-    "msg": "669 guide channels, 40484 upcoming shows",
+    "time": 1797004496.6810126,
+    "msg": "669 guide channels, 39854 upcoming shows",
     "until": 1797395400
    }
   },
@@ -2119,8 +2119,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001200.8066432,
-    "msg": "820 guide channels, 17164 upcoming shows",
+    "time": 1797004497.8676536,
+    "msg": "820 guide channels, 17044 upcoming shows",
     "until": 1797552000
    }
   },
@@ -2137,8 +2137,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001201.0030723,
-    "msg": "27 guide channels, 1582 upcoming shows",
+    "time": 1797004498.0304797,
+    "msg": "27 guide channels, 1569 upcoming shows",
     "until": 1797289200
    }
   },
@@ -2155,8 +2155,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001201.589349,
-    "msg": "345 guide channels, 3721 upcoming shows",
+    "time": 1797004498.4784405,
+    "msg": "345 guide channels, 3560 upcoming shows",
     "until": 1797178440
    }
   },
@@ -2173,8 +2173,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001202.6214454,
-    "msg": "109 guide channels, 10597 upcoming shows",
+    "time": 1797004499.2299259,
+    "msg": "109 guide channels, 10533 upcoming shows",
     "until": 1797483600
    }
   },
@@ -2191,8 +2191,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001203.2779765,
-    "msg": "464 guide channels, 2197 upcoming shows",
+    "time": 1797004499.7439718,
+    "msg": "464 guide channels, 1867 upcoming shows",
     "until": 1797030000
    }
   },
@@ -2209,8 +2209,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001203.6419308,
-    "msg": "117 guide channels, 4208 upcoming shows",
+    "time": 1797004500.005358,
+    "msg": "117 guide channels, 4123 upcoming shows",
     "until": 1797159600
    }
   },
@@ -2227,8 +2227,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001203.8418202,
-    "msg": "176 guide channels, 670 upcoming shows",
+    "time": 1797004500.1576335,
+    "msg": "176 guide channels, 537 upcoming shows",
     "until": 1797270600
    }
   },
@@ -2245,8 +2245,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001273.568025,
-    "msg": "5562 guide channels, 503468 upcoming shows",
+    "time": 1797004559.263644,
+    "msg": "5562 guide channels, 501128 upcoming shows",
     "until": 1807336800
    }
   },
@@ -2263,8 +2263,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001289.1435208,
-    "msg": "1914 guide channels, 153819 upcoming shows",
+    "time": 1797004571.0290434,
+    "msg": "1914 guide channels, 152293 upcoming shows",
     "until": 1801432800
    }
   },
@@ -2281,8 +2281,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001291.9779036,
-    "msg": "579 guide channels, 24680 upcoming shows",
+    "time": 1797004573.1902976,
+    "msg": "580 guide channels, 25396 upcoming shows",
     "until": 1797292799
    }
   },
@@ -2299,9 +2299,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001297.1817799,
-    "msg": "431 guide channels, 54036 upcoming shows",
-    "until": 1797548507
+    "time": 1797004577.4047494,
+    "msg": "431 guide channels, 64078 upcoming shows",
+    "until": 1797644298
    }
   },
   {
@@ -2317,8 +2317,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001297.3270073,
-    "msg": "12 guide channels, 778 upcoming shows",
+    "time": 1797004577.5199916,
+    "msg": "12 guide channels, 761 upcoming shows",
     "until": 1797161667
    }
   },
@@ -2335,8 +2335,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001297.5953174,
-    "msg": "26 guide channels, 3309 upcoming shows",
+    "time": 1797004577.7337925,
+    "msg": "26 guide channels, 3304 upcoming shows",
     "until": 1797564600
    }
   },
@@ -2353,8 +2353,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001297.7305777,
-    "msg": "48 guide channels, 1218 upcoming shows",
+    "time": 1797004577.8529277,
+    "msg": "48 guide channels, 1193 upcoming shows",
     "until": 1797271218
    }
   },
@@ -2371,8 +2371,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001298.7634654,
-    "msg": "125 guide channels, 15482 upcoming shows",
+    "time": 1797004578.5980995,
+    "msg": "125 guide channels, 15460 upcoming shows",
     "until": 1797534037
    }
   },
@@ -2389,8 +2389,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001299.1873825,
-    "msg": "105 guide channels, 3663 upcoming shows",
+    "time": 1797004578.910991,
+    "msg": "105 guide channels, 3575 upcoming shows",
     "until": 1797120000
    }
   },
@@ -2407,9 +2407,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001303.4259422,
-    "msg": "1611 guide channels, 34577 upcoming shows",
-    "until": 1797141300
+    "time": 1797004582.7062783,
+    "msg": "1611 guide channels, 59742 upcoming shows",
+    "until": 1797227880
    }
   },
   {
@@ -2425,8 +2425,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001304.855628,
-    "msg": "195 guide channels, 12442 upcoming shows",
+    "time": 1797004583.9868412,
+    "msg": "195 guide channels, 12262 upcoming shows",
     "until": 1797289200
    }
   },
@@ -2443,8 +2443,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001305.7003324,
-    "msg": "117 guide channels, 9556 upcoming shows",
+    "time": 1797004584.625435,
+    "msg": "117 guide channels, 9441 upcoming shows",
     "until": 1797257728
    }
   },
@@ -2461,8 +2461,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001305.991345,
-    "msg": "130 guide channels, 1788 upcoming shows",
+    "time": 1797004584.9369411,
+    "msg": "130 guide channels, 1635 upcoming shows",
     "until": 1797058947
    }
   },
@@ -2479,8 +2479,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001306.0771189,
-    "msg": "197 guide channels, 50 upcoming shows",
+    "time": 1797004585.006303,
+    "msg": "197 guide channels, 15 upcoming shows",
     "until": 0
    }
   },
@@ -2497,8 +2497,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001308.4531982,
-    "msg": "460 guide channels, 21969 upcoming shows",
+    "time": 1797004586.8258383,
+    "msg": "460 guide channels, 21814 upcoming shows",
     "until": 1797608700
    }
   },
@@ -2515,8 +2515,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001310.76904,
-    "msg": "244 guide channels, 5875 upcoming shows",
+    "time": 1797004588.713175,
+    "msg": "244 guide channels, 5742 upcoming shows",
     "until": 1797141600
    }
   },
@@ -2533,8 +2533,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001311.560807,
-    "msg": "81 guide channels, 7789 upcoming shows",
+    "time": 1797004589.3165276,
+    "msg": "82 guide channels, 7877 upcoming shows",
     "until": 1797486300
    }
   },
@@ -2551,8 +2551,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001317.0725303,
-    "msg": "415 guide channels, 68682 upcoming shows",
+    "time": 1797004593.4847784,
+    "msg": "415 guide channels, 68247 upcoming shows",
     "until": 1797552000
    }
   },
@@ -2569,8 +2569,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001318.213448,
-    "msg": "143 guide channels, 9781 upcoming shows",
+    "time": 1797004594.353641,
+    "msg": "143 guide channels, 9655 upcoming shows",
     "until": 1797291000
    }
   },
@@ -2587,8 +2587,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001323.5646844,
-    "msg": "85 guide channels, 53310 upcoming shows",
+    "time": 1797004598.5769536,
+    "msg": "85 guide channels, 53256 upcoming shows",
     "until": 1802595900
    }
   },
@@ -2605,8 +2605,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001323.8331194,
-    "msg": "45 guide channels, 3165 upcoming shows",
+    "time": 1797004598.769838,
+    "msg": "45 guide channels, 3143 upcoming shows",
     "until": 1797235200
    }
   },
@@ -2623,8 +2623,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001324.0755908,
-    "msg": "35 guide channels, 2568 upcoming shows",
+    "time": 1797004598.9366107,
+    "msg": "35 guide channels, 2553 upcoming shows",
     "until": 1797235200
    }
   },
@@ -2641,8 +2641,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001325.4388342,
-    "msg": "210 guide channels, 11973 upcoming shows",
+    "time": 1797004599.9967253,
+    "msg": "210 guide channels, 11766 upcoming shows",
     "until": 1797174000
    }
   },
@@ -2659,8 +2659,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001327.6643105,
-    "msg": "149 guide channels, 23239 upcoming shows",
+    "time": 1797004601.6615767,
+    "msg": "149 guide channels, 23118 upcoming shows",
     "until": 1797559200
    }
   },
@@ -2677,8 +2677,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001329.3492978,
-    "msg": "161 guide channels, 21181 upcoming shows",
+    "time": 1797004602.7947843,
+    "msg": "161 guide channels, 21068 upcoming shows",
     "until": 1797572700
    }
   },
@@ -2695,8 +2695,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001379.0075321,
-    "msg": "20033 guide channels, 560845 upcoming shows",
+    "time": 1797004637.7151744,
+    "msg": "20033 guide channels, 556427 upcoming shows",
     "until": 1797601620
    }
   },
@@ -2713,8 +2713,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001414.7646027,
-    "msg": "7816 guide channels, 398823 upcoming shows",
+    "time": 1797004663.3200476,
+    "msg": "7816 guide channels, 397159 upcoming shows",
     "until": 1797260400
    }
   },
@@ -2731,8 +2731,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001416.6594682,
-    "msg": "256 guide channels, 15560 upcoming shows",
+    "time": 1797004664.7241478,
+    "msg": "256 guide channels, 15348 upcoming shows",
     "until": 1797217200
    }
   },
@@ -2749,8 +2749,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001420.3934197,
-    "msg": "408 guide channels, 29798 upcoming shows",
+    "time": 1797004667.6543252,
+    "msg": "408 guide channels, 29476 upcoming shows",
     "until": 1797267600
    }
   },
@@ -2767,8 +2767,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001421.7635825,
-    "msg": "52 guide channels, 10603 upcoming shows",
+    "time": 1797004668.8071423,
+    "msg": "52 guide channels, 10547 upcoming shows",
     "until": 1797897000
    }
   },
@@ -2785,8 +2785,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001432.1810873,
-    "msg": "531 guide channels, 101242 upcoming shows",
+    "time": 1797004676.670825,
+    "msg": "531 guide channels, 100518 upcoming shows",
     "until": 1797570000
    }
   },
@@ -2803,8 +2803,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001466.0450263,
-    "msg": "3205 guide channels, 152475 upcoming shows",
+    "time": 1797004703.2097735,
+    "msg": "3205 guide channels, 150400 upcoming shows",
     "until": 1797570000
    }
   },
@@ -2821,8 +2821,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001485.7901165,
-    "msg": "4410 guide channels, 187394 upcoming shows",
+    "time": 1797004718.4134188,
+    "msg": "4410 guide channels, 182986 upcoming shows",
     "until": 1797184800
    }
   },
@@ -2839,8 +2839,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001518.2603636,
-    "msg": "3205 guide channels, 127827 upcoming shows",
+    "time": 1797004745.9120016,
+    "msg": "3205 guide channels, 125840 upcoming shows",
     "until": 1797470336
    }
   },
@@ -2857,8 +2857,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001520.1646018,
-    "msg": "328 guide channels, 22021 upcoming shows",
+    "time": 1797004747.3008833,
+    "msg": "328 guide channels, 21839 upcoming shows",
     "until": 1797436800
    }
   },
@@ -2875,8 +2875,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001520.5321074,
-    "msg": "105 guide channels, 1698 upcoming shows",
+    "time": 1797004747.6091294,
+    "msg": "105 guide channels, 1666 upcoming shows",
     "until": 1797203100
    }
   },
@@ -2893,8 +2893,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001523.211925,
-    "msg": "322 guide channels, 13012 upcoming shows",
+    "time": 1797004749.844903,
+    "msg": "322 guide channels, 12825 upcoming shows",
     "until": 1797550200
    }
   },
@@ -2911,8 +2911,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001523.2904997,
-    "msg": "129 guide channels, 74 upcoming shows",
+    "time": 1797004749.9090502,
+    "msg": "129 guide channels, 73 upcoming shows",
     "until": 1797056655
    }
   },
@@ -2929,8 +2929,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001525.082183,
-    "msg": "261 guide channels, 21502 upcoming shows",
+    "time": 1797004751.2509553,
+    "msg": "261 guide channels, 21378 upcoming shows",
     "until": 1797256800
    }
   },
@@ -2947,8 +2947,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001525.9715421,
-    "msg": "130 guide channels, 7291 upcoming shows",
+    "time": 1797004751.9521906,
+    "msg": "130 guide channels, 7216 upcoming shows",
     "until": 1797220800
    }
   },
@@ -2965,8 +2965,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001569.7114294,
-    "msg": "8847 guide channels, 543866 upcoming shows",
+    "time": 1797004784.032185,
+    "msg": "8847 guide channels, 542910 upcoming shows",
     "until": 1797613200
    }
   },
@@ -2983,8 +2983,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001570.9177184,
-    "msg": "657 guide channels, 11696 upcoming shows",
+    "time": 1797004784.9290702,
+    "msg": "657 guide channels, 11526 upcoming shows",
     "until": 1797494400
    }
   },
@@ -3001,8 +3001,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001571.6628366,
-    "msg": "149 guide channels, 5459 upcoming shows",
+    "time": 1797004785.5021777,
+    "msg": "149 guide channels, 5341 upcoming shows",
     "until": 1797130800
    }
   },
@@ -3019,8 +3019,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001572.1556778,
-    "msg": "161 guide channels, 4716 upcoming shows",
+    "time": 1797004785.8587306,
+    "msg": "161 guide channels, 4604 upcoming shows",
     "until": 1797145200
    }
   },
@@ -3037,8 +3037,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001573.3815873,
-    "msg": "52 guide channels, 10598 upcoming shows",
+    "time": 1797004786.8030174,
+    "msg": "52 guide channels, 10546 upcoming shows",
     "until": 1797897000
    }
   },
@@ -3055,8 +3055,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001574.3989432,
-    "msg": "115 guide channels, 10130 upcoming shows",
+    "time": 1797004787.5758438,
+    "msg": "115 guide channels, 10009 upcoming shows",
     "until": 1797231600
    }
   },
@@ -3073,8 +3073,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001593.7954412,
-    "msg": "932 guide channels, 80910 upcoming shows",
+    "time": 1797004803.1923084,
+    "msg": "932 guide channels, 80605 upcoming shows",
     "until": 1798185600
    }
   },
@@ -3091,8 +3091,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001606.3694122,
-    "msg": "924 guide channels, 71910 upcoming shows",
+    "time": 1797004813.0657392,
+    "msg": "924 guide channels, 71233 upcoming shows",
     "until": 1797580800
    }
   },
@@ -3109,8 +3109,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001611.8009045,
-    "msg": "534 guide channels, 42820 upcoming shows",
+    "time": 1797004817.2764192,
+    "msg": "534 guide channels, 42204 upcoming shows",
     "until": 1797466140
    }
   },
@@ -3127,8 +3127,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001613.1457713,
-    "msg": "352 guide channels, 16852 upcoming shows",
+    "time": 1797004818.2713885,
+    "msg": "352 guide channels, 16540 upcoming shows",
     "until": 1798207200
    }
   },
@@ -3145,8 +3145,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001616.346345,
-    "msg": "465 guide channels, 29178 upcoming shows",
+    "time": 1797004820.7392504,
+    "msg": "465 guide channels, 28689 upcoming shows",
     "until": 1797236099
    }
   },
@@ -3163,8 +3163,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001616.8430552,
-    "msg": "70 guide channels, 4260 upcoming shows",
+    "time": 1797004821.1513784,
+    "msg": "70 guide channels, 4165 upcoming shows",
     "until": 1797472800
    }
   },
@@ -3181,8 +3181,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001620.778114,
-    "msg": "606 guide channels, 29913 upcoming shows",
+    "time": 1797004824.6073937,
+    "msg": "606 guide channels, 29086 upcoming shows",
     "until": 1797483600
    }
   },
@@ -3199,8 +3199,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001623.2539432,
-    "msg": "343 guide channels, 31788 upcoming shows",
+    "time": 1797004826.4329488,
+    "msg": "343 guide channels, 31188 upcoming shows",
     "until": 1797339600
    }
   },
@@ -3217,8 +3217,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001623.768925,
-    "msg": "65 guide channels, 4323 upcoming shows",
+    "time": 1797004826.8297312,
+    "msg": "65 guide channels, 4197 upcoming shows",
     "until": 1797283320
    }
   },
@@ -3235,7 +3235,7 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001624.8870072,
+    "time": 1797004827.6311257,
     "msg": "879 guide channels, 13185 upcoming shows",
     "until": 1797163200
    }
@@ -3253,8 +3253,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001625.304548,
-    "msg": "104 guide channels, 3515 upcoming shows",
+    "time": 1797004827.913846,
+    "msg": "104 guide channels, 3411 upcoming shows",
     "until": 1797119880
    }
   },
@@ -3271,8 +3271,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001627.258882,
-    "msg": "179 guide channels, 20767 upcoming shows",
+    "time": 1797004829.3372042,
+    "msg": "179 guide channels, 20614 upcoming shows",
     "until": 1797483600
    }
   },
@@ -3289,8 +3289,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001628.1281683,
-    "msg": "178 guide channels, 10427 upcoming shows",
+    "time": 1797004829.9607697,
+    "msg": "178 guide channels, 10182 upcoming shows",
     "until": 1797162300
    }
   },
@@ -3307,8 +3307,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001628.5720518,
-    "msg": "79 guide channels, 4919 upcoming shows",
+    "time": 1797004830.2848508,
+    "msg": "79 guide channels, 4831 upcoming shows",
     "until": 1797285300
    }
   },
@@ -3325,9 +3325,43 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797001630.8275728,
-    "msg": "179 guide channels, 25037 upcoming shows",
+    "time": 1797004831.9613268,
+    "msg": "179 guide channels, 24876 upcoming shows",
     "until": 1797568200
+   }
+  },
+  {
+   "id": "a983792b",
+   "type": "xmltv",
+   "name": "xmltv-guide: guide.xml (GitHub)",
+   "url": "https://raw.githubusercontent.com/arkulkarni/xmltv-guide/main/guide.xml",
+   "enabled": true,
+   "auto": true,
+   "added": 1797004945.9015946,
+   "gain": 2,
+   "fails": 0,
+   "st": {
+    "ok": true,
+    "fresh": true,
+    "time": 1797004945.9617097,
+    "msg": "12 guide channels, 928 upcoming shows"
+   }
+  },
+  {
+   "id": "a1612939",
+   "type": "xmltv",
+   "name": "epglist: guide.xml (GitHub)",
+   "url": "https://raw.githubusercontent.com/nt74/epglist/main/guide.xml",
+   "enabled": true,
+   "auto": true,
+   "added": 1797004947.964641,
+   "gain": 27,
+   "fails": 0,
+   "st": {
+    "ok": true,
+    "fresh": true,
+    "time": 1797004949.1738665,
+    "msg": "387 guide channels, 15801 upcoming shows"
    }
   }
  ],
@@ -6650,11 +6684,12 @@
    "why": "not a guide or playlist (error page or empty)"
   },
   "https://raw.githubusercontent.com/nt74/epglist/main/guide.xml": {
-   "t": 1795236444.160065,
-   "fresh": false,
-   "gain": 0,
+   "t": 1797004946.5066433,
+   "fresh": true,
+   "gain": 27,
    "name": "epglist: guide.xml (GitHub)",
-   "why": "stopped working"
+   "channels": 387,
+   "why": "added"
   },
   "https://raw.githubusercontent.com/Vachler/iptv-epg/main/epg.xml": {
    "t": 1793703800.5656173,
@@ -7747,7 +7782,7 @@
    "why": "out of date"
   },
   "https://raw.githubusercontent.com/trapias/GuidaTV/main/epg/channels.xml": {
-   "t": 1795258418.991271,
+   "t": 1797004949.1809611,
    "fresh": false,
    "gain": 0,
    "name": "GuidaTV: channels.xml (GitHub)",
@@ -8277,6 +8312,38 @@
    "name": "EPG: ZusEPG_Romania_corectat.xml (GitHub)",
    "channels": 84,
    "why": "added"
+  },
+  "https://raw.githubusercontent.com/arkulkarni/xmltv-guide/main/guide.xml": {
+   "t": 1797004945.723997,
+   "fresh": true,
+   "gain": 2,
+   "name": "xmltv-guide: guide.xml (GitHub)",
+   "channels": 12,
+   "why": "added"
+  },
+  "https://raw.githubusercontent.com/arkulkarni/xmltv-guide/main/guide.xml.gz": {
+   "t": 1797004945.9690151,
+   "fresh": true,
+   "gain": 0,
+   "name": "xmltv-guide: guide.xml.gz (GitHub)",
+   "channels": 12,
+   "why": "covers nothing new"
+  },
+  "https://raw.githubusercontent.com/sosshal/gx-iptv/main/epg.xml": {
+   "t": 1797004946.154312,
+   "fresh": true,
+   "gain": 0,
+   "name": "gx-iptv: epg.xml (GitHub)",
+   "channels": 195,
+   "why": "covers nothing new"
+  },
+  "https://raw.githubusercontent.com/913AycltFM/The-Mid-West-Plainsman-TV/main/The-Mid-West-Plainsman-TV.xml": {
+   "t": 1797004946.367174,
+   "fresh": true,
+   "gain": 0,
+   "name": "The-Mid-West-Plainsman-TV: The-Mid-West-Plainsman-TV.xml (GitHub)",
+   "channels": 1,
+   "why": "covers nothing new"
   }
  },
  "blocked": [
@@ -8435,11 +8502,11 @@
   "https://xmltv.net/xml_files/Perth.xml",
   "https://xmltv.net/xml_files/Sydney.xml"
  ],
- "last_discovery": 1797001705.2548223,
- "known": 409,
+ "last_discovery": 1797004949.2914734,
+ "known": 401,
  "cache": {
   "i.mjh.nz": {
-   "time": 1796918414.5200129,
+   "time": 1797004921.479874,
    "found": {
     "https://i.mjh.nz/Binge/epg.xml.gz": "Binge epg (i.mjh.nz)",
     "https://i.mjh.nz/DStv/za.xml.gz": "DStv za (i.mjh.nz)",
@@ -8504,183 +8571,183 @@
    }
   },
   "epgshare01": {
-   "time": 1796918414.7515438,
+   "time": 1797004922.2438085,
    "found": {
-    "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz": "IL1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_UA1.xml.gz": "UA1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz": "ALJAZEERA1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz": "CA2 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_SPORTKLUB1.xml.gz": "SPORTKLUB1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz": "ID1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz": "HK1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz": "IN1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz": "PT1 (epgshare01)",
     "https://epgshare01.online/epgshare01/epg_ripper_AUDACY1.xml.gz": "AUDACY1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz": "CL1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz": "CH1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz": "AR1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz": "BEIN1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz": "TR3 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz": "HU1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz": "RS1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_MUSICBOX1.xml.gz": "MUSICBOX1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz": "ALL SOURCES1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz": "MX1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz": "AT1 (epgshare01)",
     "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz": "SE1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz": "IT1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz": "SK1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz": "ZA1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_ASIANTELEVISION1.xml.gz": "ASIANTELEVISION1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz": "NZ1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz": "NG1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz": "BR2 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz": "FR1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz": "RAKUTEN1 (epgshare01)",
     "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz": "UK1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz": "LV1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz": "CZ1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_LU1.xml.gz": "LU1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_PEACOCK1.xml.gz": "PEACOCK1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_BB1.xml.gz": "BB1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz": "SG1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_PA1.xml.gz": "PA1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz": "ID1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz": "GR1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz": "DELUXEMUSIC1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz": "HU1 (epgshare01)",
     "https://epgshare01.online/epgshare01/epg_ripper_MN1.xml.gz": "MN1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz": "CR1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_KE1.xml.gz": "KE1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz": "DUMMY CHANNELS (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz": "ALJAZEERA1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz": "BE2 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_PEACOCK1.xml.gz": "PEACOCK1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz": "FI1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_RALLY_TV1.xml.gz": "RALLY TV1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz": "LT1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz": "MX1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz": "JP2 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz": "UY1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_PA1.xml.gz": "PA1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_AMCCHANNELS1.xml.gz": "AMCCHANNELS1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_LU1.xml.gz": "LU1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz": "HR1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz": "BG1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz": "TH1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz": "IE1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz": "RO1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz": "ALL SOURCES1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz": "MT1 (epgshare01)",
     "https://epgshare01.online/epgshare01/epg_ripper_THESPORTPLUS1.xml.gz": "THESPORTPLUS1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz": "US LOCALS1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz": "BR1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz": "SA2 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.xml.gz": "TBNPLUS1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz": "TR3 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz": "PE1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_SSPORTPLUS1.xml.gz": "SSPORTPLUS1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz": "KR1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz": "CR1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_UA1.xml.gz": "UA1 (epgshare01)",
     "https://epgshare01.online/epgshare01/epg_ripper_FANDUEL1.xml.gz": "FANDUEL1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz": "EC1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz": "PL1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz": "CH1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz": "BA1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz": "JM1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_DRAFTKINGS1.xml.gz": "DRAFTKINGS1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz": "JP1 (epgshare01)",
     "https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz": "MY1 (epgshare01)",
     "https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz": "US SPORTS1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz": "FI1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz": "UY1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz": "PT1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz": "PH2 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_SSPORTPLUS1.xml.gz": "SSPORTPLUS1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz": "NZ1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz": "AL1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz": "RO1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz": "PLEX1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_AMCCHANNELS1.xml.gz": "AMCCHANNELS1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz": "US2 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz": "DISTROTV1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz": "LT1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz": "SK1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz": "MT1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz": "WHALETVPLUS1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz": "SA2 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz": "DO1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz": "BA1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz": "RAKUTEN1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz": "SV1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz": "DIRECTVSPORTS1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz": "ZA1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz": "HR1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_KZ1.xml.gz": "KZ1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz": "IE1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz": "CY1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz": "PE1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz": "TR1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz": "AU1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz": "DE1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz": "DELUXEMUSIC1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz": "FR1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz": "IN2 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz": "IT1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz": "DK1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz": "NO1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz": "TH1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz": "AE1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz": "JP2 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz": "GR1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_RALLY_TV1.xml.gz": "RALLY TV1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz": "VN1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.xml.gz": "TBNPLUS1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz": "NG1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz": "BR1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz": "RO2 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz": "BG1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz": "KR1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz": "DUMMY CHANNELS (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz": "BE2 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz": "JM1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz": "JP1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz": "BR2 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz": "ES1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz": "IN4 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_ASIANTELEVISION1.xml.gz": "ASIANTELEVISION1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_KE1.xml.gz": "KE1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_DRAFTKINGS1.xml.gz": "DRAFTKINGS1 (epgshare01)",
     "https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz": "CO1 (epgshare01)",
-    "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz": "NL1 (epgshare01)"
+    "https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz": "CL1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz": "DK1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz": "AR1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz": "AL1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz": "NO1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz": "NL1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_BB1.xml.gz": "BB1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz": "SG1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz": "DISTROTV1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz": "US LOCALS1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz": "CY1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz": "US2 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz": "IN2 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_KZ1.xml.gz": "KZ1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz": "RS1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz": "DO1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz": "DE1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz": "HK1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz": "PLEX1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_SPORTKLUB1.xml.gz": "SPORTKLUB1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz": "IL1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz": "AU1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz": "DIRECTVSPORTS1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz": "CZ1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz": "VN1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz": "PH2 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_MUSICBOX1.xml.gz": "MUSICBOX1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz": "AT1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz": "ES1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz": "WHALETVPLUS1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz": "IN4 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz": "CA2 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz": "IN1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz": "BEIN1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz": "TR1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz": "PL1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz": "RO2 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz": "AE1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz": "EC1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz": "SV1 (epgshare01)",
+    "https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz": "LV1 (epgshare01)"
    }
   },
   "iptv-epg.org": {
-   "time": 1796918417.528718,
+   "time": 1797004923.9869723,
    "found": {
-    "https://iptv-epg.org/files/epg-uy.xml.gz": "UY (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-bs.xml.gz": "BS (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-hr.xml.gz": "HR (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-my.xml.gz": "MY (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-mk.xml.gz": "MK (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-it.xml.gz": "IT (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-by.xml.gz": "BY (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-us.xml.gz": "US (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-fi.xml.gz": "FI (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-me.xml.gz": "ME (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-cw.xml.gz": "CW (iptv-epg.org)",
     "https://iptv-epg.org/files/epg-bg.xml.gz": "BG (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-is.xml.gz": "IS (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-nl.xml.gz": "NL (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-be.xml.gz": "BE (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-nz.xml.gz": "NZ (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-tr.xml.gz": "TR (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-rs.xml.gz": "RS (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-ru.xml.gz": "RU (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-il.xml.gz": "IL (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-lt.xml.gz": "LT (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-al.xml.gz": "AL (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-do.xml.gz": "DO (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-ch.xml.gz": "CH (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-ve.xml.gz": "VE (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-br.xml.gz": "BR (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-gr.xml.gz": "GR (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-co.xml.gz": "CO (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-fr.xml.gz": "FR (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-th.xml.gz": "TH (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-de.xml.gz": "DE (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-es.xml.gz": "ES (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-ca.xml.gz": "CA (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-lv.xml.gz": "LV (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-mx.xml.gz": "MX (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-tt.xml.gz": "TT (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-lu.xml.gz": "LU (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-hn.xml.gz": "HN (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-pa.xml.gz": "PA (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-ar.xml.gz": "AR (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-bo.xml.gz": "BO (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-sv.xml.gz": "SV (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-no.xml.gz": "NO (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-mt.xml.gz": "MT (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-pl.xml.gz": "PL (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-gb.xml.gz": "GB (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-se.xml.gz": "SE (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-cz.xml.gz": "CZ (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-jm.xml.gz": "JM (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-ba.xml.gz": "BA (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-ge.xml.gz": "GE (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-dk.xml.gz": "DK (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-za.xml.gz": "ZA (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-id.xml.gz": "ID (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-at.xml.gz": "AT (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-fi.xml.gz": "FI (iptv-epg.org)",
     "https://iptv-epg.org/files/epg-hu.xml.gz": "HU (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-au.xml.gz": "AU (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-it.xml.gz": "IT (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-cw.xml.gz": "CW (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-ca.xml.gz": "CA (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-lt.xml.gz": "LT (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-my.xml.gz": "MY (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-hn.xml.gz": "HN (iptv-epg.org)",
     "https://iptv-epg.org/files/epg-ni.xml.gz": "NI (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-py.xml.gz": "PY (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-ec.xml.gz": "EC (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-hk.xml.gz": "HK (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-sg.xml.gz": "SG (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-am.xml.gz": "AM (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-ro.xml.gz": "RO (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-pt.xml.gz": "PT (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-gr.xml.gz": "GR (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-za.xml.gz": "ZA (iptv-epg.org)",
     "https://iptv-epg.org/files/epg-pe.xml.gz": "PE (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-cr.xml.gz": "CR (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-cl.xml.gz": "CL (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-ve.xml.gz": "VE (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-at.xml.gz": "AT (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-by.xml.gz": "BY (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-fr.xml.gz": "FR (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-ro.xml.gz": "RO (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-nl.xml.gz": "NL (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-tt.xml.gz": "TT (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-py.xml.gz": "PY (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-es.xml.gz": "ES (iptv-epg.org)",
     "https://iptv-epg.org/files/epg-tw.xml.gz": "TW (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-rs.xml.gz": "RS (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-sv.xml.gz": "SV (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-mk.xml.gz": "MK (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-dk.xml.gz": "DK (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-is.xml.gz": "IS (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-am.xml.gz": "AM (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-de.xml.gz": "DE (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-nz.xml.gz": "NZ (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-au.xml.gz": "AU (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-do.xml.gz": "DO (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-hk.xml.gz": "HK (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-se.xml.gz": "SE (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-bs.xml.gz": "BS (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-in.xml.gz": "IN (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-th.xml.gz": "TH (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-mt.xml.gz": "MT (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-ge.xml.gz": "GE (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-sg.xml.gz": "SG (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-mx.xml.gz": "MX (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-gb.xml.gz": "GB (iptv-epg.org)",
     "https://iptv-epg.org/files/epg-gt.xml.gz": "GT (iptv-epg.org)",
-    "https://iptv-epg.org/files/epg-in.xml.gz": "IN (iptv-epg.org)"
+    "https://iptv-epg.org/files/epg-br.xml.gz": "BR (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-lv.xml.gz": "LV (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-pl.xml.gz": "PL (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-jm.xml.gz": "JM (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-il.xml.gz": "IL (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-al.xml.gz": "AL (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-co.xml.gz": "CO (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-uy.xml.gz": "UY (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-bo.xml.gz": "BO (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-id.xml.gz": "ID (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-us.xml.gz": "US (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-ch.xml.gz": "CH (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-cl.xml.gz": "CL (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-lu.xml.gz": "LU (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-ec.xml.gz": "EC (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-pt.xml.gz": "PT (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-no.xml.gz": "NO (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-ru.xml.gz": "RU (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-ba.xml.gz": "BA (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-me.xml.gz": "ME (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-ar.xml.gz": "AR (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-tr.xml.gz": "TR (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-cr.xml.gz": "CR (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-hr.xml.gz": "HR (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-cz.xml.gz": "CZ (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-be.xml.gz": "BE (iptv-epg.org)",
+    "https://iptv-epg.org/files/epg-pa.xml.gz": "PA (iptv-epg.org)"
    }
   },
   "epg.pw": {
@@ -8712,27 +8779,11 @@
    }
   },
   "GitHub": {
-   "time": 1796918450.9446304,
+   "time": 1797004945.7151082,
    "found": {
-    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/all.xml": "i.mjh.nz: all.xml (GitHub)",
-    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/all/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/nzau/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/au/all/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/all.xml": "i.mjh.nz: all.xml (GitHub)",
-    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/nz/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Singtel/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/22bw/fctv-epg/main/epg.xml": "fctv-epg: epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml": "BDIX-IPTV: epg.xml (GitHub)",
     "https://raw.githubusercontent.com/jesus19120/tivimate-epg/main/epg_us2_locals_att_roku_us_aliases.xml.gz": "tivimate-epg: epg_us2_locals_att_roku_us_aliases.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/epg.xml": "BrazilTVEPG: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/plutotv.xml": "BrazilTVEPG: plutotv.xml (GitHub)",
-    "https://raw.githubusercontent.com/tv1973/xmltv_uk/master/epg.xml": "xmltv_uk: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/yuvakmandaldhyari-alt/my-epg/main/guide.xml": "my-epg: guide.xml (GitHub)",
-    "https://raw.githubusercontent.com/fasill232323-cloud/fasel-tv-guide/main/guide-review.xml": "fasel-tv-guide: guide-review.xml (GitHub)",
-    "https://raw.githubusercontent.com/JonaDev2026/xvb-playlists/main/epg/xvb-dvb-it.xml": "xvb-playlists: xvb-dvb-it.xml (GitHub)",
-    "https://raw.githubusercontent.com/JonaDev2026/xvb-playlists/main/epg/rakuten_it.xml": "xvb-playlists: rakuten_it.xml (GitHub)",
-    "https://raw.githubusercontent.com/JonaDev2026/xvb-playlists/main/epg/xvb-Pluto.xml": "xvb-playlists: xvb-Pluto.xml (GitHub)",
-    "https://raw.githubusercontent.com/JonaDev2026/xvb-playlists/main/epg/xvb-SamTv.xml": "xvb-playlists: xvb-SamTv.xml (GitHub)",
+    "https://raw.githubusercontent.com/22bw/fctv-epg/main/epg.xml": "fctv-epg: epg.xml (GitHub)",
     "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/pluto-tv/epg.xml": "IPTV_Master: epg.xml (GitHub)",
     "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/epg.xml": "IPTV_Master: epg.xml (GitHub)",
     "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/freelivesports-tv/epg.xml": "IPTV_Master: epg.xml (GitHub)",
@@ -8741,28 +8792,25 @@
     "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/WebGrabPlus-Master/config/siteini.pack/Denmark/dk.timefor.tv.channels.xml": "IPTV_Master: dk.timefor.tv.channels.xml (GitHub)",
     "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/WebGrabPlus-Master/config/siteini.pack/Sweden/se.timefor.tv.channels.xml": "IPTV_Master: se.timefor.tv.channels.xml (GitHub)",
     "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/WebGrabPlus-Master/config/siteini.pack/Brazil/tvmagazine.com.br.channels.xml": "IPTV_Master: tvmagazine.com.br.channels.xml (GitHub)",
+    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/all.xml": "i.mjh.nz: all.xml (GitHub)",
+    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/all/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/nzau/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/au/all/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/all.xml": "i.mjh.nz: all.xml (GitHub)",
+    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/nz/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Singtel/epg.xml": "i.mjh.nz: epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/yuvakmandaldhyari-alt/my-epg/main/guide.xml": "my-epg: guide.xml (GitHub)",
+    "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/epg.xml": "BrazilTVEPG: epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/limaalef/BrazilTVEPG/main/plutotv.xml": "BrazilTVEPG: plutotv.xml (GitHub)",
     "https://raw.githubusercontent.com/JulioCesarXY/EPG-TCL-Channel/main/tcl_epg.xml": "EPG-TCL-Channel: tcl_epg.xml (GitHub)",
     "https://raw.githubusercontent.com/bknbauer/amwaj-epg/main/arabic-tv.xml": "amwaj-epg: arabic-tv.xml (GitHub)",
     "https://raw.githubusercontent.com/bknbauer/amwaj-epg/main/channels/epgshare01.online_AE1_arabic-tv.channels.xml": "amwaj-epg: epgshare01.online_AE1_arabic-tv.channels.xml (GitHub)",
-    "https://raw.githubusercontent.com/spyd3rking/myepg/main/guide.xml": "myepg: guide.xml (GitHub)",
-    "https://raw.githubusercontent.com/Shadow-GR-Official/vodafone.gr-epg/main/data/epg.xml": "vodafone.gr-epg: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml": "BDIX-IPTV: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/Amitk2108/tiviate/main/docs/couchwave/test-epg.xml.gz": "tiviate: test-epg.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/gpx75/iptv-italia-ch/main/epg.xml": "iptv-italia-ch: epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/fasill232323-cloud/fasel-tv-guide/main/guide-review.xml": "fasel-tv-guide: guide-review.xml (GitHub)",
+    "https://raw.githubusercontent.com/arkulkarni/xmltv-guide/main/guide.xml": "xmltv-guide: guide.xml (GitHub)",
+    "https://raw.githubusercontent.com/arkulkarni/xmltv-guide/main/guide.xml.gz": "xmltv-guide: guide.xml.gz (GitHub)",
     "https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml": "Freeview-EPG: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/satashi2012/epg/main/light-epg.xml.gz": "epg: light-epg.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/satashi2012/epg/main/ssiptv.xml.gz": "epg: ssiptv.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/satashi2012/epg/main/epg.xml.gz": "epg: epg.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/faiqhayaza/tontonan-epg/main/iptvorg.channels.xml": "tontonan-epg: iptvorg.channels.xml (GitHub)",
-    "https://raw.githubusercontent.com/criand81-art/EPG/main/ZusEPG_Romania_corectat.xml": "EPG: ZusEPG_Romania_corectat.xml (GitHub)",
-    "https://raw.githubusercontent.com/JoaoCagao7/Strong-EPG/main/Strong-EPG-with-logos.xml.gz": "Strong-EPG: Strong-EPG-with-logos.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/KipkoechVictor3/MyEPG/main/filtered_epg.xml.gz": "MyEPG: filtered_epg.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/KipkoechVictor3/MyEPG/main/combined_epg.xml.gz": "MyEPG: combined_epg.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/amazeyourself/epg/main/epg/runntv.xml": "epg: runntv.xml (GitHub)",
-    "https://raw.githubusercontent.com/amazeyourself/epg/main/epg/runntv.xml.gz": "epg: runntv.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/amazeyourself/epg/main/epg/neotv.xml": "epg: neotv.xml (GitHub)",
-    "https://raw.githubusercontent.com/amazeyourself/epg/main/epg/kableone.xml": "epg: kableone.xml (GitHub)",
-    "https://raw.githubusercontent.com/amazeyourself/epg/main/epg/neotv.xml.gz": "epg: neotv.xml.gz (GitHub)",
+    "https://raw.githubusercontent.com/gpx75/iptv-italia-ch/main/epg.xml": "iptv-italia-ch: epg.xml (GitHub)",
     "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/docs/guide.xml": "EPGTalk: guide.xml (GitHub)",
     "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/guide.xml": "EPGTalk: guide.xml (GitHub)",
     "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/US_guide.xml.gz": "EPGTalk: US_guide.xml.gz (GitHub)",
@@ -8771,19 +8819,6 @@
     "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/docs/UK_guide.xml.gz": "EPGTalk: UK_guide.xml.gz (GitHub)",
     "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz": "EPGTalk: Latino_guide.xml.gz (GitHub)",
     "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/docs/Latino_guide.xml.gz": "EPGTalk: Latino_guide.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/iptv-org/epg/master/sites/epg.112114.xyz/__data__/content.xml": "epg: content.xml (GitHub)",
-    "https://raw.githubusercontent.com/iptv-org/epg/master/sites/tvpassport.com/tvpassport.com.channels.xml": "epg: tvpassport.com.channels.xml (GitHub)",
-    "https://raw.githubusercontent.com/iptv-org/epg/master/sites/sat.tv/sat.tv_ar.channels.xml": "epg: sat.tv_ar.channels.xml (GitHub)",
-    "https://raw.githubusercontent.com/iptv-org/epg/master/sites/ontvtonight.com/ontvtonight.com_us.channels.xml": "epg: ontvtonight.com_us.channels.xml (GitHub)",
-    "https://raw.githubusercontent.com/iptv-org/epg/master/sites/sat.tv/sat.tv_en.channels.xml": "epg: sat.tv_en.channels.xml (GitHub)",
-    "https://raw.githubusercontent.com/iptv-org/epg/master/sites/tvprofil.com/tvprofil.com.channels.xml": "epg: tvprofil.com.channels.xml (GitHub)",
-    "https://raw.githubusercontent.com/iptv-org/epg/master/sites/epgshare01.online/epgshare01.online_US_LOCALS2.channels.xml": "epg: epgshare01.online_US_LOCALS2.channels.xml (GitHub)",
-    "https://raw.githubusercontent.com/iptv-org/epg/master/sites/epg.iptvx.one/epg.iptvx.one.channels.xml": "epg: epg.iptvx.one.channels.xml (GitHub)",
-    "https://raw.githubusercontent.com/BuddyChewChew/multi-epg-light/main/epgs/light-epg.xml.gz": "multi-epg-light: light-epg.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/Shadow-GR-Official/magentatv-epg/main/data/epg.xml": "magentatv-epg: epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/erikrepp-hue/kemo-epg/main/kemo-custom-epg.xml.gz": "kemo-epg: kemo-custom-epg.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/erikrepp-hue/kemo-epg/main/data/kemo-epg-live.xml": "kemo-epg: kemo-epg-live.xml (GitHub)",
-    "https://raw.githubusercontent.com/erikrepp-hue/kemo-epg/main/data/kemo-epg-channels.xml": "kemo-epg: kemo-epg-channels.xml (GitHub)",
     "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml": "iptv-epg: jiotv.xml (GitHub)",
     "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml": "iptv-epg: airtel.xml (GitHub)",
     "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml": "iptv-epg: dishtv.xml (GitHub)",
@@ -8792,19 +8827,44 @@
     "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml": "iptv-epg: zee5.xml (GitHub)",
     "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml": "iptv-epg: yupptv.xml (GitHub)",
     "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml.gz": "iptv-epg: airtel.xml.gz (GitHub)",
+    "https://raw.githubusercontent.com/Amitk2108/tiviate/main/docs/couchwave/test-epg.xml.gz": "tiviate: test-epg.xml.gz (GitHub)",
+    "https://raw.githubusercontent.com/spyd3rking/myepg/main/guide.xml": "myepg: guide.xml (GitHub)",
+    "https://raw.githubusercontent.com/richardallensmith/japan-epg/main/output/epg.xml": "japan-epg: epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/Animenosekai/japanterebi-xmltv/main/guide.xml": "japanterebi-xmltv: guide.xml (GitHub)",
+    "https://raw.githubusercontent.com/Animenosekai/japanterebi-xmltv/main/partial/guide%40skyperfectv.xml": "japanterebi-xmltv: guide@skyperfectv.xml (GitHub)",
+    "https://raw.githubusercontent.com/Animenosekai/japanterebi-xmltv/main/partial/guide%40jcom.xml": "japanterebi-xmltv: guide@jcom.xml (GitHub)",
+    "https://raw.githubusercontent.com/Animenosekai/japanterebi-xmltv/main/partial/guide%40nhk.xml": "japanterebi-xmltv: guide@nhk.xml (GitHub)",
+    "https://raw.githubusercontent.com/Animenosekai/japanterebi-xmltv/main/partial/guide%40nhkworldpremium.xml": "japanterebi-xmltv: guide@nhkworldpremium.xml (GitHub)",
+    "https://raw.githubusercontent.com/Animenosekai/japanterebi-xmltv/main/partial/guide%40mxtv.xml": "japanterebi-xmltv: guide@mxtv.xml (GitHub)",
+    "https://raw.githubusercontent.com/satashi2012/epg/main/light-epg.xml.gz": "epg: light-epg.xml.gz (GitHub)",
+    "https://raw.githubusercontent.com/satashi2012/epg/main/ssiptv.xml.gz": "epg: ssiptv.xml.gz (GitHub)",
+    "https://raw.githubusercontent.com/satashi2012/epg/main/epg.xml.gz": "epg: epg.xml.gz (GitHub)",
+    "https://raw.githubusercontent.com/criand81-art/EPG/main/ZusEPG_Romania_corectat.xml": "EPG: ZusEPG_Romania_corectat.xml (GitHub)",
+    "https://raw.githubusercontent.com/JoaoCagao7/Strong-EPG/main/Strong-EPG-with-logos.xml.gz": "Strong-EPG: Strong-EPG-with-logos.xml.gz (GitHub)",
     "https://raw.githubusercontent.com/Eurotrasz/australia-epg/main/au_epg.xml": "australia-epg: au_epg.xml (GitHub)",
-    "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-main.xml.gz": "epg: epg-main.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-vivoplay-br.xml.gz": "epg: epg-vivoplay-br.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-nos-pt.xml.gz": "epg: epg-nos-pt.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-meo-pt.xml.gz": "epg: epg-meo-pt.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-orangetv-orange-es.xml.gz": "epg: epg-orangetv-orange-es.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-vodafone-pt.xml.gz": "epg: epg-vodafone-pt.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-raiplay.it.xml.gz": "epg: epg-raiplay.it.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-nowplayer-now-en-com.xml.gz": "epg: epg-nowplayer-now-en-com.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/kem0sab3/my-epg/main/epg.xml.gz": "my-epg: epg.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.xml": "iptv: TV.xml (GitHub)",
+    "https://raw.githubusercontent.com/erikrepp-hue/kemo-epg/main/kemo-custom-epg.xml.gz": "kemo-epg: kemo-custom-epg.xml.gz (GitHub)",
+    "https://raw.githubusercontent.com/erikrepp-hue/kemo-epg/main/data/kemo-epg-live.xml": "kemo-epg: kemo-epg-live.xml (GitHub)",
+    "https://raw.githubusercontent.com/erikrepp-hue/kemo-epg/main/data/kemo-epg-channels.xml": "kemo-epg: kemo-epg-channels.xml (GitHub)",
+    "https://raw.githubusercontent.com/nt74/epglist/main/guide.xml": "epglist: guide.xml (GitHub)",
+    "https://raw.githubusercontent.com/matrix3x65/tivimate-epg/main/guide.xml.gz": "tivimate-epg: guide.xml.gz (GitHub)",
+    "https://raw.githubusercontent.com/amazeyourself/epg/main/epg/runntv.xml": "epg: runntv.xml (GitHub)",
+    "https://raw.githubusercontent.com/amazeyourself/epg/main/epg/runntv.xml.gz": "epg: runntv.xml.gz (GitHub)",
+    "https://raw.githubusercontent.com/amazeyourself/epg/main/epg/neotv.xml": "epg: neotv.xml (GitHub)",
+    "https://raw.githubusercontent.com/amazeyourself/epg/main/epg/kableone.xml": "epg: kableone.xml (GitHub)",
+    "https://raw.githubusercontent.com/amazeyourself/epg/main/epg/neotv.xml.gz": "epg: neotv.xml.gz (GitHub)",
+    "https://raw.githubusercontent.com/KAWDHITHA-NIRMAL/Sri-Lanka-IPTV-EPG/main/DialogTv/Channels/Epg.xml": "Sri-Lanka-IPTV-EPG: Epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/KAWDHITHA-NIRMAL/Sri-Lanka-IPTV-EPG/main/DialogTv/Channels/2026-11-14/50.xml": "Sri-Lanka-IPTV-EPG: 50.xml (GitHub)",
+    "https://raw.githubusercontent.com/KAWDHITHA-NIRMAL/Sri-Lanka-IPTV-EPG/main/DialogTv/Channels/2026-11-15/50.xml": "Sri-Lanka-IPTV-EPG: 50.xml (GitHub)",
+    "https://raw.githubusercontent.com/KAWDHITHA-NIRMAL/Sri-Lanka-IPTV-EPG/main/DialogTv/Channels/2026-11-16/50.xml": "Sri-Lanka-IPTV-EPG: 50.xml (GitHub)",
+    "https://raw.githubusercontent.com/KAWDHITHA-NIRMAL/Sri-Lanka-IPTV-EPG/main/DialogTv/Channels/2026-11-17/50.xml": "Sri-Lanka-IPTV-EPG: 50.xml (GitHub)",
+    "https://raw.githubusercontent.com/KAWDHITHA-NIRMAL/Sri-Lanka-IPTV-EPG/main/DialogTv/Channels/2026-11-18/50.xml": "Sri-Lanka-IPTV-EPG: 50.xml (GitHub)",
+    "https://raw.githubusercontent.com/KAWDHITHA-NIRMAL/Sri-Lanka-IPTV-EPG/main/DialogTv/Channels/2026-11-13/50.xml": "Sri-Lanka-IPTV-EPG: 50.xml (GitHub)",
+    "https://raw.githubusercontent.com/KAWDHITHA-NIRMAL/Sri-Lanka-IPTV-EPG/main/DialogTv/Channels/2026-11-19/50.xml": "Sri-Lanka-IPTV-EPG: 50.xml (GitHub)",
+    "https://raw.githubusercontent.com/trapias/GuidaTV/main/epg/channels.xml": "GuidaTV: channels.xml (GitHub)",
+    "https://raw.githubusercontent.com/sosshal/gx-iptv/main/epg.xml": "gx-iptv: epg.xml (GitHub)",
     "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/tv-epg.xml.gz": "m3u-tv-list: tv-epg.xml.gz (GitHub)",
-    "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/kick-epg.xml": "m3u-tv-list: kick-epg.xml (GitHub)"
+    "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/kick-epg.xml": "m3u-tv-list: kick-epg.xml (GitHub)",
+    "https://raw.githubusercontent.com/913AycltFM/The-Mid-West-Plainsman-TV/main/The-Mid-West-Plainsman-TV.xml": "The-Mid-West-Plainsman-TV: The-Mid-West-Plainsman-TV.xml (GitHub)"
    }
   }
  },
@@ -8885,31 +8945,31 @@
    "t": 1796853402.8078566,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 42
+   "count": 43
   },
   "https://raw.githubusercontent.com/GhalebAldoboni/EPG-Guide/master/ArabicEPG.xml": {
    "t": 1796959513.0763369,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 14
+   "count": 15
   },
   "https://raw.githubusercontent.com/elevidallc/tv-guide-mirror/main/guides/es.xml": {
    "t": 1796994332.6962178,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 3
+   "count": 4
   },
   "https://raw.githubusercontent.com/elevidallc/tv-guide-mirror/main/guides/uk.xml": {
    "t": 1796997126.2883875,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 2
+   "count": 3
   },
   "https://raw.githubusercontent.com/elevidallc/tv-guide-mirror/main/guides/ca.xml": {
    "t": 1796997139.2651837,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 2
+   "count": 3
   }
  },
  "removed": {
