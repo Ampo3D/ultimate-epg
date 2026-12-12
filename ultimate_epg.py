@@ -3595,12 +3595,13 @@ def build_universal(xml_sources, wanted, now, start_cut, end_cut, playlist=None)
     for cid, alt in alts.items():  # the same code, other schedules: the one most guides agree on (CBCNews.ca)
         if not alt or cid not in chans or chans[cid]["picks"] or cid in hand:
             continue
-        kin = [e for c2 in family.get(code_family(cid), ()) if c2 != cid
-               for e in alts.get(c2, []) + voters.get(c2, []) if e.get("starts")]
-        if (len(alt) >= 2 or len(kin) >= 2) and len(alt) + len(kin) + len(voters.get(cid, ())) >= 3:  # JBS.us: two guides disagree, its JBS.us2 and JBS.us@SD copies say which is right
+        kc = [c2 for c2 in family.get(code_family(cid), ()) if c2 != cid]
+        kin = [e for c2 in kc for e in alts.get(c2, []) if e.get("starts")]
+        kv = [e for c2 in kc for e in voters.get(c2, []) if e.get("starts")]  # hand-picked-only guides: they vote, never win
+        if (len(alt) >= 2 or len(kin) + len(kv) >= 2) and len(alt) + len(kin) + len(kv) + len(voters.get(cid, ())) >= 3:  # JBS.us: two guides disagree, its JBS.us2 and JBS.us@SD copies say which is right
             was = chans[cid]
             own = voters.get(cid, ())
-            new = agreed_copy(was, alt + kin, own)  # JBS.us's other copy was 8 hours off: JBS.us2's schedule then
+            new = agreed_copy(was, alt + kin, list(own) + kv)  # JBS.us's other copy was 8 hours off: JBS.us2's schedule then
             if not any(new is a for a in alt):  # no copy of this code is right: no shows of its own, it joins the
                 new = dict(new, n=0, names=new["names"] + [n for n in was["names"] if n not in new["names"]])  # JBS group
             chans[cid] = new                                                   # and is filled from the agreed copy
