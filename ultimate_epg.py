@@ -667,6 +667,18 @@ RYTEC_DROP_RE = re.compile(r'\d{1,4}|M?\d{1,2}\+?|\d\d?\.(?:\s*\d\d?\.)*|"?(?-i:
 PLAIN_GENRE_RE = re.compile(r"\s*[^\W\d_]{3,}(?:[ -][^\W\d_]{3,})?\s*")  # one or two words, no digits
 RYTEC_TOK_RE = re.compile(r"\s*(?:[,/&;:]|\b(?:and|und|en|et|e|y)\b)\s*", re.I)
 RYTEC_VOCAB = {}  # guide file -> (genre words, parts many different shows share)
+INVENTED = set()  # guide files whose schedule is made up (see invented_schedule)
+
+
+def invented_schedule(ends_by, chans, shows):
+    """A made-up guide: 20+ channels, 3+ title endings each in half of them and each always at the same time of day
+    ('KGW 8 News Portland - Live Broadcast' at 00:00, '... - Evening Prime' at 12:00), and 80% of all upcoming shows
+    ending so (CeresLabX/us-tv, Dec 2026). 'Show - Part 3' at any hour is a real title.
+    ends_by: ending -> [channels set, shows, start times of day]."""
+    if chans < 20 or not shows:
+        return False
+    common = [v[1] for v in ends_by.values() if len(v[0]) >= 0.5 * chans and len(v[2]) <= 3]
+    return len(common) >= 3 and sum(common) >= 0.8 * shows
 RYTEC_ALL = [0, set()]  # every guide's genre words: "Documentary" alone is a genre in a guide that never names episodes too
 
 
@@ -943,7 +955,7 @@ def scan_xmltv(path, src=None):
     """Read a guide's channel list and check it actually has upcoming shows (times as published, clock fixes applied)."""
     idx, upcoming, last, per, langs, seen, parts, ends, starts, heads, lasts, firsts = {}, 0, None, {}, {}, {}, {}, {}, {}, {}, {}, {}
     rytec, plain, clocks, words = set(), {}, {}, {}
-    window_done = set()
+    window_done, ends_by = set(), {}
     now = datetime.now(timezone.utc)
     try:
         for el in iter_xmltv(path, ("channel", "programme")):
@@ -985,6 +997,13 @@ def scan_xmltv(path, src=None):
                         st1 += fix or timedelta(0)
                         clocks.setdefault(cid, []).append((said, st1.hour * 60 + st1.minute))
                     t = el.find("title")
+                    tt = (t.text or "") if t is not None else ""
+                    if " - " in tt:  # "<channel> - Evening Prime": a made-up guide's blocks (invented_schedule)
+                        e = ends_by.setdefault(tt.rsplit(" - ", 1)[1].strip().lower()[:40], [set(), 0, set()])
+                        e[0].add(cid)
+                        e[1] += 1
+                        if st0 and len(e[2]) < 10:
+                            e[2].add((st0.hour, st0.minute))
                     sub = el.findtext("sub-title") or ""
                     if "\u2551" in sub:  # learn this guide's genre words
                         rytec.add(((el.findtext("title") or "").strip().lower(), sub))
@@ -1022,6 +1041,13 @@ def scan_xmltv(path, src=None):
         if tl:
             info["tl"] = tl
     clock_check(idx, clocks, src)
+    INVENTED.discard(path)
+    if invented_schedule(ends_by, len(per), upcoming):  # nothing of it is used: its channels count as having no shows
+        INVENTED.add(path)
+        for info in idx.values():
+            info["n"] = 0
+        upcoming = 0
+        log(f"  made-up schedule ({len(per)} channels of '<name> - Evening Prime' blocks) - not used")
     fresh = bool(upcoming) and last is not None and last > now + timedelta(hours=2)
     g, p = rytec_learn(rytec) if src and src.get("id") else (set(), set())
     p |= {k for k, ts in plain.items() if len(ts) >= 5}  # one word under 5+ different shows: a genre, not an episode
@@ -2036,7 +2062,7 @@ def discover():
             backup = (not gain and guess_country(url, label) in priority
                       and sum(1 for cid, n in lineup.values() if (cid and cid in ids) or n in names) >= 5)
             rec.update(fresh=fresh, gain=len(gain), channels=len(idx),
-                       why="not a TV guide" if not idx else "out of date" if not fresh
+                       why="not a TV guide" if not idx else "invented schedule" if tmp in INVENTED else "out of date" if not fresh
                        else "covers nothing new" if not gain else "added")
         except Exception as ex:
             rec["why"] = str(ex)[:120]

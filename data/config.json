@@ -274983,8 +274983,13 @@
    "group": "Kids",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BabyFirstTV.us",
-   "how": "same code"
+   "guide": "BabyFirst.us",
+   "how": "manual",
+   "picked": "BabyFirst.us",
+   "backups": [
+    "BabyFirst.TV.us2"
+   ],
+   "manual": true
   },
   {
    "key": "babytv.es",
