@@ -13,8 +13,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278548.2006814,
-    "msg": "2884 guide channels, 10893 upcoming shows",
+    "time": 1797288953.6310236,
+    "msg": "2884 guide channels, 4176 upcoming shows",
     "until": 1797314556
    }
   },
@@ -31,8 +31,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278551.0252051,
-    "msg": "266 guide channels, 21749 upcoming shows",
+    "time": 1797288955.53736,
+    "msg": "266 guide channels, 21057 upcoming shows",
     "until": 1797639600
    }
   },
@@ -49,8 +49,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278551.883032,
-    "msg": "178 guide channels, 8017 upcoming shows",
+    "time": 1797288956.0764728,
+    "msg": "178 guide channels, 7643 upcoming shows",
     "until": 1797490800
    }
   },
@@ -67,8 +67,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278553.6572886,
-    "msg": "144 guide channels, 10932 upcoming shows",
+    "time": 1797288957.292745,
+    "msg": "144 guide channels, 10463 upcoming shows",
     "until": 1797508200
    }
   },
@@ -85,8 +85,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278558.264874,
-    "msg": "345 guide channels, 39211 upcoming shows",
+    "time": 1797288960.293722,
+    "msg": "345 guide channels, 38026 upcoming shows",
     "until": 1797730800
    }
   },
@@ -103,8 +103,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278560.7325912,
-    "msg": "254 guide channels, 21167 upcoming shows",
+    "time": 1797288961.9252005,
+    "msg": "254 guide channels, 20364 upcoming shows",
     "until": 1797515940
    }
   },
@@ -121,8 +121,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278568.327348,
-    "msg": "601 guide channels, 44343 upcoming shows",
+    "time": 1797288967.051606,
+    "msg": "601 guide channels, 42381 upcoming shows",
     "until": 1797512400
    }
   },
@@ -139,8 +139,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278575.2676034,
-    "msg": "751 guide channels, 49442 upcoming shows",
+    "time": 1797288971.6791658,
+    "msg": "751 guide channels, 47127 upcoming shows",
     "until": 1797508200
    }
   },
@@ -157,8 +157,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278576.0534337,
-    "msg": "138 guide channels, 6566 upcoming shows",
+    "time": 1797288972.1877215,
+    "msg": "138 guide channels, 6240 upcoming shows",
     "until": 1797476400
    }
   },
@@ -175,8 +175,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278577.0197408,
-    "msg": "94 guide channels, 10638 upcoming shows",
+    "time": 1797288972.8138142,
+    "msg": "94 guide channels, 10265 upcoming shows",
     "until": 1797566400
    }
   },
@@ -193,8 +193,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278585.5559852,
-    "msg": "1096 guide channels, 82280 upcoming shows",
+    "time": 1797288978.408213,
+    "msg": "1096 guide channels, 79532 upcoming shows",
     "until": 1797667200
    }
   },
@@ -211,8 +211,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278586.812496,
-    "msg": "217 guide channels, 11384 upcoming shows",
+    "time": 1797288979.2282364,
+    "msg": "217 guide channels, 11036 upcoming shows",
     "until": 1797591300
    }
   },
@@ -229,8 +229,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278587.7852037,
-    "msg": "166 guide channels, 8632 upcoming shows",
+    "time": 1797288979.8374097,
+    "msg": "166 guide channels, 8300 upcoming shows",
     "until": 0
    }
   },
@@ -247,8 +247,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278588.6895916,
-    "msg": "110 guide channels, 8361 upcoming shows",
+    "time": 1797288980.4187362,
+    "msg": "110 guide channels, 8072 upcoming shows",
     "until": 1797548400
    }
   },
@@ -265,8 +265,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278590.9501107,
-    "msg": "323 guide channels, 16707 upcoming shows",
+    "time": 1797288981.9214864,
+    "msg": "323 guide channels, 16072 upcoming shows",
     "until": 1797566400
    }
   },
@@ -283,8 +283,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278592.158657,
-    "msg": "143 guide channels, 11432 upcoming shows",
+    "time": 1797288982.683317,
+    "msg": "143 guide channels, 11007 upcoming shows",
     "until": 1797543000
    }
   },
@@ -301,8 +301,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278594.0475929,
-    "msg": "213 guide channels, 12482 upcoming shows",
+    "time": 1797288983.9415321,
+    "msg": "213 guide channels, 11753 upcoming shows",
     "until": 1797483540
    }
   },
@@ -319,8 +319,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278596.0450683,
-    "msg": "193 guide channels, 18050 upcoming shows",
+    "time": 1797288985.2617354,
+    "msg": "193 guide channels, 17461 upcoming shows",
     "until": 1797566400
    }
   },
@@ -337,8 +337,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278597.0831988,
-    "msg": "283 guide channels, 11143 upcoming shows",
+    "time": 1797288985.9159317,
+    "msg": "283 guide channels, 10677 upcoming shows",
     "until": 1797559200
    }
   },
@@ -355,8 +355,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278597.9796376,
-    "msg": "119 guide channels, 7900 upcoming shows",
+    "time": 1797288986.494024,
+    "msg": "119 guide channels, 7484 upcoming shows",
     "until": 1797487140
    }
   },
@@ -373,8 +373,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278606.4754214,
-    "msg": "946 guide channels, 73211 upcoming shows",
+    "time": 1797288992.038375,
+    "msg": "946 guide channels, 70692 upcoming shows",
     "until": 1797532199
    }
   },
@@ -391,8 +391,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278608.65054,
-    "msg": "557 guide channels, 18034 upcoming shows",
+    "time": 1797288993.375779,
+    "msg": "557 guide channels, 16191 upcoming shows",
     "until": 1797532199
    }
   },
@@ -409,8 +409,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278610.3046353,
-    "msg": "196 guide channels, 11733 upcoming shows",
+    "time": 1797288994.474486,
+    "msg": "196 guide channels, 11169 upcoming shows",
     "until": 1797549600
    }
   },
@@ -427,8 +427,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278610.4948235,
-    "msg": "25 guide channels, 1551 upcoming shows",
+    "time": 1797288994.5984101,
+    "msg": "25 guide channels, 1475 upcoming shows",
     "until": 1797503400
    }
   },
@@ -445,8 +445,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278611.383769,
-    "msg": "123 guide channels, 8635 upcoming shows",
+    "time": 1797288995.1754115,
+    "msg": "123 guide channels, 8505 upcoming shows",
     "until": 1797616800
    }
   },
@@ -463,8 +463,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278613.1688132,
-    "msg": "261 guide channels, 16396 upcoming shows",
+    "time": 1797288996.3224077,
+    "msg": "261 guide channels, 15701 upcoming shows",
     "until": 1797530400
    }
   },
@@ -481,8 +481,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278613.9645007,
-    "msg": "89 guide channels, 6664 upcoming shows",
+    "time": 1797288996.8521547,
+    "msg": "89 guide channels, 6447 upcoming shows",
     "until": 1797562800
    }
   },
@@ -499,8 +499,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278615.125052,
-    "msg": "105 guide channels, 11711 upcoming shows",
+    "time": 1797288997.6017785,
+    "msg": "105 guide channels, 11342 upcoming shows",
     "until": 1797590100
    }
   },
@@ -517,8 +517,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278616.690836,
-    "msg": "192 guide channels, 14284 upcoming shows",
+    "time": 1797288998.6236887,
+    "msg": "192 guide channels, 13820 upcoming shows",
     "until": 1797577200
    }
   },
@@ -535,8 +535,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278617.7935472,
-    "msg": "163 guide channels, 9167 upcoming shows",
+    "time": 1797288999.3506606,
+    "msg": "163 guide channels, 8749 upcoming shows",
     "until": 1797562800
    }
   },
@@ -553,8 +553,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278619.2327042,
-    "msg": "146 guide channels, 10673 upcoming shows",
+    "time": 1797289000.2996736,
+    "msg": "146 guide channels, 10281 upcoming shows",
     "until": 1797562800
    }
   },
@@ -571,8 +571,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278619.4983296,
-    "msg": "164 guide channels, 2517 upcoming shows",
+    "time": 1797289000.4705305,
+    "msg": "164 guide channels, 2434 upcoming shows",
     "until": 1797554580
    }
   },
@@ -589,8 +589,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278619.9186614,
-    "msg": "110 guide channels, 4585 upcoming shows",
+    "time": 1797289000.7339253,
+    "msg": "110 guide channels, 4420 upcoming shows",
     "until": 1797562800
    }
   },
@@ -607,8 +607,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278629.320992,
-    "msg": "636 guide channels, 94784 upcoming shows",
+    "time": 1797289006.8775985,
+    "msg": "636 guide channels, 92464 upcoming shows",
     "until": 1797717600
    }
   },
@@ -625,8 +625,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278631.1612105,
-    "msg": "178 guide channels, 11600 upcoming shows",
+    "time": 1797289008.1013813,
+    "msg": "178 guide channels, 11010 upcoming shows",
     "until": 1797497580
    }
   },
@@ -643,8 +643,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278634.591725,
-    "msg": "370 guide channels, 26221 upcoming shows",
+    "time": 1797289010.3445728,
+    "msg": "370 guide channels, 24979 upcoming shows",
     "until": 1797497999
    }
   },
@@ -661,8 +661,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278640.8655345,
-    "msg": "721 guide channels, 51011 upcoming shows",
+    "time": 1797289014.4192417,
+    "msg": "721 guide channels, 48626 upcoming shows",
     "until": 1797530400
    }
   },
@@ -679,8 +679,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278641.9797192,
-    "msg": "165 guide channels, 10881 upcoming shows",
+    "time": 1797289015.1288788,
+    "msg": "165 guide channels, 10472 upcoming shows",
     "until": 1797523020
    }
   },
@@ -697,8 +697,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278643.739057,
-    "msg": "217 guide channels, 14597 upcoming shows",
+    "time": 1797289016.306021,
+    "msg": "217 guide channels, 14099 upcoming shows",
     "until": 1797561000
    }
   },
@@ -715,8 +715,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278646.3789556,
-    "msg": "476 guide channels, 20782 upcoming shows",
+    "time": 1797289017.9914072,
+    "msg": "476 guide channels, 19473 upcoming shows",
     "until": 1797576300
    }
   },
@@ -733,8 +733,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278647.3340158,
-    "msg": "178 guide channels, 10417 upcoming shows",
+    "time": 1797289018.5858006,
+    "msg": "178 guide channels, 9890 upcoming shows",
     "until": 1797543900
    }
   },
@@ -751,8 +751,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278650.1439278,
-    "msg": "287 guide channels, 25794 upcoming shows",
+    "time": 1797289020.437876,
+    "msg": "287 guide channels, 24816 upcoming shows",
     "until": 1797570000
    }
   },
@@ -769,8 +769,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278653.6621425,
-    "msg": "521 guide channels, 19745 upcoming shows",
+    "time": 1797289022.843734,
+    "msg": "521 guide channels, 18825 upcoming shows",
     "until": 1797506100
    }
   },
@@ -787,8 +787,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278654.275348,
-    "msg": "151 guide channels, 2472 upcoming shows",
+    "time": 1797289023.2240887,
+    "msg": "151 guide channels, 1801 upcoming shows",
     "until": 1797314340
    }
   },
@@ -805,8 +805,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278655.5274255,
-    "msg": "145 guide channels, 7681 upcoming shows",
+    "time": 1797289024.0556152,
+    "msg": "145 guide channels, 7284 upcoming shows",
     "until": 1797465600
    }
   },
@@ -823,8 +823,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278661.3550787,
-    "msg": "437 guide channels, 49578 upcoming shows",
+    "time": 1797289027.9724934,
+    "msg": "437 guide channels, 48564 upcoming shows",
     "until": 1797742800
    }
   },
@@ -841,8 +841,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278662.7345984,
-    "msg": "174 guide channels, 9609 upcoming shows",
+    "time": 1797289028.88006,
+    "msg": "174 guide channels, 9240 upcoming shows",
     "until": 1797588000
    }
   },
@@ -859,8 +859,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278663.336337,
-    "msg": "118 guide channels, 6380 upcoming shows",
+    "time": 1797289029.272697,
+    "msg": "119 guide channels, 6273 upcoming shows",
     "until": 1798477200
    }
   },
@@ -877,8 +877,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278668.4583702,
-    "msg": "485 guide channels, 43098 upcoming shows",
+    "time": 1797289032.6881206,
+    "msg": "485 guide channels, 41789 upcoming shows",
     "until": 1798185600
    }
   },
@@ -895,8 +895,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278669.7319481,
-    "msg": "285 guide channels, 10052 upcoming shows",
+    "time": 1797289033.4808915,
+    "msg": "285 guide channels, 8948 upcoming shows",
     "until": 1797552000
    }
   },
@@ -913,8 +913,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278671.8670952,
-    "msg": "182 guide channels, 17940 upcoming shows",
+    "time": 1797289034.9012895,
+    "msg": "182 guide channels, 17442 upcoming shows",
     "until": 1797654600
    }
   },
@@ -931,9 +931,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278672.640592,
-    "msg": "258 guide channels, 5339 upcoming shows",
-    "until": 1797346800
+    "time": 1797289035.4153206,
+    "msg": "258 guide channels, 5464 upcoming shows",
+    "until": 1797357600
    }
   },
   {
@@ -949,8 +949,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278675.5237274,
-    "msg": "295 guide channels, 22116 upcoming shows",
+    "time": 1797289037.3340416,
+    "msg": "295 guide channels, 21406 upcoming shows",
     "until": 1797926400
    }
   },
@@ -967,9 +967,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278676.0283191,
-    "msg": "160 guide channels, 3224 upcoming shows",
-    "until": 1797346800
+    "time": 1797289037.6649597,
+    "msg": "160 guide channels, 3280 upcoming shows",
+    "until": 1797357600
    }
   },
   {
@@ -985,8 +985,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278678.2092304,
-    "msg": "412 guide channels, 18528 upcoming shows",
+    "time": 1797289039.0601277,
+    "msg": "412 guide channels, 17239 upcoming shows",
     "until": 1797552000
    }
   },
@@ -1003,8 +1003,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278681.6773212,
-    "msg": "485 guide channels, 23647 upcoming shows",
+    "time": 1797289041.3791223,
+    "msg": "485 guide channels, 22668 upcoming shows",
     "until": 1797548400
    }
   },
@@ -1021,8 +1021,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278699.2620308,
-    "msg": "782 guide channels, 162769 upcoming shows",
+    "time": 1797289053.2711964,
+    "msg": "782 guide channels, 160518 upcoming shows",
     "until": 1798034400
    }
   },
@@ -1039,8 +1039,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278702.078348,
-    "msg": "306 guide channels, 26077 upcoming shows",
+    "time": 1797289055.096932,
+    "msg": "306 guide channels, 25447 upcoming shows",
     "until": 1797757200
    }
   },
@@ -1057,8 +1057,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278705.3790133,
-    "msg": "167 guide channels, 26330 upcoming shows",
+    "time": 1797289057.3050704,
+    "msg": "167 guide channels, 25732 upcoming shows",
     "until": 1797724680
    }
   },
@@ -1075,8 +1075,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278705.7566602,
-    "msg": "37 guide channels, 4251 upcoming shows",
+    "time": 1797289057.5476773,
+    "msg": "37 guide channels, 4155 upcoming shows",
     "until": 1797811200
    }
   },
@@ -1093,8 +1093,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278717.2772987,
-    "msg": "1171 guide channels, 88558 upcoming shows",
+    "time": 1797289065.3136532,
+    "msg": "1171 guide channels, 85013 upcoming shows",
     "until": 1797526800
    }
   },
@@ -1111,8 +1111,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278718.998121,
-    "msg": "158 guide channels, 20454 upcoming shows",
+    "time": 1797289066.399466,
+    "msg": "158 guide channels, 19840 upcoming shows",
     "until": 1797879624
    }
   },
@@ -1129,8 +1129,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278722.3624983,
-    "msg": "225 guide channels, 41050 upcoming shows",
+    "time": 1797289068.5529995,
+    "msg": "225 guide channels, 40355 upcoming shows",
     "until": 1798501500
    }
   },
@@ -1147,9 +1147,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278726.8228478,
-    "msg": "297 guide channels, 46102 upcoming shows",
-    "until": 1797843180
+    "time": 1797289071.658247,
+    "msg": "304 guide channels, 47894 upcoming shows",
+    "until": 1797894000
    }
   },
   {
@@ -1165,8 +1165,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278732.5546396,
-    "msg": "223 guide channels, 34113 upcoming shows",
+    "time": 1797289075.6508663,
+    "msg": "223 guide channels, 33381 upcoming shows",
     "until": 1797732000
    }
   },
@@ -1179,12 +1179,12 @@
    "auto": true,
    "added": 1793368057.1022034,
    "gain": 3,
-   "fails": 0,
+   "fails": 1,
    "st": {
     "ok": true,
-    "fresh": true,
-    "time": 1797278736.3204436,
-    "msg": "4226 guide channels, 3670 upcoming shows",
+    "fresh": false,
+    "time": 1797289078.3735824,
+    "msg": "4226 guide channels, 3670 upcoming shows - OUT OF DATE, not used",
     "until": 0
    }
   },
@@ -1201,8 +1201,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278737.9222643,
-    "msg": "107 guide channels, 14447 upcoming shows",
+    "time": 1797289079.4356976,
+    "msg": "107 guide channels, 14107 upcoming shows",
     "until": 1797739200
    }
   },
@@ -1219,8 +1219,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278743.970938,
-    "msg": "1219 guide channels, 51754 upcoming shows",
+    "time": 1797289083.3334835,
+    "msg": "1219 guide channels, 49267 upcoming shows",
     "until": 1797476340
    }
   },
@@ -1237,8 +1237,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278745.301909,
-    "msg": "95 guide channels, 11947 upcoming shows",
+    "time": 1797289084.1950557,
+    "msg": "95 guide channels, 11713 upcoming shows",
     "until": 1797742800
    }
   },
@@ -1255,8 +1255,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278746.454857,
-    "msg": "151 guide channels, 7869 upcoming shows",
+    "time": 1797289084.9704463,
+    "msg": "151 guide channels, 7599 upcoming shows",
     "until": 1797721200
    }
   },
@@ -1273,8 +1273,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278749.5065458,
-    "msg": "312 guide channels, 28483 upcoming shows",
+    "time": 1797289086.929439,
+    "msg": "312 guide channels, 27541 upcoming shows",
     "until": 1797606000
    }
   },
@@ -1291,8 +1291,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278756.7261655,
-    "msg": "912 guide channels, 70294 upcoming shows",
+    "time": 1797289091.6602948,
+    "msg": "912 guide channels, 68059 upcoming shows",
     "until": 1797598800
    }
   },
@@ -1309,8 +1309,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278756.8651836,
-    "msg": "71 guide channels, 1103 upcoming shows",
+    "time": 1797289091.7513428,
+    "msg": "71 guide channels, 1071 upcoming shows",
     "until": 1797483540
    }
   },
@@ -1327,8 +1327,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278757.5227306,
-    "msg": "97 guide channels, 6579 upcoming shows",
+    "time": 1797289092.1671937,
+    "msg": "97 guide channels, 6277 upcoming shows",
     "until": 1797487200
    }
   },
@@ -1345,8 +1345,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278760.4514349,
-    "msg": "195 guide channels, 21467 upcoming shows",
+    "time": 1797289094.131584,
+    "msg": "195 guide channels, 20896 upcoming shows",
     "until": 1797670380
    }
   },
@@ -1363,8 +1363,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278761.5534568,
-    "msg": "127 guide channels, 8363 upcoming shows",
+    "time": 1797289094.895015,
+    "msg": "127 guide channels, 8079 upcoming shows",
     "until": 1797566400
    }
   },
@@ -1381,8 +1381,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278765.260514,
-    "msg": "212 guide channels, 28664 upcoming shows",
+    "time": 1797289097.4122202,
+    "msg": "212 guide channels, 27918 upcoming shows",
     "until": 1797724800
    }
   },
@@ -1399,8 +1399,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278772.9908078,
-    "msg": "443 guide channels, 62605 upcoming shows",
+    "time": 1797289102.6018786,
+    "msg": "443 guide channels, 61034 upcoming shows",
     "until": 1797655860
    }
   },
@@ -1417,8 +1417,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278774.8156605,
-    "msg": "265 guide channels, 12945 upcoming shows",
+    "time": 1797289103.7941642,
+    "msg": "265 guide channels, 12101 upcoming shows",
     "until": 1797663600
    }
   },
@@ -1435,8 +1435,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278777.2452593,
-    "msg": "152 guide channels, 20797 upcoming shows",
+    "time": 1797289105.4228787,
+    "msg": "152 guide channels, 20266 upcoming shows",
     "until": 1797656400
    }
   },
@@ -1453,8 +1453,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278780.5787566,
-    "msg": "258 guide channels, 23312 upcoming shows",
+    "time": 1797289107.6956534,
+    "msg": "258 guide channels, 22821 upcoming shows",
     "until": 1797748200
    }
   },
@@ -1471,8 +1471,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278782.2769449,
-    "msg": "148 guide channels, 14500 upcoming shows",
+    "time": 1797289108.8216677,
+    "msg": "148 guide channels, 14111 upcoming shows",
     "until": 1797652800
    }
   },
@@ -1489,8 +1489,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278784.0957718,
-    "msg": "154 guide channels, 14235 upcoming shows",
+    "time": 1797289110.0370963,
+    "msg": "154 guide channels, 13769 upcoming shows",
     "until": 1797638700
    }
   },
@@ -1507,8 +1507,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278785.8830922,
-    "msg": "175 guide channels, 15329 upcoming shows",
+    "time": 1797289111.2159123,
+    "msg": "175 guide channels, 14934 upcoming shows",
     "until": 1797695700
    }
   },
@@ -1525,8 +1525,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278786.7284985,
-    "msg": "87 guide channels, 6509 upcoming shows",
+    "time": 1797289111.778142,
+    "msg": "87 guide channels, 6263 upcoming shows",
     "until": 1797566400
    }
   },
@@ -1543,8 +1543,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278794.6089425,
-    "msg": "705 guide channels, 60687 upcoming shows",
+    "time": 1797289117.0033572,
+    "msg": "705 guide channels, 59214 upcoming shows",
     "until": 1797670800
    }
   },
@@ -1561,8 +1561,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278795.8123984,
-    "msg": "174 guide channels, 9022 upcoming shows",
+    "time": 1797289117.8013809,
+    "msg": "174 guide channels, 8761 upcoming shows",
     "until": 1797710400
    }
   },
@@ -1579,8 +1579,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278798.6047904,
-    "msg": "248 guide channels, 22624 upcoming shows",
+    "time": 1797289119.659916,
+    "msg": "248 guide channels, 21983 upcoming shows",
     "until": 1797652800
    }
   },
@@ -1597,8 +1597,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278799.7014968,
-    "msg": "142 guide channels, 7010 upcoming shows",
+    "time": 1797289120.3961172,
+    "msg": "142 guide channels, 6669 upcoming shows",
     "until": 1797638220
    }
   },
@@ -1615,8 +1615,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278853.104196,
-    "msg": "6575 guide channels, 429137 upcoming shows",
+    "time": 1797289155.7265108,
+    "msg": "6575 guide channels, 410661 upcoming shows",
     "until": 1797872400
    }
   },
@@ -1633,8 +1633,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278868.1334124,
-    "msg": "738 guide channels, 113866 upcoming shows",
+    "time": 1797289166.0449293,
+    "msg": "738 guide channels, 112074 upcoming shows",
     "until": 1797872400
    }
   },
@@ -1651,8 +1651,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278883.7094216,
-    "msg": "1309 guide channels, 126861 upcoming shows",
+    "time": 1797289176.522594,
+    "msg": "1309 guide channels, 123149 upcoming shows",
     "until": 1797853500
    }
   },
@@ -1669,8 +1669,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278888.1110802,
-    "msg": "271 guide channels, 58635 upcoming shows",
+    "time": 1797289179.3487859,
+    "msg": "271 guide channels, 57839 upcoming shows",
     "until": 1797966000
    }
   },
@@ -1687,8 +1687,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278899.4132636,
-    "msg": "560 guide channels, 90317 upcoming shows",
+    "time": 1797289186.9959326,
+    "msg": "560 guide channels, 88887 upcoming shows",
     "until": 1797853500
    }
   },
@@ -1705,8 +1705,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278904.2269657,
-    "msg": "696 guide channels, 47280 upcoming shows",
+    "time": 1797289190.0612552,
+    "msg": "696 guide channels, 45208 upcoming shows",
     "until": 1797552000
    }
   },
@@ -1719,11 +1719,11 @@
    "auto": true,
    "added": 1793440523.7942295,
    "gain": 6,
-   "fails": 5,
+   "fails": 6,
    "st": {
     "ok": true,
     "fresh": false,
-    "time": 1797278904.2793565,
+    "time": 1797289190.0995154,
     "msg": "195 guide channels, 0 upcoming shows - OUT OF DATE, not used",
     "until": 0
    }
@@ -1741,8 +1741,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278910.5887716,
-    "msg": "370 guide channels, 65890 upcoming shows",
+    "time": 1797289194.20778,
+    "msg": "370 guide channels, 64827 upcoming shows",
     "until": 1797838200
    }
   },
@@ -1759,8 +1759,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797278984.7945716,
-    "msg": "9105 guide channels, 604892 upcoming shows",
+    "time": 1797289243.8969078,
+    "msg": "9105 guide channels, 580605 upcoming shows",
     "until": 1797872400
    }
   },
@@ -1777,8 +1777,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279007.4796476,
-    "msg": "2966 guide channels, 181711 upcoming shows",
+    "time": 1797289258.9431264,
+    "msg": "2966 guide channels, 174767 upcoming shows",
     "until": 1797858000
    }
   },
@@ -1795,8 +1795,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279007.7186377,
-    "msg": "39 guide channels, 2354 upcoming shows",
+    "time": 1797289259.1003697,
+    "msg": "39 guide channels, 2290 upcoming shows",
     "until": 1797681600
    }
   },
@@ -1813,8 +1813,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279012.6362166,
-    "msg": "759 guide channels, 48869 upcoming shows",
+    "time": 1797289262.201909,
+    "msg": "759 guide channels, 45780 upcoming shows",
     "until": 1797441360
    }
   },
@@ -1831,8 +1831,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279024.6577609,
-    "msg": "595 guide channels, 93611 upcoming shows",
+    "time": 1797289270.4354832,
+    "msg": "595 guide channels, 91814 upcoming shows",
     "until": 1797872400
    }
   },
@@ -1849,8 +1849,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279026.2987447,
-    "msg": "397 guide channels, 17622 upcoming shows",
+    "time": 1797289271.5182362,
+    "msg": "397 guide channels, 16919 upcoming shows",
     "until": 1797534000
    }
   },
@@ -1867,8 +1867,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279028.1956615,
-    "msg": "240 guide channels, 15538 upcoming shows",
+    "time": 1797289272.7550638,
+    "msg": "240 guide channels, 14724 upcoming shows",
     "until": 1797528600
    }
   },
@@ -1885,8 +1885,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279029.8727813,
-    "msg": "227 guide channels, 12733 upcoming shows",
+    "time": 1797289273.8414688,
+    "msg": "227 guide channels, 12102 upcoming shows",
     "until": 1797479100
    }
   },
@@ -1903,8 +1903,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279030.2338612,
-    "msg": "130 guide channels, 3605 upcoming shows",
+    "time": 1797289274.0680323,
+    "msg": "130 guide channels, 3365 upcoming shows",
     "until": 1797454800
    }
   },
@@ -1921,8 +1921,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279052.9867063,
-    "msg": "3313 guide channels, 273945 upcoming shows",
+    "time": 1797289288.4800596,
+    "msg": "3313 guide channels, 266061 upcoming shows",
     "until": 1807322400
    }
   },
@@ -1939,9 +1939,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279058.4232628,
-    "msg": "1279 guide channels, 30738 upcoming shows",
-    "until": 1798457100
+    "time": 1797289292.2795587,
+    "msg": "1276 guide channels, 39782 upcoming shows",
+    "until": 1798544700
    }
   },
   {
@@ -1957,8 +1957,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279060.640799,
-    "msg": "346 guide channels, 5624 upcoming shows",
+    "time": 1797289293.7859643,
+    "msg": "346 guide channels, 4853 upcoming shows",
     "until": 1797399000
    }
   },
@@ -1975,8 +1975,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279091.3520792,
-    "msg": "1647 guide channels, 230045 upcoming shows",
+    "time": 1797289314.7684474,
+    "msg": "1647 guide channels, 224548 upcoming shows",
     "until": 1799096495
    }
   },
@@ -1993,8 +1993,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279095.597579,
-    "msg": "521 guide channels, 42394 upcoming shows",
+    "time": 1797289317.5354488,
+    "msg": "521 guide channels, 40653 upcoming shows",
     "until": 1797872400
    }
   },
@@ -2011,8 +2011,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279102.0817194,
-    "msg": "1038 guide channels, 58694 upcoming shows",
+    "time": 1797289321.6867788,
+    "msg": "1038 guide channels, 55145 upcoming shows",
     "until": 1797620400
    }
   },
@@ -2025,11 +2025,11 @@
    "auto": true,
    "added": 1793703798.4627178,
    "gain": 48,
-   "fails": 5,
+   "fails": 6,
    "st": {
     "ok": true,
     "fresh": false,
-    "time": 1797279102.1075747,
+    "time": 1797289321.7062917,
     "msg": "707 guide channels, 0 upcoming shows - OUT OF DATE, not used",
     "until": 0
    }
@@ -2047,8 +2047,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279113.0394523,
-    "msg": "1404 guide channels, 106443 upcoming shows",
+    "time": 1797289328.7776425,
+    "msg": "1404 guide channels, 102423 upcoming shows",
     "until": 1797739140
    }
   },
@@ -2065,8 +2065,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279120.713621,
-    "msg": "643 guide channels, 76909 upcoming shows",
+    "time": 1797289333.7806585,
+    "msg": "643 guide channels, 74413 upcoming shows",
     "until": 1797955200
    }
   },
@@ -2083,8 +2083,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279157.9781485,
-    "msg": "2660 guide channels, 218951 upcoming shows",
+    "time": 1797289359.2019596,
+    "msg": "2660 guide channels, 208575 upcoming shows",
     "until": 1797573600
    }
   },
@@ -2101,8 +2101,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279162.3142421,
-    "msg": "807 guide channels, 28448 upcoming shows",
+    "time": 1797289361.8297217,
+    "msg": "807 guide channels, 33227 upcoming shows",
     "until": 1797654600
    }
   },
@@ -2119,8 +2119,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279164.9000907,
-    "msg": "855 guide channels, 29324 upcoming shows",
+    "time": 1797289363.4081182,
+    "msg": "855 guide channels, 26967 upcoming shows",
     "until": 1797897600
    }
   },
@@ -2137,8 +2137,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279165.1236167,
-    "msg": "27 guide channels, 1492 upcoming shows",
+    "time": 1797289363.5641122,
+    "msg": "27 guide channels, 1433 upcoming shows",
     "until": 1797548400
    }
   },
@@ -2151,11 +2151,11 @@
    "auto": true,
    "added": 1793979267.5282795,
    "gain": 45,
-   "fails": 1,
+   "fails": 2,
    "st": {
     "ok": true,
     "fresh": false,
-    "time": 1797279165.3574579,
+    "time": 1797289363.732753,
     "msg": "342 guide channels, 0 upcoming shows - OUT OF DATE, not used",
     "until": 0
    }
@@ -2173,8 +2173,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279166.4014807,
-    "msg": "109 guide channels, 8232 upcoming shows",
+    "time": 1797289364.4303396,
+    "msg": "109 guide channels, 7973 upcoming shows",
     "until": 1797660000
    }
   },
@@ -2191,8 +2191,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279167.4148304,
-    "msg": "464 guide channels, 6052 upcoming shows",
+    "time": 1797289365.0474067,
+    "msg": "464 guide channels, 4417 upcoming shows",
     "until": 1797354000
    }
   },
@@ -2209,8 +2209,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279167.8802567,
-    "msg": "117 guide channels, 5225 upcoming shows",
+    "time": 1797289365.3308597,
+    "msg": "117 guide channels, 4875 upcoming shows",
     "until": 1797452760
    }
   },
@@ -2227,8 +2227,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279168.2922966,
-    "msg": "172 guide channels, 3782 upcoming shows",
+    "time": 1797289365.5705543,
+    "msg": "172 guide channels, 3237 upcoming shows",
     "until": 1797616500
    }
   },
@@ -2245,27 +2245,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279247.3573916,
-    "msg": "5561 guide channels, 489570 upcoming shows",
+    "time": 1797289420.7414234,
+    "msg": "5561 guide channels, 467438 upcoming shows",
     "until": 1807336800
-   }
-  },
-  {
-   "id": "afd7ce5a",
-   "type": "xmltv",
-   "name": "sk-cz-epg: epg.xml.gz (GitHub)",
-   "url": "https://raw.githubusercontent.com/kozmali/sk-cz-epg/main/epg.xml.gz",
-   "enabled": true,
-   "auto": true,
-   "added": 1794169105.3109016,
-   "gain": 41,
-   "fails": 6,
-   "st": {
-    "ok": false,
-    "fresh": true,
-    "time": 1797159210.5529144,
-    "msg": "HTTP Error 404: Not Found",
-    "until": 1801432800
    }
   },
   {
@@ -2281,8 +2263,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279250.009454,
-    "msg": "536 guide channels, 25419 upcoming shows",
+    "time": 1797289422.4054863,
+    "msg": "536 guide channels, 23507 upcoming shows",
     "until": 1797620400
    }
   },
@@ -2299,8 +2281,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279256.1808054,
-    "msg": "431 guide channels, 61604 upcoming shows",
+    "time": 1797289426.511221,
+    "msg": "431 guide channels, 60400 upcoming shows",
     "until": 1797896640
    }
   },
@@ -2317,9 +2299,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279256.338109,
-    "msg": "12 guide channels, 644 upcoming shows",
-    "until": 1797419016
+    "time": 1797289426.6241286,
+    "msg": "12 guide channels, 752 upcoming shows",
+    "until": 1797452021
    }
   },
   {
@@ -2335,8 +2317,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279256.6234255,
-    "msg": "26 guide channels, 2696 upcoming shows",
+    "time": 1797289426.8106956,
+    "msg": "26 guide channels, 2628 upcoming shows",
     "until": 1797730080
    }
   },
@@ -2353,8 +2335,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279256.7727008,
-    "msg": "48 guide channels, 1063 upcoming shows",
+    "time": 1797289426.9055922,
+    "msg": "48 guide channels, 975 upcoming shows",
     "until": 1797526800
    }
   },
@@ -2371,8 +2353,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279258.0593073,
-    "msg": "125 guide channels, 17457 upcoming shows",
+    "time": 1797289427.7272623,
+    "msg": "125 guide channels, 17095 upcoming shows",
     "until": 1797879624
    }
   },
@@ -2389,8 +2371,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279258.517898,
-    "msg": "105 guide channels, 2703 upcoming shows",
+    "time": 1797289428.0134826,
+    "msg": "105 guide channels, 2320 upcoming shows",
     "until": 1797372000
    }
   },
@@ -2407,8 +2389,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279264.1611123,
-    "msg": "1611 guide channels, 53699 upcoming shows",
+    "time": 1797289431.534873,
+    "msg": "1611 guide channels, 50814 upcoming shows",
     "until": 1797489300
    }
   },
@@ -2425,8 +2407,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279265.817835,
-    "msg": "196 guide channels, 11704 upcoming shows",
+    "time": 1797289432.6255772,
+    "msg": "196 guide channels, 11109 upcoming shows",
     "until": 1797549600
    }
   },
@@ -2443,8 +2425,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279266.7226696,
-    "msg": "117 guide channels, 8397 upcoming shows",
+    "time": 1797289433.21113,
+    "msg": "117 guide channels, 7986 upcoming shows",
     "until": 1797530978
    }
   },
@@ -2457,13 +2439,13 @@
    "auto": true,
    "added": 1794448354.1055882,
    "gain": 5,
-   "fails": 0,
+   "fails": 1,
    "st": {
     "ok": true,
-    "fresh": true,
-    "time": 1797279266.946052,
-    "msg": "130 guide channels, 276 upcoming shows",
-    "until": 1797291363
+    "fresh": false,
+    "time": 1797289433.348652,
+    "msg": "130 guide channels, 3 upcoming shows - OUT OF DATE, not used",
+    "until": 0
    }
   },
   {
@@ -2475,11 +2457,11 @@
    "auto": true,
    "added": 1794448354.7803998,
    "gain": 3,
-   "fails": 2,
+   "fails": 3,
    "st": {
     "ok": true,
     "fresh": false,
-    "time": 1797279267.0416071,
+    "time": 1797289433.4144242,
     "msg": "197 guide channels, 0 upcoming shows - OUT OF DATE, not used",
     "until": 0
    }
@@ -2497,8 +2479,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279269.8596923,
-    "msg": "460 guide channels, 25944 upcoming shows",
+    "time": 1797289435.2359662,
+    "msg": "460 guide channels, 25075 upcoming shows",
     "until": 1797867900
    }
   },
@@ -2515,9 +2497,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279272.5326872,
-    "msg": "244 guide channels, 5214 upcoming shows",
-    "until": 1797379200
+    "time": 1797289437.2497964,
+    "msg": "244 guide channels, 10682 upcoming shows",
+    "until": 1797468600
    }
   },
   {
@@ -2533,8 +2515,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279273.437028,
-    "msg": "82 guide channels, 7606 upcoming shows",
+    "time": 1797289437.8342328,
+    "msg": "82 guide channels, 7302 upcoming shows",
     "until": 1797843600
    }
   },
@@ -2551,8 +2533,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279279.5301266,
-    "msg": "415 guide channels, 65864 upcoming shows",
+    "time": 1797289441.7763488,
+    "msg": "415 guide channels, 64091 upcoming shows",
     "until": 1797811200
    }
   },
@@ -2569,8 +2551,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279280.7732284,
-    "msg": "143 guide channels, 8784 upcoming shows",
+    "time": 1797289442.596973,
+    "msg": "143 guide channels, 8364 upcoming shows",
     "until": 1797570000
    }
   },
@@ -2587,8 +2569,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279286.8981135,
-    "msg": "99 guide channels, 53150 upcoming shows",
+    "time": 1797289446.6695607,
+    "msg": "99 guide channels, 52875 upcoming shows",
     "until": 1802595900
    }
   },
@@ -2605,8 +2587,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279287.1910179,
-    "msg": "45 guide channels, 2929 upcoming shows",
+    "time": 1797289446.8549933,
+    "msg": "45 guide channels, 2778 upcoming shows",
     "until": 1797492600
    }
   },
@@ -2623,8 +2605,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279287.4472737,
-    "msg": "35 guide channels, 2402 upcoming shows",
+    "time": 1797289447.0157537,
+    "msg": "35 guide channels, 2272 upcoming shows",
     "until": 1797494400
    }
   },
@@ -2641,8 +2623,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279288.9773333,
-    "msg": "210 guide channels, 10294 upcoming shows",
+    "time": 1797289448.0196507,
+    "msg": "210 guide channels, 9399 upcoming shows",
     "until": 1797411600
    }
   },
@@ -2659,8 +2641,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279291.4619608,
-    "msg": "149 guide channels, 22288 upcoming shows",
+    "time": 1797289449.6522937,
+    "msg": "149 guide channels, 21793 upcoming shows",
     "until": 1797818400
    }
   },
@@ -2677,8 +2659,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279293.2172127,
-    "msg": "161 guide channels, 20463 upcoming shows",
+    "time": 1797289450.7776804,
+    "msg": "161 guide channels, 20049 upcoming shows",
     "until": 1797820200
    }
   },
@@ -2695,9 +2677,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279347.7125525,
-    "msg": "20340 guide channels, 431504 upcoming shows",
-    "until": 1797824640
+    "time": 1797289486.0564063,
+    "msg": "20323 guide channels, 525625 upcoming shows",
+    "until": 1797885840
    }
   },
   {
@@ -2713,8 +2695,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279381.1800263,
-    "msg": "7749 guide channels, 294024 upcoming shows",
+    "time": 1797289507.4631715,
+    "msg": "7749 guide channels, 277775 upcoming shows",
     "until": 1797519600
    }
   },
@@ -2731,8 +2713,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279383.2129529,
-    "msg": "256 guide channels, 14075 upcoming shows",
+    "time": 1797289508.8173213,
+    "msg": "256 guide channels, 13331 upcoming shows",
     "until": 1797483600
    }
   },
@@ -2749,8 +2731,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279387.3818812,
-    "msg": "408 guide channels, 34995 upcoming shows",
+    "time": 1797289511.5714853,
+    "msg": "408 guide channels, 33444 upcoming shows",
     "until": 1797598800
    }
   },
@@ -2767,8 +2749,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279389.283791,
-    "msg": "52 guide channels, 13053 upcoming shows",
+    "time": 1797289512.8849814,
+    "msg": "52 guide channels, 12910 upcoming shows",
     "until": 1798156500
    }
   },
@@ -2785,8 +2767,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279404.5162725,
-    "msg": "523 guide channels, 139463 upcoming shows",
+    "time": 1797289522.9509153,
+    "msg": "527 guide channels, 136795 upcoming shows",
     "until": 1797818400
    }
   },
@@ -2803,8 +2785,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279448.2262979,
-    "msg": "3205 guide channels, 222366 upcoming shows",
+    "time": 1797289553.126804,
+    "msg": "3205 guide channels, 215205 upcoming shows",
     "until": 1797829200
    }
   },
@@ -2821,8 +2803,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279468.7150373,
-    "msg": "4437 guide channels, 151955 upcoming shows",
+    "time": 1797289566.4715438,
+    "msg": "4437 guide channels, 137666 upcoming shows",
     "until": 1797440400
    }
   },
@@ -2839,8 +2821,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279511.499109,
-    "msg": "3205 guide channels, 222345 upcoming shows",
+    "time": 1797289596.0950983,
+    "msg": "3205 guide channels, 215187 upcoming shows",
     "until": 1797829200
    }
   },
@@ -2857,8 +2839,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279513.3459275,
-    "msg": "333 guide channels, 20057 upcoming shows",
+    "time": 1797289597.2750201,
+    "msg": "333 guide channels, 19294 upcoming shows",
     "until": 1797782400
    }
   },
@@ -2875,9 +2857,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279513.7576358,
-    "msg": "105 guide channels, 1538 upcoming shows",
-    "until": 1797462300
+    "time": 1797289597.6025412,
+    "msg": "105 guide channels, 3206 upcoming shows",
+    "until": 1797549600
    }
   },
   {
@@ -2893,8 +2875,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279516.538977,
-    "msg": "322 guide channels, 10939 upcoming shows",
+    "time": 1797289599.5112083,
+    "msg": "322 guide channels, 10497 upcoming shows",
     "until": 1797718380
    }
   },
@@ -2911,8 +2893,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279516.6205177,
-    "msg": "129 guide channels, 9 upcoming shows",
+    "time": 1797289599.5696995,
+    "msg": "129 guide channels, 3 upcoming shows",
     "until": 0
    }
   },
@@ -2929,8 +2911,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279518.0633342,
-    "msg": "261 guide channels, 14686 upcoming shows",
+    "time": 1797289600.4954515,
+    "msg": "261 guide channels, 13993 upcoming shows",
     "until": 1797519600
    }
   },
@@ -2947,8 +2929,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279519.0491745,
-    "msg": "130 guide channels, 6587 upcoming shows",
+    "time": 1797289601.1411898,
+    "msg": "130 guide channels, 6242 upcoming shows",
     "until": 1797472800
    }
   },
@@ -2965,8 +2947,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279567.9566078,
-    "msg": "8847 guide channels, 521399 upcoming shows",
+    "time": 1797289632.5059059,
+    "msg": "8847 guide channels, 508726 upcoming shows",
     "until": 1797872400
    }
   },
@@ -2983,8 +2965,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279570.116863,
-    "msg": "657 guide channels, 23393 upcoming shows",
+    "time": 1797289633.904718,
+    "msg": "657 guide channels, 22530 upcoming shows",
     "until": 1797753600
    }
   },
@@ -3001,8 +2983,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279570.9523923,
-    "msg": "149 guide channels, 4678 upcoming shows",
+    "time": 1797289634.4441452,
+    "msg": "149 guide channels, 4191 upcoming shows",
     "until": 1797387300
    }
   },
@@ -3019,8 +3001,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279571.4883516,
-    "msg": "161 guide channels, 3957 upcoming shows",
+    "time": 1797289634.7674432,
+    "msg": "161 guide channels, 3545 upcoming shows",
     "until": 1797400500
    }
   },
@@ -3037,8 +3019,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279573.2343402,
-    "msg": "52 guide channels, 13053 upcoming shows",
+    "time": 1797289635.9542146,
+    "msg": "52 guide channels, 12910 upcoming shows",
     "until": 1798156500
    }
   },
@@ -3055,8 +3037,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279574.2181847,
-    "msg": "115 guide channels, 5074 upcoming shows",
+    "time": 1797289636.61954,
+    "msg": "115 guide channels, 4610 upcoming shows",
     "until": 1797404400
    }
   },
@@ -3073,8 +3055,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279595.6490946,
-    "msg": "932 guide channels, 79630 upcoming shows",
+    "time": 1797289651.3992434,
+    "msg": "932 guide channels, 77704 upcoming shows",
     "until": 1798444800
    }
   },
@@ -3091,8 +3073,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279609.8436222,
-    "msg": "924 guide channels, 70272 upcoming shows",
+    "time": 1797289660.9763553,
+    "msg": "924 guide channels, 68346 upcoming shows",
     "until": 1797840000
    }
   },
@@ -3109,8 +3091,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279615.9796982,
-    "msg": "534 guide channels, 40892 upcoming shows",
+    "time": 1797289665.0727618,
+    "msg": "534 guide channels, 39120 upcoming shows",
     "until": 1797726600
    }
   },
@@ -3127,8 +3109,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279618.4104495,
-    "msg": "366 guide channels, 28689 upcoming shows",
+    "time": 1797289666.6245139,
+    "msg": "388 guide channels, 28418 upcoming shows",
     "until": 1801980000
    }
   },
@@ -3145,8 +3127,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279621.8722103,
-    "msg": "464 guide channels, 25841 upcoming shows",
+    "time": 1797289668.9040763,
+    "msg": "464 guide channels, 24507 upcoming shows",
     "until": 1797494399
    }
   },
@@ -3163,8 +3145,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279622.491113,
-    "msg": "69 guide channels, 5473 upcoming shows",
+    "time": 1797289669.2996795,
+    "msg": "69 guide channels, 5263 upcoming shows",
     "until": 1797739200
    }
   },
@@ -3181,8 +3163,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279626.9881449,
-    "msg": "622 guide channels, 26631 upcoming shows",
+    "time": 1797289672.282567,
+    "msg": "622 guide channels, 24420 upcoming shows",
     "until": 1797462000
    }
   },
@@ -3199,8 +3181,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279629.0231442,
-    "msg": "343 guide channels, 18813 upcoming shows",
+    "time": 1797289673.582886,
+    "msg": "343 guide channels, 17659 upcoming shows",
     "until": 1797512400
    }
   },
@@ -3217,8 +3199,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279629.6843548,
-    "msg": "65 guide channels, 6248 upcoming shows",
+    "time": 1797289674.0141907,
+    "msg": "65 guide channels, 5932 upcoming shows",
     "until": 1797556500
    }
   },
@@ -3231,11 +3213,11 @@
    "auto": true,
    "added": 1796737700.7680154,
    "gain": 442,
-   "fails": 16,
+   "fails": 17,
    "st": {
     "ok": true,
     "fresh": false,
-    "time": 1797279630.9323337,
+    "time": 1797289674.7873757,
     "msg": "881 guide channels, 0 upcoming shows - OUT OF DATE, not used",
     "until": 0
    }
@@ -3253,8 +3235,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279631.4103196,
-    "msg": "104 guide channels, 2958 upcoming shows",
+    "time": 1797289675.0907762,
+    "msg": "104 guide channels, 2608 upcoming shows",
     "until": 1797379140
    }
   },
@@ -3271,8 +3253,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279633.7150102,
-    "msg": "179 guide channels, 20376 upcoming shows",
+    "time": 1797289676.7117426,
+    "msg": "179 guide channels, 19911 upcoming shows",
     "until": 1797739200
    }
   },
@@ -3289,8 +3271,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279634.2689526,
-    "msg": "178 guide channels, 4259 upcoming shows",
+    "time": 1797289677.0402713,
+    "msg": "178 guide channels, 3594 upcoming shows",
     "until": 1797357600
    }
   },
@@ -3307,8 +3289,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279634.75337,
-    "msg": "78 guide channels, 4463 upcoming shows",
+    "time": 1797289677.348732,
+    "msg": "78 guide channels, 4269 upcoming shows",
     "until": 1797544500
    }
   },
@@ -3325,8 +3307,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279637.0479639,
-    "msg": "179 guide channels, 20161 upcoming shows",
+    "time": 1797289678.869951,
+    "msg": "179 guide channels, 19668 upcoming shows",
     "until": 1797735600
    }
   },
@@ -3343,8 +3325,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279637.1773977,
-    "msg": "26 guide channels, 1223 upcoming shows",
+    "time": 1797289678.9533234,
+    "msg": "26 guide channels, 1169 upcoming shows",
     "until": 1797523200
    }
   },
@@ -3361,8 +3343,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279638.8729613,
-    "msg": "387 guide channels, 11550 upcoming shows",
+    "time": 1797289680.052685,
+    "msg": "387 guide channels, 10537 upcoming shows",
     "until": 1797480000
    }
   },
@@ -3379,8 +3361,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279644.587831,
-    "msg": "1401 guide channels, 36600 upcoming shows",
+    "time": 1797289683.7500358,
+    "msg": "1401 guide channels, 32582 upcoming shows",
     "until": 1797440400
    }
   },
@@ -3397,8 +3379,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279647.3809726,
-    "msg": "471 guide channels, 27001 upcoming shows",
+    "time": 1797289685.5091815,
+    "msg": "471 guide channels, 25160 upcoming shows",
     "until": 1797620100
    }
   },
@@ -3415,8 +3397,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279647.8309247,
-    "msg": "78 guide channels, 3823 upcoming shows",
+    "time": 1797289685.8027601,
+    "msg": "78 guide channels, 3632 upcoming shows",
     "until": 1797508800
    }
   },
@@ -3433,9 +3415,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279652.0878468,
-    "msg": "401 guide channels, 31300 upcoming shows",
-    "until": 1797829500
+    "time": 1797289688.899254,
+    "msg": "401 guide channels, 41783 upcoming shows",
+    "until": 1798002300
    }
   },
   {
@@ -3451,8 +3433,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279653.7241468,
-    "msg": "154 guide channels, 13467 upcoming shows",
+    "time": 1797289689.9999204,
+    "msg": "154 guide channels, 13079 upcoming shows",
     "until": 1797627360
    }
   },
@@ -3465,12 +3447,12 @@
    "auto": true,
    "added": 1797181249.8978674,
    "gain": 17,
-   "fails": 0,
+   "fails": 1,
    "st": {
     "ok": true,
-    "fresh": true,
-    "time": 1797279654.0210617,
-    "msg": "105 guide channels, 105 upcoming shows",
+    "fresh": false,
+    "time": 1797289690.2100544,
+    "msg": "105 guide channels, 105 upcoming shows - OUT OF DATE, not used",
     "until": 0
    }
   },
@@ -3487,8 +3469,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279661.9884064,
-    "msg": "1442 guide channels, 42488 upcoming shows",
+    "time": 1797289695.4654152,
+    "msg": "1442 guide channels, 37019 upcoming shows",
     "until": 1797696000
    }
   },
@@ -3505,8 +3487,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279670.4389284,
-    "msg": "1063 guide channels, 88784 upcoming shows",
+    "time": 1797289700.9823601,
+    "msg": "1063 guide channels, 85476 upcoming shows",
     "until": 1797733140
    }
   },
@@ -3540,8 +3522,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279671.626645,
-    "msg": "125 guide channels, 12563 upcoming shows",
+    "time": 1797289701.7526548,
+    "msg": "125 guide channels, 12201 upcoming shows",
     "until": 1797739200
    }
   },
@@ -3558,9 +3540,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279722.502448,
-    "msg": "46633 guide channels, 509437 upcoming shows",
-    "until": 1797485400
+    "time": 1797289735.1650038,
+    "msg": "46617 guide channels, 512688 upcoming shows",
+    "until": 1797512400
    }
   },
   {
@@ -3576,8 +3558,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1797279732.2186544,
-    "msg": "1882 guide channels, 75721 upcoming shows",
+    "time": 1797289741.5956752,
+    "msg": "1909 guide channels, 79454 upcoming shows",
     "until": 1797485400
    }
   }
@@ -7356,12 +7338,11 @@
    "why": "covers nothing new"
   },
   "https://raw.githubusercontent.com/kozmali/sk-cz-epg/main/epg.xml.gz": {
-   "t": 1794169095.7795742,
-   "fresh": true,
-   "gain": 41,
+   "t": 1796339341.6007254,
+   "fresh": false,
+   "gain": 0,
    "name": "sk-cz-epg: epg.xml.gz (GitHub)",
-   "channels": 1908,
-   "why": "added"
+   "why": "stopped working"
   },
   "https://raw.githubusercontent.com/juanfadev/streamvault-epg-es/main/guide.xml.gz": {
    "t": 1794263458.6768534,
@@ -8850,7 +8831,7 @@
   "https://xmltv.net/xml_files/Perth.xml",
   "https://xmltv.net/xml_files/Sydney.xml"
  ],
- "last_discovery": 1797279811.1141071,
+ "last_discovery": 1797289811.5437236,
  "known": 415,
  "cache": {
   "i.mjh.nz": {
@@ -9299,68 +9280,80 @@
    "why": "guide has no upcoming shows",
    "count": 50
   },
-  "https://raw.githubusercontent.com/kozmali/sk-cz-epg/main/epg.xml.gz": {
-   "t": 1797114202.2288623,
-   "kind": "dead",
-   "why": "HTTP Error 404: Not Found",
-   "count": 6
-  },
   "https://raw.githubusercontent.com/CeresLabX/us-tv/main/epg.xml": {
    "t": 1797148075.4153373,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 16
+   "count": 17
   },
   "https://i.mjh.nz/Roku/all.xml.gz": {
    "t": 1797189207.9822304,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 12
+   "count": 13
   },
   "https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz": {
    "t": 1797190676.9481058,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 12
+   "count": 13
   },
   "https://raw.githubusercontent.com/pfk2027/tv-epg/main/epg.xml.gz": {
    "t": 1797252949.9186425,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 5
+   "count": 6
   },
   "https://raw.githubusercontent.com/JulioCesarXY/EPG-Plex-Brazil/main/plex_epg_brasil.xml": {
    "t": 1797253059.0522146,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 5
+   "count": 6
   },
   "https://raw.githubusercontent.com/mitthu786/tvepg/main/epg.xml.gz": {
    "t": 1797267105.489564,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 2
+   "count": 3
   },
   "https://raw.githubusercontent.com/CCSH/IPTV/main/e.xml.gz": {
    "t": 1797267110.3769028,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 2
+   "count": 3
   },
   "https://raw.githubusercontent.com/JonaDev2026/xvb-playlists/main/epg/xvb-SamTv.xml": {
    "t": 1797267649.0765564,
    "kind": "stale",
    "why": "guide has no upcoming shows",
+   "count": 3
+  },
+  "https://raw.githubusercontent.com/ariel-figue/my-epg/main/docs/guide.xml": {
+   "t": 1797279165.3575177,
+   "kind": "stale",
+   "why": "guide has no upcoming shows",
    "count": 2
   },
-  "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/sundirectgo.xml.gz": {
-   "t": 1797277757.4413676,
+  "https://epg.pw/xmltv/epg_VN.xml.gz": {
+   "t": 1797288826.3977094,
    "kind": "stale",
    "why": "guide has no upcoming shows",
    "count": 1
   },
-  "https://raw.githubusercontent.com/ariel-figue/my-epg/main/docs/guide.xml": {
-   "t": 1797279165.3575177,
+  "https://epg.pw/xmltv/epg_RU.xml.gz": {
+   "t": 1797289078.373622,
+   "kind": "stale",
+   "why": "guide has no upcoming shows",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/JonaDev2026/xvb-playlists/main/epg/xvb-Pluto.xml": {
+   "t": 1797289433.3486805,
+   "kind": "stale",
+   "why": "guide has no upcoming shows",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/yashar-limit/iptv-epg/main/output/us_epg.xml": {
+   "t": 1797289690.210088,
    "kind": "stale",
    "why": "guide has no upcoming shows",
    "count": 1
@@ -9657,29 +9650,25 @@
    "type": "xmltv",
    "why": "dead for 12 hours: HTTP Error 404: Not Found",
    "kind": "dead",
-   "retry": 1797489250.8119695,
-   "tries": 4,
-   "last_try": 1797230050.8119688
+   "retry": 1797546923.5707161,
+   "tries": 5,
+   "last_try": 1797287723.5707157
   }
  },
  "last_good_shows": 1958377,
  "guard_trips": 0,
  "good_sizes": {
-  "epg.xml.gz": 14113499,
-  "epg-lite.xml.gz": 21053190,
-  "epg-ca.xml.gz": 7507660,
-  "epg-uk.xml.gz": 9757283,
-  "epg-full.xml.gz": 136905414,
-  "epg-week.xml.gz": 39724147,
-  "epg-us.xml.gz": 56787498,
-  "playlist.m3u": 4394663
+  "epg.xml.gz": 14427716,
+  "epg-lite.xml.gz": 21667211,
+  "epg-ca.xml.gz": 7365686,
+  "epg-uk.xml.gz": 9666707,
+  "epg-full.xml.gz": 137025558,
+  "epg-week.xml.gz": 39933829,
+  "epg-us.xml.gz": 57161748,
+  "playlist.m3u": 4337421
  },
  "guard_since": 0,
  "health_recent": [
-  [
-   1796680914,
-   2541
-  ],
   [
    1796690928,
    2539
@@ -9811,9 +9800,13 @@
   [
    1797281152,
    2576
+  ],
+  [
+   1797290785,
+   2578
   ]
  ],
- "health_lost_week": 8,
+ "health_lost_week": 6,
  "nhl_fix": {
   "1ebcf8d2 Sportsnet.West.HD.ca2": [
    0,
