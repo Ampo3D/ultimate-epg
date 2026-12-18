@@ -10399,7 +10399,9 @@
   "35281500eea8": {
    "key": "35281500eea8",
    "source": "74429009",
-   "ov": {},
+   "ov": {
+    "epg_id": "66180428e06c9878b6d9d76c"
+   },
    "up": {
     "name": "Plex24",
     "number": "",
@@ -34207,7 +34209,9 @@
   "6a6fc24ec364": {
    "key": "6a6fc24ec364",
    "source": "78afd227",
-   "ov": {},
+   "ov": {
+    "epg_id": "PickleballTV.us"
+   },
    "up": {
     "name": "PickleballTV",
     "number": "2444",
@@ -35053,9 +35057,7 @@
   "7c84bb8c3bad": {
    "key": "7c84bb8c3bad",
    "source": "78afd227",
-   "ov": {
-    "epg_id": "ShoutTV.us"
-   },
+   "ov": {},
    "up": {
     "name": "Shout! TV",
     "number": "1460",
@@ -35345,7 +35347,9 @@
   "eb992b99c0b6": {
    "key": "eb992b99c0b6",
    "source": "78afd227",
-   "ov": {},
+   "ov": {
+    "epg_id": "StingrayEasyListening.us"
+   },
    "up": {
     "name": "Stingray Easy Listening",
     "number": "4474",
@@ -37775,7 +37779,9 @@
   "e523280730fe": {
    "key": "e523280730fe",
    "source": "78afd227",
-   "ov": {},
+   "ov": {
+    "epg_id": "WSOC.Charlotte.us"
+   },
    "up": {
     "name": "WSOC Charlotte",
     "number": "1122",
@@ -43576,7 +43582,7 @@
    "key": "c2daa4d9cddb",
    "source": "6d1c64a5",
    "ov": {
-    "epg_id": "GB3800010LT"
+    "epg_id": "realmadridtv.us"
    },
    "up": {
     "name": "Real Madrid TV",
@@ -45803,7 +45809,9 @@
   "1612d4db718a": {
    "key": "1612d4db718a",
    "source": "6d1c64a5",
-   "ov": {},
+   "ov": {
+    "epg_id": "Today.s.Homeowner.us"
+   },
    "up": {
     "name": "Today's Homeowner",
     "number": "",
@@ -51525,7 +51533,7 @@
    "key": "aedf84ed2561",
    "source": "f25236e4",
    "ov": {
-    "epg_id": "GB3800010LT"
+    "epg_id": "realmadridtv.us"
    },
    "up": {
     "name": "Real Madrid TV",
@@ -51565,7 +51573,7 @@
    "key": "8d2621516f69",
    "source": "f25236e4",
    "ov": {
-    "epg_id": "99951390"
+    "epg_id": "PickleballTV.us"
    },
    "up": {
     "name": "PickleballTV",
@@ -53718,7 +53726,9 @@
   "74e31724e0fd": {
    "key": "74e31724e0fd",
    "source": "f25236e4",
-   "ov": {},
+   "ov": {
+    "epg_id": "Today.s.Homeowner.us"
+   },
    "up": {
     "name": "Today's Homeowner",
     "number": "",
@@ -58731,7 +58741,7 @@
    "key": "bdaafc831694",
    "source": "514536fe",
    "ov": {
-    "epg_id": "Boston25Now.us@SD"
+    "epg_id": "news7boston.us"
    },
    "up": {
     "name": "Boston 25 News",
@@ -79300,7 +79310,9 @@
   "f245ec4bc769": {
    "key": "f245ec4bc769",
    "source": "553c22cb",
-   "ov": {},
+   "ov": {
+    "epg_id": "KIVI.us"
+   },
    "up": {
     "name": "KIVI",
     "number": "",
@@ -79596,7 +79608,9 @@
   "91c1080f2707": {
    "key": "91c1080f2707",
    "source": "553c22cb",
-   "ov": {},
+   "ov": {
+    "epg_id": "KXXV.us"
+   },
    "up": {
     "name": "KXXV",
     "number": "",
@@ -79654,7 +79668,9 @@
   "b3ba1cabbcec": {
    "key": "b3ba1cabbcec",
    "source": "553c22cb",
-   "ov": {},
+   "ov": {
+    "epg_id": "WFTS.us"
+   },
    "up": {
     "name": "WFTS",
     "number": "",
@@ -79912,7 +79928,9 @@
   "dd4c8ef86360": {
    "key": "dd4c8ef86360",
    "source": "553c22cb",
-   "ov": {},
+   "ov": {
+    "epg_id": "WTXL.us"
+   },
    "up": {
     "name": "WTXL",
     "number": "",
@@ -86084,7 +86102,9 @@
   "7a6dfade3d4d": {
    "key": "7a6dfade3d4d",
    "source": "899a75f3",
-   "ov": {},
+   "ov": {
+    "epg_id": "PickleballTV.us"
+   },
    "up": {
     "name": "PickleballTV",
     "number": "2444",
@@ -86860,9 +86880,7 @@
   "cd295a2e872d": {
    "key": "cd295a2e872d",
    "source": "899a75f3",
-   "ov": {
-    "epg_id": "ShoutTV.us"
-   },
+   "ov": {},
    "up": {
     "name": "Shout! TV",
     "number": "1460",
@@ -92901,7 +92919,7 @@
    "key": "44d32a537573",
    "source": "bd8e573f",
    "ov": {
-    "epg_id": "GB3800010LT"
+    "epg_id": "realmadridtv.us"
    },
    "up": {
     "name": "Real Madrid TV",
@@ -110950,7 +110968,7 @@
    "up": {
     "name": "Bravo (720p)",
     "number": "",
-    "group": "Undefined",
+    "group": "Entertainment;Lifestyle",
     "logo": "https://i.imgur.com/JmTIRLF.png",
     "epg_id": "Bravo.us@East",
     "url": "http://41.205.93.154/BRAVO/index.m3u8",
@@ -110991,7 +111009,7 @@
     "group": "Documentary",
     "logo": "https://i.imgur.com/PJdzoLN.png",
     "epg_id": "BritBoxMysteries.us@SD",
-    "url": "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8",
+    "url": "https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8",
     "desc": "",
     "enabled": true
    },
@@ -113471,7 +113489,7 @@
     "enabled": true
    },
    "extra": [],
-   "missing": false,
+   "missing": true,
    "order": 32000402
   },
   "4a69119ec5ad": {
@@ -115033,7 +115051,7 @@
     "enabled": true
    },
    "extra": [],
-   "missing": false,
+   "missing": true,
    "order": 32000488
   },
   "4037a8078a9c": {
@@ -115241,7 +115259,7 @@
     "enabled": true
    },
    "extra": [],
-   "missing": false,
+   "missing": true,
    "order": 32000499
   },
   "0c622c17b64e": {
@@ -119678,7 +119696,9 @@
   "8352a2df6c4a": {
    "key": "8352a2df6c4a",
    "source": "da8f796a",
-   "ov": {},
+   "ov": {
+    "epg_id": "KNXVTV611.us"
+   },
    "up": {
     "name": "KNXV-TV 61.1 (720p)",
     "number": "",
@@ -121684,7 +121704,7 @@
    "key": "cdfc5f1e1b32",
    "source": "da8f796a",
    "ov": {
-    "epg_id": "MLBStrikeZone.us"
+    "epg_id": "mlbstrikezone.us"
    },
    "up": {
     "name": "MLB Strike Zone (720p)",
@@ -121999,9 +122019,7 @@
   "9f835a60156e": {
    "key": "9f835a60156e",
    "source": "da8f796a",
-   "ov": {
-    "epg_id": "US170002608"
-   },
+   "ov": {},
    "up": {
     "name": "Mr Bean Animated (1080p)",
     "number": "",
@@ -122804,7 +122822,7 @@
    "key": "29c688a696be",
    "source": "da8f796a",
    "ov": {
-    "epg_id": "ph.canbcwest"
+    "epg_id": "NBC.West.us"
    },
    "up": {
     "name": "NBC West (720p)",
@@ -127007,7 +127025,7 @@
    "up": {
     "name": "Real America's Voice (1080p)",
     "number": "",
-    "group": "Undefined",
+    "group": "News",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Logo_Real_America%27s_Voice.svg/960px-Logo_Real_America%27s_Voice.svg.png",
     "epg_id": "RealAmericasVoice.us@SD",
     "url": "https://stream.weathernationtv.com/RAVStirr_poekxujeisurekugzezyg/O1/playlistSCTE35.m3u8",
@@ -128039,7 +128057,7 @@
    "up": {
     "name": "SEC Network (1080p)",
     "number": "",
-    "group": "Undefined",
+    "group": "Sports",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png",
     "epg_id": "SECNetwork.us@SD",
     "url": "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8",
@@ -131295,7 +131313,7 @@
    "up": {
     "name": "Tribeca Channel (1080p) [Geo-blocked]",
     "number": "",
-    "group": "Undefined",
+    "group": "Movies",
     "logo": "https://i.imgur.com/JCpFAll.png",
     "epg_id": "TribecaChannel.us@SD",
     "url": "https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8",
@@ -131413,7 +131431,7 @@
    "up": {
     "name": "truTV West (720p) [Geo-blocked]",
     "number": "",
-    "group": "Undefined",
+    "group": "General",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png",
     "epg_id": "truTV.us@West",
     "url": "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8",
@@ -133096,7 +133114,7 @@
    "key": "bd5cf43c1cff",
    "source": "da8f796a",
    "ov": {
-    "epg_id": "vice-tv"
+    "epg_id": "VICE.us"
    },
    "up": {
     "name": "VICE TV (1080p)",
@@ -133883,7 +133901,9 @@
   "dda9d31fcb39": {
    "key": "dda9d31fcb39",
    "source": "da8f796a",
-   "ov": {},
+   "ov": {
+    "epg_id": "WLMB.us"
+   },
    "up": {
     "name": "WLMB (1080p)",
     "number": "",
@@ -134493,7 +134513,7 @@
    "up": {
     "name": "Yu-Gi-Oh! en espanol (1080p)",
     "number": "",
-    "group": "Undefined",
+    "group": "Animation",
     "logo": "https://i.imgur.com/VH8RiHg.png",
     "epg_id": "YuGiOhenespanol.us@SD",
     "url": "https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8",
@@ -144281,7 +144301,7 @@
    "key": "de8352d6f6f5",
    "source": "938bb238",
    "ov": {
-    "epg_id": "vice-tv"
+    "epg_id": "VICE.us"
    },
    "up": {
     "name": "Vice TV",
@@ -147166,7 +147186,9 @@
   "dac3ae729f45": {
    "key": "dac3ae729f45",
    "source": "1c763150",
-   "ov": {},
+   "ov": {
+    "epg_id": "BBC.One.Northern.Ireland.uk"
+   },
    "up": {
     "name": "BBC One Northern Ireland (720p) [Geo-blocked]",
     "number": "",
@@ -147184,7 +147206,9 @@
   "198d8967d7dc": {
    "key": "198d8967d7dc",
    "source": "1c763150",
-   "ov": {},
+   "ov": {
+    "epg_id": "BBC.One.Northern.Ireland.uk"
+   },
    "up": {
     "name": "BBC One Northern Ireland HD [Geo-blocked]",
     "number": "",
@@ -149455,7 +149479,9 @@
   "9e1891a66964": {
    "key": "9e1891a66964",
    "source": "1c763150",
-   "ov": {},
+   "ov": {
+    "epg_id": "Latest.TV.uk"
+   },
    "up": {
     "name": "Latest TV (480p)",
     "number": "",
@@ -149703,9 +149729,7 @@
   "e650f726da51": {
    "key": "e650f726da51",
    "source": "1c763150",
-   "ov": {
-    "epg_id": "US170002608"
-   },
+   "ov": {},
    "up": {
     "name": "Mr Bean Animated (1080p)",
     "number": "",
@@ -150697,7 +150721,9 @@
   "681836f7603b": {
    "key": "681836f7603b",
    "source": "1c763150",
-   "ov": {},
+   "ov": {
+    "epg_id": "POP.UP.uk"
+   },
    "up": {
     "name": "Pop Up (1080p) [Geo-blocked]",
     "number": "",
@@ -151475,7 +151501,9 @@
   "d98dc85b891e": {
    "key": "d98dc85b891e",
    "source": "1c763150",
-   "ov": {},
+   "ov": {
+    "epg_id": "That.s.70s.uk"
+   },
    "up": {
     "name": "That's 70s SD (576p)",
     "number": "",
@@ -159500,7 +159528,9 @@
   "c97febba5723": {
    "key": "c97febba5723",
    "source": "a9a0358c",
-   "ov": {},
+   "ov": {
+    "epg_id": "GBBD260000189"
+   },
    "up": {
     "name": "Crime & Justice",
     "number": "",
@@ -163228,7 +163258,9 @@
   "4571cc198ea7": {
    "key": "4571cc198ea7",
    "source": "a9a0358c",
-   "ov": {},
+   "ov": {
+    "epg_id": "GB300003UI"
+   },
    "up": {
     "name": "Sony One | Comedy Hits",
     "number": "",
@@ -163264,7 +163296,9 @@
   "3c5eac285bb4": {
    "key": "3c5eac285bb4",
    "source": "a9a0358c",
-   "ov": {},
+   "ov": {
+    "epg_id": "GB300007J7"
+   },
    "up": {
     "name": "Sony One | FAVES",
     "number": "",
@@ -164704,7 +164738,9 @@
   "43d9346a9e7f": {
    "key": "43d9346a9e7f",
    "source": "a9a0358c",
-   "ov": {},
+   "ov": {
+    "epg_id": "GB4200010V1"
+   },
    "up": {
     "name": "Who Wants to Be a Millionaire",
     "number": "",
@@ -171488,9 +171524,7 @@
   "8a31d6d96738": {
    "key": "8a31d6d96738",
    "source": "d7968fcb",
-   "ov": {
-    "epg_id": "UK:.Tennis+.be"
-   },
+   "ov": {},
    "up": {
     "name": "Tennis+",
     "number": "",
@@ -174952,9 +174986,7 @@
   "7ed38f04a0eb": {
    "key": "7ed38f04a0eb",
    "source": "ed8db8ff",
-   "ov": {
-    "epg_id": "MrBeanAnimated.uk@English"
-   },
+   "ov": {},
    "up": {
     "name": "Mr Bean Animated",
     "number": "4260",
@@ -175586,7 +175618,9 @@
   "3895753dbc3a": {
    "key": "3895753dbc3a",
    "source": "ed8db8ff",
-   "ov": {},
+   "ov": {
+    "epg_id": "POP.UP.uk"
+   },
    "up": {
     "name": "POP Up",
     "number": "4800",
@@ -179749,7 +179783,7 @@
     "enabled": true
    },
    "extra": [],
-   "missing": false,
+   "missing": true,
    "order": 69000106
   },
   "77ac80314acd": {
@@ -179923,9 +179957,7 @@
   "108fd11da67f": {
    "key": "108fd11da67f",
    "source": "0830e470",
-   "ov": {
-    "epg_id": "US170002608"
-   },
+   "ov": {},
    "up": {
     "name": "Mr Bean Animated (1080p)",
     "number": "",
@@ -181876,7 +181908,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000219
+   "order": 69000220
   },
   "c233e026189b": {
    "key": "c233e026189b",
@@ -181896,7 +181928,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000220
+   "order": 69000221
   },
   "e4f18b791dc2": {
    "key": "e4f18b791dc2",
@@ -181916,7 +181948,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000221
+   "order": 69000222
   },
   "7ede16efb9e0": {
    "key": "7ede16efb9e0",
@@ -181954,7 +181986,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000222
+   "order": 69000223
   },
   "2df3484a4c7d": {
    "key": "2df3484a4c7d",
@@ -181974,7 +182006,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000223
+   "order": 69000224
   },
   "abe3860eb003": {
    "key": "abe3860eb003",
@@ -181994,7 +182026,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000224
+   "order": 69000225
   },
   "9762bab7e2ff": {
    "key": "9762bab7e2ff",
@@ -182014,7 +182046,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000225
+   "order": 69000226
   },
   "faa8a8211d4e": {
    "key": "faa8a8211d4e",
@@ -182034,7 +182066,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000226
+   "order": 69000227
   },
   "23d73ea1b3c2": {
    "key": "23d73ea1b3c2",
@@ -182052,7 +182084,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000227
+   "order": 69000228
   },
   "72ac29da75ea": {
    "key": "72ac29da75ea",
@@ -182070,7 +182102,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000228
+   "order": 69000229
   },
   "0e980471ecdc": {
    "key": "0e980471ecdc",
@@ -182088,7 +182120,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000229
+   "order": 69000230
   },
   "6a0c1c833599": {
    "key": "6a0c1c833599",
@@ -182108,7 +182140,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000230
+   "order": 69000231
   },
   "b00297e8a623": {
    "key": "b00297e8a623",
@@ -182126,7 +182158,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000231
+   "order": 69000232
   },
   "89331eecb5ae": {
    "key": "89331eecb5ae",
@@ -182146,7 +182178,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000232
+   "order": 69000233
   },
   "003246973a9e": {
    "key": "003246973a9e",
@@ -182164,7 +182196,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000233
+   "order": 69000234
   },
   "18bf8a46e748": {
    "key": "18bf8a46e748",
@@ -182184,7 +182216,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000234
+   "order": 69000235
   },
   "e9621fc66d9c": {
    "key": "e9621fc66d9c",
@@ -182202,7 +182234,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000235
+   "order": 69000236
   },
   "38aebba12fa7": {
    "key": "38aebba12fa7",
@@ -182238,7 +182270,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000237
+   "order": 69000238
   },
   "5e5a03b0edaa": {
    "key": "5e5a03b0edaa",
@@ -182258,7 +182290,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000238
+   "order": 69000239
   },
   "b76107ae91fb": {
    "key": "b76107ae91fb",
@@ -182276,7 +182308,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000239
+   "order": 69000240
   },
   "9d40c88efa0b": {
    "key": "9d40c88efa0b",
@@ -182294,7 +182326,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000240
+   "order": 69000241
   },
   "69b468919539": {
    "key": "69b468919539",
@@ -182331,7 +182363,7 @@
     "enabled": true
    },
    "extra": [],
-   "missing": false,
+   "missing": true,
    "order": 69000242
   },
   "865436fff965": {
@@ -198585,9 +198617,7 @@
   "d19c039e4048": {
    "key": "d19c039e4048",
    "source": "977a2df8",
-   "ov": {
-    "epg_id": "65786888b228b7000843ad9a"
-   },
+   "ov": {},
    "up": {
     "name": "Pluto TV Zombies",
     "number": "42",
@@ -203513,9 +203543,7 @@
   "3a8e36145938": {
    "key": "3a8e36145938",
    "source": "29d1a082",
-   "ov": {
-    "epg_id": "StingrayEasyListening.us"
-   },
+   "ov": {},
    "up": {
     "name": "Stingray Easy Listening",
     "number": "4474",
@@ -204297,9 +204325,7 @@
   "1df6a565912a": {
    "key": "1df6a565912a",
    "source": "29d1a082",
-   "ov": {
-    "epg_id": "theweathernetwork.ca"
-   },
+   "ov": {},
    "up": {
     "name": "The Weather Network",
     "number": "1138",
@@ -219499,7 +219525,7 @@
    "up": {
     "name": "Portlandia (1080p)",
     "number": "",
-    "group": "Undefined",
+    "group": "Comedy",
     "logo": "https://i.imgur.com/I4KDvu9.png",
     "epg_id": "Portlandia.us@SD",
     "url": "https://amc-portlandia-1-us.vizio.wurl.tv/playlist.m3u8",
@@ -219535,7 +219561,7 @@
    "up": {
     "name": "Real America's Voice KPVM-LD (1080p)",
     "number": "",
-    "group": "Undefined",
+    "group": "News",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Logo_Real_America%27s_Voice.svg/960px-Logo_Real_America%27s_Voice.svg.png",
     "epg_id": "RealAmericasVoice.us@KPVMLD",
     "url": "https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8",
@@ -222280,7 +222306,7 @@
    "up": {
     "name": "TUDN (United States) (1080p) [Geo-blocked]",
     "number": "",
-    "group": "Undefined",
+    "group": "Sports",
     "logo": "https://i.imgur.com/oT5CAvd.png",
     "epg_id": "TUDN.us@SD",
     "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8",
@@ -224714,7 +224740,7 @@
    "up": {
     "name": "ION Mystery (1080p)",
     "number": "",
-    "group": "Undefined",
+    "group": "Entertainment",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/ION_Mystery_logo.svg/960px-ION_Mystery_logo.svg.png",
     "epg_id": "IONMystery.us@SD",
     "url": "https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8",
@@ -224784,7 +224810,9 @@
   "3716f2c9f18c": {
    "key": "3716f2c9f18c",
    "source": "da8f796a",
-   "ov": {},
+   "ov": {
+    "epg_id": "KNXVTV611.us"
+   },
    "up": {
     "name": "KNXV-TV 61.1 (1080p)",
     "number": "",
@@ -226097,7 +226125,9 @@
   "fbd36b69a455": {
    "key": "fbd36b69a455",
    "source": "da8f796a",
-   "ov": {},
+   "ov": {
+    "epg_id": "WFTSTV321.us"
+   },
    "up": {
     "name": "WFTS-TV 32.1 (1080p)",
     "number": "",
@@ -226955,7 +226985,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000236
+   "order": 69000237
   },
   "6df66ce38e7c": {
    "key": "6df66ce38e7c",
@@ -226975,7 +227005,7 @@
    },
    "extra": [],
    "missing": false,
-   "order": 69000241
+   "order": 69000242
   },
   "49a34d7a3132": {
    "key": "49a34d7a3132",
@@ -227336,7 +227366,7 @@
    "up": {
     "name": "truTV (720p) [Geo-blocked]",
     "number": "",
-    "group": "Undefined",
+    "group": "General",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png",
     "epg_id": "truTV.us@East",
     "url": "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
@@ -236919,62 +236949,154 @@
    "extra": [],
    "missing": false,
    "order": 71000279
+  },
+  "156b1caa5598": {
+   "key": "156b1caa5598",
+   "source": "da8f796a",
+   "ov": {},
+   "up": {
+    "name": "Cold Case Files (1080p) [Geo-blocked]",
+    "number": "",
+    "group": "Series",
+    "logo": "https://i.imgur.com/mowSfj6.png",
+    "epg_id": "ColdCaseFiles.us@SD",
+    "url": "https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8",
+    "desc": "",
+    "enabled": true
+   },
+   "extra": [],
+   "missing": false,
+   "order": 32000402
+  },
+  "6dcff35fb47e": {
+   "key": "6dcff35fb47e",
+   "source": "da8f796a",
+   "ov": {},
+   "up": {
+    "name": "Dog the Bounty Hunter (720p)",
+    "number": "",
+    "group": "Series",
+    "logo": "https://i.imgur.com/lMICupK.png",
+    "epg_id": "DogtheBountyHunter.us@US",
+    "url": "https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8",
+    "desc": "",
+    "enabled": true
+   },
+   "extra": [],
+   "missing": false,
+   "order": 32000488
+  },
+  "e7b1e02a8948": {
+   "key": "e7b1e02a8948",
+   "source": "da8f796a",
+   "ov": {},
+   "up": {
+    "name": "Ebony TV by Lionsgate (1080p) [Geo-blocked]",
+    "number": "",
+    "group": "Movies;Series",
+    "logo": "https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png",
+    "epg_id": "EbonyTVbyLionsgate.us@SD",
+    "url": "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8",
+    "desc": "",
+    "enabled": true
+   },
+   "extra": [],
+   "missing": false,
+   "order": 32000499
+  },
+  "521646aa4686": {
+   "key": "521646aa4686",
+   "source": "0830e470",
+   "ov": {},
+   "up": {
+    "name": "Love Nature (720p)",
+    "number": "",
+    "group": "Outdoor",
+    "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+    "epg_id": "LoveNature.ca@SD",
+    "url": "https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8",
+    "desc": "",
+    "enabled": true
+   },
+   "extra": [],
+   "missing": false,
+   "order": 69000106
+  },
+  "af7505b93f3f": {
+   "key": "af7505b93f3f",
+   "source": "0830e470",
+   "ov": {
+    "epg_id": "StingrayStarGaze.ca"
+   },
+   "up": {
+    "name": "Stingray Stargaze (1080p)",
+    "number": "",
+    "group": "Music",
+    "logo": "https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png",
+    "epg_id": "StingrayStargaze.ca@HD",
+    "url": "https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8",
+    "desc": "",
+    "enabled": true
+   },
+   "extra": [],
+   "missing": false,
+   "order": 69000219
   }
  },
  "status": {
   "74429009": {
    "ok": true,
-   "msg": "707 channels (6 new)",
-   "time": 1797507860.3252985,
+   "msg": "707 channels (0 new)",
+   "time": 1797555564.1218307,
    "fresh": false
   },
   "20966c93": {
    "ok": true,
    "msg": "464 channels (0 new)",
-   "time": 1797507860.349614,
+   "time": 1797555564.1626003,
    "fresh": false
   },
   "775a55e3": {
    "ok": true,
    "msg": "258 channels (0 new)",
-   "time": 1797507860.366341
+   "time": 1797555564.194666
   },
   "78afd227": {
    "ok": true,
    "msg": "593 channels (0 new)",
-   "time": 1797507860.3925364,
+   "time": 1797555564.2450333,
    "fresh": false
   },
   "e1a90831": {
    "ok": true,
    "msg": "176 channels (0 new)",
-   "time": 1797507860.4063148
+   "time": 1797555564.2604983
   },
   "6d1c64a5": {
    "ok": true,
    "msg": "445 channels (0 new)",
-   "time": 1797507860.429771
+   "time": 1797555564.3052402
   },
   "fa1cdf63": {
    "ok": true,
-   "msg": "793 guide channels, 56456 upcoming shows",
-   "time": 1797507868.54138,
+   "msg": "793 guide channels, 65601 upcoming shows",
+   "time": 1797555573.018091,
    "fresh": true,
-   "until": 1797829440
+   "until": 1797915840
   },
   "9bd31d9a": {
    "ok": true,
-   "msg": "707 guide channels, 24503 upcoming shows",
-   "time": 1797507871.297702,
+   "msg": "707 guide channels, 16115 upcoming shows",
+   "time": 1797555575.527102,
    "fresh": true,
    "until": 1797662464
   },
   "596431ea": {
    "ok": true,
-   "msg": "464 guide channels, 8614 upcoming shows",
-   "time": 1797507872.4462104,
+   "msg": "466 guide channels, 8132 upcoming shows",
+   "time": 1797555576.7044585,
    "fresh": true,
-   "until": 1797588000
+   "until": 1797622200
   },
   "a6a61f2f": {
    "ok": true,
@@ -236985,31 +237107,31 @@
   },
   "c1f14f19": {
    "ok": true,
-   "msg": "176 guide channels, 8128 upcoming shows",
-   "time": 1797507873.2152922,
+   "msg": "176 guide channels, 5258 upcoming shows",
+   "time": 1797555577.3938246,
    "fresh": true,
    "until": 1797649500
   },
   "dd8f7100": {
    "ok": true,
-   "msg": "445 guide channels, 17365 upcoming shows",
-   "time": 1797507875.2079747,
+   "msg": "445 guide channels, 11145 upcoming shows",
+   "time": 1797555579.2024612,
    "fresh": true,
    "until": 1797663360
   },
   "e01b5428": {
    "fresh": true,
    "ok": true,
-   "msg": "593 guide channels, 4779 upcoming shows",
-   "time": 1797507875.7990155,
-   "until": 1797544800
+   "msg": "593 guide channels, 4530 upcoming shows",
+   "time": 1797555579.7894568,
+   "until": 1797593529
   },
   "cbe16a4b": {
-   "fresh": false,
+   "fresh": true,
    "ok": true,
-   "msg": "146 guide channels, 0 upcoming shows - OUT OF DATE, not used",
-   "time": 1797507876.0977623,
-   "until": 0
+   "msg": "84 guide channels, 3171 upcoming shows",
+   "time": 1797555580.193562,
+   "until": 1797649620
   },
   "7ab24a94": {
    "fresh": true,
@@ -237028,216 +237150,216 @@
   "c50299a7": {
    "fresh": true,
    "ok": true,
-   "msg": "1 guide channels, 205 upcoming shows",
-   "time": 1797507876.1163957,
-   "until": 1798021800
+   "msg": "1 guide channels, 223 upcoming shows",
+   "time": 1797555580.2146852,
+   "until": 1798108200
   },
   "216e7968": {
    "fresh": true,
    "ok": true,
-   "msg": "12595 guide channels, 1023180 upcoming shows",
-   "time": 1797507966.1169014,
-   "until": 1800086400
+   "msg": "12595 guide channels, 974741 upcoming shows",
+   "time": 1797555673.3846998,
+   "until": 1800172800
   },
   "6d5fcaf0": {
    "fresh": true,
    "ok": true,
-   "msg": "15 guide channels, 1376 upcoming shows",
-   "time": 1797507966.238131,
+   "msg": "15 guide channels, 1146 upcoming shows",
+   "time": 1797555673.5069504,
    "until": 1797901200
   },
   "4df0cc2a": {
    "fresh": true,
    "ok": true,
-   "msg": "737 guide channels, 30325 upcoming shows",
-   "time": 1797507970.325666,
-   "until": 1797667200
+   "msg": "737 guide channels, 35007 upcoming shows",
+   "time": 1797555677.7935944,
+   "until": 1797739200
   },
   "13b38fb3": {
    "fresh": true,
    "ok": true,
-   "msg": "737 guide channels, 101980 upcoming shows",
-   "time": 1797507983.2747076,
+   "msg": "737 guide channels, 91744 upcoming shows",
+   "time": 1797555690.8683271,
    "until": 1798045200
   },
   "9ca24dfd": {
    "fresh": true,
    "ok": true,
-   "msg": "298 guide channels, 95954 upcoming shows",
-   "time": 1797507990.6616576,
+   "msg": "298 guide channels, 95340 upcoming shows",
+   "time": 1797555698.6884882,
    "until": 1811556000
   },
   "f303f1d1": {
    "fresh": true,
    "ok": true,
-   "msg": "4471 guide channels, 393169 upcoming shows",
-   "time": 1797508048.7583065,
-   "until": 1797768000
+   "msg": "4471 guide channels, 444410 upcoming shows",
+   "time": 1797555759.4130812,
+   "until": 1797868800
   },
   "8c45ed1d": {
    "fresh": true,
    "ok": true,
-   "msg": "5550 guide channels, 357225 upcoming shows",
-   "time": 1797508086.9161198,
+   "msg": "5550 guide channels, 262837 upcoming shows",
+   "time": 1797555794.9632695,
    "until": 1798070400
   },
   "f25236e4": {
    "ok": true,
    "msg": "389 channels (0 new)",
-   "time": 1797508086.9593315,
+   "time": 1797555795.0070882,
    "fresh": false
   },
   "514536fe": {
    "ok": true,
    "msg": "482 channels (0 new)",
-   "time": 1797508086.9944117,
+   "time": 1797555795.0451527,
    "fresh": false
   },
   "2108517c": {
    "ok": true,
    "msg": "593 channels (0 new)",
-   "time": 1797508087.0132935,
+   "time": 1797555795.065791,
    "fresh": false
   },
   "553c22cb": {
    "ok": true,
    "msg": "166 channels (0 new)",
-   "time": 1797508087.0172918,
+   "time": 1797555795.075087,
    "fresh": false
   },
   "899a75f3": {
    "ok": true,
    "msg": "1 channels (0 new)",
-   "time": 1797508087.0183604,
+   "time": 1797555795.0780897,
    "fresh": false
   },
   "bd8e573f": {
    "ok": true,
    "msg": "542 channels (0 new)",
-   "time": 1797508087.0662377,
+   "time": 1797555795.1693907,
    "fresh": false
   },
   "e554360c": {
    "ok": true,
    "msg": "474 channels (0 new)",
-   "time": 1797508087.085741,
+   "time": 1797555795.2092066,
    "fresh": false
   },
   "da8f796a": {
    "ok": true,
-   "msg": "1538 channels (0 new)",
-   "time": 1797508087.1478865
+   "msg": "1538 channels (3 new)",
+   "time": 1797555795.3034036
   },
   "3cbd23a9": {
    "ok": true,
    "msg": "28 channels (0 new)",
-   "time": 1797508087.1541004
+   "time": 1797555795.3095918
   },
   "ce8577df": {
    "ok": true,
    "msg": "125 channels (0 new)",
-   "time": 1797508087.1606483,
+   "time": 1797555795.3239899,
    "fresh": false
   },
   "49cfa410": {
    "ok": true,
    "msg": "336 channels (0 new)",
-   "time": 1797508087.1778316,
+   "time": 1797555795.3596864,
    "fresh": false
   },
   "938bb238": {
    "ok": true,
    "msg": "122 channels (0 new)",
-   "time": 1797508087.1808772,
+   "time": 1797555795.3666618,
    "fresh": false
   },
   "ad8c9d97": {
    "ok": true,
    "fresh": true,
-   "time": 1797508295.820176,
-   "msg": "15930 guide channels, 937474 upcoming shows",
+   "time": 1797555996.7475412,
+   "msg": "15930 guide channels, 679983 upcoming shows",
    "until": 1798070400
   },
   "e92dc1ef": {
    "ok": true,
    "msg": "55 channels (0 new)",
-   "time": 1797508109.1224623
+   "time": 1797555816.4816084
   },
   "1c763150": {
    "ok": true,
-   "msg": "284 channels (14 new)",
-   "time": 1797508109.1326356
+   "msg": "284 channels (0 new)",
+   "time": 1797555816.5024633
   },
   "94b82bd9": {
    "ok": true,
    "msg": "357 channels (0 new)",
-   "time": 1797508109.1466737,
+   "time": 1797555816.5313568,
    "fresh": false
   },
   "a9a0358c": {
    "ok": true,
-   "msg": "369 channels (3 new)",
-   "time": 1797508109.1668527,
+   "msg": "369 channels (0 new)",
+   "time": 1797555816.5737262,
    "fresh": false
   },
   "2ddbef2d": {
    "ok": true,
    "msg": "183 channels (0 new)",
-   "time": 1797508109.176194,
+   "time": 1797555816.5925992,
    "fresh": false
   },
   "d7968fcb": {
    "ok": true,
    "msg": "189 channels (0 new)",
-   "time": 1797508109.1874053,
+   "time": 1797555816.614354,
    "fresh": false
   },
   "ed8db8ff": {
    "ok": true,
    "msg": "284 channels (0 new)",
-   "time": 1797508109.1998715,
+   "time": 1797555816.6408072,
    "fresh": false
   },
   "3502e7ee": {
    "fresh": true,
    "ok": true,
-   "msg": "749 guide channels, 42783 upcoming shows",
-   "time": 1797508113.6700778,
+   "msg": "749 guide channels, 30980 upcoming shows",
+   "time": 1797555820.8664715,
    "until": 1797724800
   },
   "8777ef13": {
    "fresh": true,
    "ok": true,
-   "msg": "487 guide channels, 26376 upcoming shows",
-   "time": 1797508117.0244336,
-   "until": 1797746400
+   "msg": "487 guide channels, 30427 upcoming shows",
+   "time": 1797555824.384812,
+   "until": 1797838200
   },
   "40fc4001": {
    "fresh": true,
    "ok": true,
-   "msg": "560 guide channels, 81354 upcoming shows",
-   "time": 1797508127.4392905,
+   "msg": "560 guide channels, 73409 upcoming shows",
+   "time": 1797555834.5278912,
    "until": 1798027800
   },
   "98e7bbf9": {
    "fresh": true,
    "ok": true,
-   "msg": "287 guide channels, 44287 upcoming shows",
-   "time": 1797508131.2046795,
+   "msg": "287 guide channels, 40262 upcoming shows",
+   "time": 1797555838.3370593,
    "until": 1798099200
   },
   "7fe2e073": {
    "fresh": true,
    "ok": true,
-   "msg": "924 guide channels, 102504 upcoming shows",
-   "time": 1797508141.3650463,
-   "until": 1800172800
+   "msg": "924 guide channels, 96482 upcoming shows",
+   "time": 1797555848.1492956,
+   "until": 1800259200
   },
   "f2423499": {
    "fresh": true,
    "ok": true,
-   "msg": "772 guide channels, 28156 upcoming shows",
-   "time": 1797508144.3152523,
+   "msg": "772 guide channels, 19639 upcoming shows",
+   "time": 1797555850.801177,
    "until": 1797717600
   },
   "74457e16": {
@@ -237250,77 +237372,77 @@
   "5d1419db": {
    "fresh": true,
    "ok": true,
-   "msg": "369 guide channels, 13393 upcoming shows",
-   "time": 1797508145.8782103,
+   "msg": "369 guide channels, 8642 upcoming shows",
+   "time": 1797555852.1601262,
    "until": 1797660000
   },
   "c558aacf": {
    "fresh": true,
    "ok": true,
-   "msg": "183 guide channels, 3788 upcoming shows",
-   "time": 1797508146.4250371,
-   "until": 1797568200
+   "msg": "183 guide channels, 3516 upcoming shows",
+   "time": 1797555852.7012653,
+   "until": 1797629400
   },
   "440d664a": {
    "fresh": true,
    "ok": true,
-   "msg": "284 guide channels, 2275 upcoming shows",
-   "time": 1797508146.7136989,
-   "until": 1797542640
+   "msg": "284 guide channels, 2174 upcoming shows",
+   "time": 1797555852.9938233,
+   "until": 1797595200
   },
   "ee63f468": {
    "ok": true,
    "msg": "20 channels (0 new)",
-   "time": 1797508160.3105414
+   "time": 1797555866.3492618
   },
   "0830e470": {
    "ok": true,
-   "msg": "259 channels (0 new)",
-   "time": 1797508160.3283782
+   "msg": "259 channels (2 new)",
+   "time": 1797555866.3687444
   },
   "ccd44578": {
    "ok": true,
    "msg": "241 channels (0 new)",
-   "time": 1797508160.3385627,
+   "time": 1797555866.389587,
    "fresh": false
   },
   "93f106ed": {
    "ok": true,
-   "msg": "465 channels (4 new)",
-   "time": 1797508160.3634715,
+   "msg": "465 channels (0 new)",
+   "time": 1797555866.4393578,
    "fresh": false
   },
   "977a2df8": {
    "ok": true,
    "msg": "258 channels (0 new)",
-   "time": 1797508160.3827074,
+   "time": 1797555866.4653542,
    "fresh": false
   },
   "29d1a082": {
    "ok": true,
    "msg": "296 channels (0 new)",
-   "time": 1797508160.396558,
+   "time": 1797555866.4932964,
    "fresh": false
   },
   "a3bce8af": {
    "fresh": true,
    "ok": true,
-   "msg": "696 guide channels, 52033 upcoming shows",
-   "time": 1797508165.447261,
-   "until": 1797811200
+   "msg": "696 guide channels, 57663 upcoming shows",
+   "time": 1797555871.821951,
+   "until": 1797897600
   },
   "1ebcf8d2": {
    "fresh": true,
    "ok": true,
-   "msg": "696 guide channels, 62363 upcoming shows",
-   "time": 1797508172.9923382,
+   "msg": "696 guide channels, 52223 upcoming shows",
+   "time": 1797555879.2961786,
    "until": 1797868800
   },
   "78306880": {
    "fresh": true,
-   "ok": true,
-   "msg": "741 guide channels, 104205 upcoming shows",
-   "time": 1797508183.088241,
+   "ok": false,
+   "msg": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>",
+   "time": 1797555889.951904,
    "until": 1798876800
   },
   "45aa734d": {
@@ -237333,583 +237455,583 @@
   "9168b6b9": {
    "fresh": true,
    "ok": true,
-   "msg": "465 guide channels, 16257 upcoming shows",
-   "time": 1797508184.9733834,
+   "msg": "465 guide channels, 10576 upcoming shows",
+   "time": 1797555891.6429381,
    "until": 1797662464
   },
   "4a0f87cf": {
    "fresh": true,
-   "ok": true,
-   "msg": "258 guide channels, 5948 upcoming shows",
-   "time": 1797508185.78891,
+   "ok": false,
+   "msg": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>",
+   "time": 1797555892.177998,
    "until": 1797573780
   },
   "81306b48": {
    "fresh": true,
-   "ok": true,
-   "msg": "296 guide channels, 2430 upcoming shows",
-   "time": 1797508186.0933526,
-   "until": 1797543899
+   "ok": false,
+   "msg": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>",
+   "time": 1797555892.4086015,
+   "until": 1797570000
   },
   "84d2ba49": {
    "fresh": true,
-   "ok": true,
-   "msg": "54 guide channels, 4320 upcoming shows",
-   "time": 1797508189.7586093,
+   "ok": false,
+   "msg": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>",
+   "time": 1797555895.4893134,
    "until": 1797750900
   },
   "b2fb127b": {
    "fresh": true,
    "ok": true,
-   "msg": "253 guide channels, 47070 upcoming shows",
-   "time": 1797508150.878361,
+   "msg": "253 guide channels, 42817 upcoming shows",
+   "time": 1797555857.0227888,
    "until": 1798092000
   },
   "96673aad": {
    "fresh": true,
    "ok": true,
-   "msg": "53 guide channels, 6090 upcoming shows",
-   "time": 1797508151.4266338,
+   "msg": "53 guide channels, 5568 upcoming shows",
+   "time": 1797555857.551423,
    "until": 1798095600
   },
   "ea13cd93": {
    "fresh": true,
    "ok": true,
-   "msg": "1702 guide channels, 52975 upcoming shows",
-   "time": 1797508302.585883,
-   "until": 1797691500
+   "msg": "1702 guide channels, 59018 upcoming shows",
+   "time": 1797556003.8605714,
+   "until": 1797739200
   },
   "6958a1cd": {
    "fresh": true,
    "ok": true,
-   "msg": "420 guide channels, 14355 upcoming shows",
-   "time": 1797508303.7961245,
-   "until": 1798689300
+   "msg": "420 guide channels, 13037 upcoming shows",
+   "time": 1797556005.117229,
+   "until": 1798775100
   },
   "736dd003": {
    "fresh": true,
    "ok": true,
-   "msg": "9197 guide channels, 463096 upcoming shows",
-   "time": 1797508346.9534678,
-   "until": 1797724800
+   "msg": "9025 guide channels, 450532 upcoming shows",
+   "time": 1797556048.267849,
+   "until": 1797732000
   },
   "1331a3e0": {
    "fresh": true,
    "ok": true,
-   "msg": "938 guide channels, 14609 upcoming shows",
-   "time": 1797508349.6892362,
-   "until": 1797588000
+   "msg": "940 guide channels, 25222 upcoming shows",
+   "time": 1797556051.9037242,
+   "until": 1797753600
   },
   "45074959": {
    "fresh": true,
    "ok": true,
-   "msg": "4445 guide channels, 34381 upcoming shows",
-   "time": 1797508377.189368,
-   "until": 1798041600
+   "msg": "4445 guide channels, 39835 upcoming shows",
+   "time": 1797556080.8275821,
+   "until": 1798128000
   },
   "29d5eb90": {
    "fresh": true,
    "ok": true,
-   "msg": "71 guide channels, 5124 upcoming shows",
-   "time": 1797508378.0126517,
+   "msg": "71 guide channels, 4167 upcoming shows",
+   "time": 1797556081.6111045,
    "until": 1797981960
   },
   "2c074dc1": {
    "fresh": true,
    "ok": true,
-   "msg": "28031 guide channels, 2205808 upcoming shows",
-   "time": 1797508641.1178563,
+   "msg": "28031 guide channels, 2190361 upcoming shows",
+   "time": 1797556346.6607463,
    "until": 1811556000
   },
   "ac96ede6": {
    "fresh": true,
    "ok": true,
-   "msg": "574 guide channels, 31570 upcoming shows",
-   "time": 1797508644.9815023,
+   "msg": "574 guide channels, 24782 upcoming shows",
+   "time": 1797556350.4854193,
    "until": 1797825300
   },
   "292fdfee": {
    "fresh": true,
    "ok": true,
-   "msg": "159 guide channels, 20279 upcoming shows",
-   "time": 1797508647.1745267,
+   "msg": "159 guide channels, 16945 upcoming shows",
+   "time": 1797556352.638682,
    "until": 1797843600
   },
   "51a402b5": {
    "fresh": true,
    "ok": true,
-   "msg": "125 guide channels, 11981 upcoming shows",
-   "time": 1797508648.5199196,
+   "msg": "125 guide channels, 10468 upcoming shows",
+   "time": 1797556353.8538735,
    "until": 1797908400
   },
   "1b7f4b60": {
    "fresh": true,
    "ok": true,
-   "msg": "96 guide channels, 13539 upcoming shows",
-   "time": 1797508650.104576,
+   "msg": "96 guide channels, 12162 upcoming shows",
+   "time": 1797556355.2890697,
    "until": 1798009200
   },
   "ea06e7bc": {
    "fresh": true,
    "ok": true,
-   "msg": "183 guide channels, 21218 upcoming shows",
-   "time": 1797508652.396316,
+   "msg": "183 guide channels, 19027 upcoming shows",
+   "time": 1797556357.372324,
    "until": 1798002000
   },
   "bc33dd4d": {
    "fresh": true,
    "ok": true,
-   "msg": "53 guide channels, 3980 upcoming shows",
-   "time": 1797508652.770265,
+   "msg": "53 guide channels, 3445 upcoming shows",
+   "time": 1797556357.7315314,
    "until": 1798070400
   },
   "6eda2730": {
    "fresh": true,
    "ok": true,
-   "msg": "282 guide channels, 40247 upcoming shows",
-   "time": 1797508656.526222,
+   "msg": "282 guide channels, 35380 upcoming shows",
+   "time": 1797556361.3390126,
    "until": 1797930000
   },
   "bdf4dfd4": {
    "fresh": true,
    "ok": true,
-   "msg": "70 guide channels, 9733 upcoming shows",
-   "time": 1797508657.4600153,
+   "msg": "70 guide channels, 8752 upcoming shows",
+   "time": 1797556362.25707,
    "until": 1798045020
   },
   "710bf4ca": {
    "fresh": true,
    "ok": true,
-   "msg": "133 guide channels, 17679 upcoming shows",
-   "time": 1797508659.3000777,
+   "msg": "133 guide channels, 15828 upcoming shows",
+   "time": 1797556364.0278118,
    "until": 1797998400
   },
   "d1cedbd4": {
    "fresh": true,
    "ok": true,
-   "msg": "1702 guide channels, 52942 upcoming shows",
-   "time": 1797508665.782714,
-   "until": 1797691500
+   "msg": "1702 guide channels, 58980 upcoming shows",
+   "time": 1797556371.0786822,
+   "until": 1797739200
   },
   "2aee5380": {
    "fresh": true,
    "ok": true,
-   "msg": "334 guide channels, 13777 upcoming shows",
-   "time": 1797508667.7549477,
-   "until": 1797645600
+   "msg": "332 guide channels, 17527 upcoming shows",
+   "time": 1797556373.1358836,
+   "until": 1797703200
   },
   "0b922a38": {
    "fresh": true,
    "ok": true,
-   "msg": "88 guide channels, 19299 upcoming shows",
-   "time": 1797508669.4819665,
+   "msg": "88 guide channels, 17515 upcoming shows",
+   "time": 1797556374.7851806,
    "until": 1798153200
   },
   "7648131c": {
    "fresh": true,
    "ok": true,
-   "msg": "91 guide channels, 19923 upcoming shows",
-   "time": 1797508671.3956296,
+   "msg": "91 guide channels, 18126 upcoming shows",
+   "time": 1797556376.6332598,
    "until": 1798153200
   },
   "9a4d3d68": {
    "fresh": true,
    "ok": true,
-   "msg": "86 guide channels, 15282 upcoming shows",
-   "time": 1797508672.8163097,
+   "msg": "86 guide channels, 13937 upcoming shows",
+   "time": 1797556378.1413546,
    "until": 1798099200
   },
   "9006f43b": {
    "fresh": true,
    "ok": true,
-   "msg": "121 guide channels, 9182 upcoming shows",
-   "time": 1797508673.7623446,
+   "msg": "121 guide channels, 8322 upcoming shows",
+   "time": 1797556379.0144947,
    "until": 1798097400
   },
   "c176d515": {
    "fresh": true,
    "ok": true,
-   "msg": "49 guide channels, 7691 upcoming shows",
-   "time": 1797508674.5971892,
+   "msg": "49 guide channels, 6945 upcoming shows",
+   "time": 1797556379.7041693,
    "until": 1798085700
   },
   "8e1a804e": {
    "fresh": true,
    "ok": true,
-   "msg": "139 guide channels, 25321 upcoming shows",
-   "time": 1797508676.8316123,
+   "msg": "139 guide channels, 22968 upcoming shows",
+   "time": 1797556381.8353126,
    "until": 1798178400
   },
   "f7d4a85a": {
    "fresh": true,
    "ok": true,
-   "msg": "44 guide channels, 12166 upcoming shows",
-   "time": 1797508677.9197085,
+   "msg": "44 guide channels, 11076 upcoming shows",
+   "time": 1797556382.886585,
    "until": 1798092000
   },
   "7900d031": {
    "fresh": true,
    "ok": true,
-   "msg": "45 guide channels, 8255 upcoming shows",
-   "time": 1797508678.6703644,
+   "msg": "45 guide channels, 7508 upcoming shows",
+   "time": 1797556383.6141346,
    "until": 1798182000
   },
   "fd2a37e5": {
    "fresh": true,
    "ok": true,
-   "msg": "21 guide channels, 3083 upcoming shows",
-   "time": 1797508678.952846,
+   "msg": "21 guide channels, 2792 upcoming shows",
+   "time": 1797556383.8826199,
    "until": 1798081200
   },
   "da397552": {
    "fresh": true,
    "ok": true,
-   "msg": "33 guide channels, 5171 upcoming shows",
-   "time": 1797508679.4551928,
+   "msg": "33 guide channels, 4642 upcoming shows",
+   "time": 1797556384.3685052,
    "until": 1798084800
   },
   "691f0350": {
    "fresh": true,
    "ok": true,
-   "msg": "17 guide channels, 2930 upcoming shows",
-   "time": 1797508679.735545,
+   "msg": "17 guide channels, 2657 upcoming shows",
+   "time": 1797556384.6427505,
    "until": 1798084800
   },
   "4e0bfe53": {
    "fresh": true,
    "ok": true,
-   "msg": "67 guide channels, 9133 upcoming shows",
-   "time": 1797508680.641772,
+   "msg": "67 guide channels, 8038 upcoming shows",
+   "time": 1797556385.5079727,
    "until": 1798088280
   },
   "821a52b4": {
    "fresh": true,
    "ok": true,
-   "msg": "79 guide channels, 8754 upcoming shows",
-   "time": 1797508681.5528283,
+   "msg": "79 guide channels, 7652 upcoming shows",
+   "time": 1797556386.3752244,
    "until": 1798077600
   },
   "0cea9c73": {
    "fresh": true,
    "ok": true,
-   "msg": "83 guide channels, 15174 upcoming shows",
-   "time": 1797508682.8654647,
+   "msg": "83 guide channels, 13420 upcoming shows",
+   "time": 1797556387.6920924,
    "until": 1798074000
   },
   "ec4d0752": {
    "fresh": true,
    "ok": true,
-   "msg": "62 guide channels, 13960 upcoming shows",
-   "time": 1797508684.1282198,
+   "msg": "62 guide channels, 12676 upcoming shows",
+   "time": 1797556388.8933094,
    "until": 1798090200
   },
   "db15be5e": {
    "fresh": true,
    "ok": true,
-   "msg": "12 guide channels, 1671 upcoming shows",
-   "time": 1797508684.3056307,
+   "msg": "12 guide channels, 1534 upcoming shows",
+   "time": 1797556389.0599775,
    "until": 1798074000
   },
   "729e418e": {
    "fresh": true,
    "ok": true,
-   "msg": "19 guide channels, 1604 upcoming shows",
-   "time": 1797508684.4629962,
+   "msg": "19 guide channels, 1441 upcoming shows",
+   "time": 1797556389.210781,
    "until": 1798077000
   },
   "f3567460": {
    "fresh": true,
    "ok": true,
-   "msg": "46 guide channels, 5410 upcoming shows",
-   "time": 1797508684.9783764,
+   "msg": "46 guide channels, 4800 upcoming shows",
+   "time": 1797556389.706376,
    "until": 1798077600
   },
   "f032c84b": {
    "fresh": true,
    "ok": true,
-   "msg": "32 guide channels, 7912 upcoming shows",
-   "time": 1797508685.715334,
+   "msg": "32 guide channels, 7268 upcoming shows",
+   "time": 1797556390.4636903,
    "until": 1798164000
   },
   "1ca78122": {
    "fresh": true,
    "ok": true,
-   "msg": "154 guide channels, 26748 upcoming shows",
-   "time": 1797508688.1144674,
+   "msg": "154 guide channels, 24065 upcoming shows",
+   "time": 1797556392.733769,
    "until": 1798092000
   },
   "94dd3029": {
    "fresh": true,
    "ok": true,
-   "msg": "41 guide channels, 5091 upcoming shows",
-   "time": 1797508688.604382,
+   "msg": "41 guide channels, 4611 upcoming shows",
+   "time": 1797556393.2135806,
    "until": 1798099200
   },
   "78e8e7e5": {
    "fresh": true,
    "ok": true,
-   "msg": "37 guide channels, 8296 upcoming shows",
-   "time": 1797508689.3775241,
+   "msg": "37 guide channels, 7553 upcoming shows",
+   "time": 1797556393.9502852,
    "until": 1798088400
   },
   "6c31127a": {
    "fresh": true,
    "ok": true,
-   "msg": "28 guide channels, 2500 upcoming shows",
-   "time": 1797508689.6256232,
+   "msg": "28 guide channels, 2255 upcoming shows",
+   "time": 1797556394.17791,
    "until": 1798077000
   },
   "83b15ab6": {
    "fresh": true,
    "ok": true,
-   "msg": "291 guide channels, 21143 upcoming shows",
-   "time": 1797508090.0300665,
+   "msg": "291 guide channels, 15941 upcoming shows",
+   "time": 1797555798.1690512,
    "until": 1797744600
   },
   "e325041b": {
    "fresh": true,
    "ok": true,
-   "msg": "737 guide channels, 30324 upcoming shows",
-   "time": 1797508094.2070036,
-   "until": 1797667200
+   "msg": "737 guide channels, 35006 upcoming shows",
+   "time": 1797555802.527836,
+   "until": 1797739200
   },
   "8aadaa96": {
    "fresh": true,
    "ok": true,
-   "msg": "291 guide channels, 21143 upcoming shows",
-   "time": 1797508097.0203476,
+   "msg": "291 guide channels, 15941 upcoming shows",
+   "time": 1797555805.2106643,
    "until": 1797744600
   },
   "046cf668": {
    "fresh": true,
    "ok": true,
-   "msg": "748 guide channels, 7760 upcoming shows",
-   "time": 1797508098.2781146,
-   "until": 1797688800
+   "msg": "748 guide channels, 10920 upcoming shows",
+   "time": 1797555806.5975814,
+   "until": 1797775200
   },
   "943b32c5": {
    "fresh": true,
    "ok": true,
-   "msg": "2026 guide channels, 50687 upcoming shows",
-   "time": 1797508104.4830973,
+   "msg": "2026 guide channels, 35694 upcoming shows",
+   "time": 1797555812.2434328,
    "until": 1798477200
   },
   "80273aa6": {
    "fresh": true,
    "ok": true,
-   "msg": "707 guide channels, 24470 upcoming shows",
-   "time": 1797508107.2853706,
+   "msg": "707 guide channels, 15926 upcoming shows",
+   "time": 1797555814.74064,
    "until": 1797662464
   },
   "44764bb5": {
    "fresh": true,
    "ok": true,
-   "msg": "464 guide channels, 8583 upcoming shows",
-   "time": 1797508108.5015864,
-   "until": 1797588000
+   "msg": "466 guide channels, 7876 upcoming shows",
+   "time": 1797555815.8985157,
+   "until": 1797622200
   },
   "d2b50043": {
    "fresh": true,
-   "ok": true,
-   "msg": "2 guide channels, 147 upcoming shows",
-   "time": 1797508189.7761145,
+   "ok": false,
+   "msg": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>",
+   "time": 1797555895.514376,
    "until": 1797811200
   },
   "738c524a": {
    "fresh": true,
    "ok": true,
-   "msg": "82 guide channels, 8023 upcoming shows",
-   "time": 1797508190.6030228,
-   "until": 1797849900
+   "msg": "82 guide channels, 8772 upcoming shows",
+   "time": 1797555896.386251,
+   "until": 1797950700
   },
   "9d3c7bf8": {
    "fresh": true,
    "ok": true,
-   "msg": "80 guide channels, 2273 upcoming shows",
-   "time": 1797508190.9266956,
-   "until": 1797775200
+   "msg": "80 guide channels, 2638 upcoming shows",
+   "time": 1797555896.7182739,
+   "until": 1797834600
   },
   "3899fcb7": {
    "fresh": true,
-   "ok": true,
-   "msg": "86 guide channels, 4080 upcoming shows",
-   "time": 1797508191.4647703,
+   "ok": false,
+   "msg": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>",
+   "time": 1797555897.251851,
    "until": 1797717600
   },
   "b61b007a": {
    "fresh": true,
    "ok": true,
-   "msg": "90 guide channels, 6352 upcoming shows",
-   "time": 1797508192.1967735,
-   "until": 1797762600
+   "msg": "90 guide channels, 7380 upcoming shows",
+   "time": 1797555897.9973621,
+   "until": 1797864300
   },
   "9d64c3dd": {
    "fresh": true,
    "ok": true,
-   "msg": "117 guide channels, 6163 upcoming shows",
-   "time": 1797508192.960681,
+   "msg": "117 guide channels, 4207 upcoming shows",
+   "time": 1797555898.6828957,
    "until": 1797777900
   },
   "7b6fa7ed": {
    "fresh": true,
    "ok": true,
-   "msg": "5 guide channels, 79 upcoming shows",
-   "time": 1797508192.971568,
+   "msg": "5 guide channels, 64 upcoming shows",
+   "time": 1797555898.6941757,
    "until": 1797832800
   },
   "7bd3bcd9": {
    "fresh": true,
    "ok": true,
-   "msg": "4 guide channels, 176 upcoming shows",
-   "time": 1797508192.9893312,
+   "msg": "4 guide channels, 141 upcoming shows",
+   "time": 1797555898.7108438,
    "until": 1797748200
   },
   "f0bd7893": {
    "fresh": true,
    "ok": true,
-   "msg": "56 guide channels, 2986 upcoming shows",
-   "time": 1797508193.3234882,
+   "msg": "56 guide channels, 2057 upcoming shows",
+   "time": 1797555899.0731053,
    "until": 1797753480
   },
   "d3133c9a": {
    "fresh": true,
    "ok": true,
-   "msg": "90 guide channels, 8276 upcoming shows",
-   "time": 1797508194.1983821,
+   "msg": "90 guide channels, 6770 upcoming shows",
+   "time": 1797555899.8881645,
    "until": 1797843600
   },
   "a55593ac": {
    "fresh": true,
    "ok": true,
-   "msg": "45 guide channels, 3006 upcoming shows",
-   "time": 1797508194.493952,
+   "msg": "45 guide channels, 2415 upcoming shows",
+   "time": 1797555900.2138824,
    "until": 1797762600
   },
   "1571d443": {
    "fresh": true,
    "ok": true,
-   "msg": "133 guide channels, 8080 upcoming shows",
-   "time": 1797508195.4477382,
-   "until": 1797814800
+   "msg": "133 guide channels, 9155 upcoming shows",
+   "time": 1797555901.185624,
+   "until": 1797901200
   },
   "e5040d6e": {
    "fresh": true,
    "ok": true,
-   "msg": "157 guide channels, 9094 upcoming shows",
-   "time": 1797508196.7174637,
-   "until": 1797724800
+   "msg": "157 guide channels, 10441 upcoming shows",
+   "time": 1797555902.4841375,
+   "until": 1797818400
   },
   "dcdaf2b8": {
    "fresh": true,
    "ok": true,
-   "msg": "106 guide channels, 7201 upcoming shows",
-   "time": 1797508197.5524445,
-   "until": 1797755400
+   "msg": "106 guide channels, 8372 upcoming shows",
+   "time": 1797555903.3417957,
+   "until": 1797864300
   },
   "577bc6e9": {
    "fresh": true,
    "ok": true,
-   "msg": "1 guide channels, 114 upcoming shows",
-   "time": 1797508197.5670702,
+   "msg": "1 guide channels, 101 upcoming shows",
+   "time": 1797555903.357002,
    "until": 1797811408
   },
   "fea1e8ef": {
    "fresh": true,
    "ok": true,
-   "msg": "31 guide channels, 3757 upcoming shows",
-   "time": 1797508197.8983004,
+   "msg": "31 guide channels, 3215 upcoming shows",
+   "time": 1797555903.680971,
    "until": 1797811200
   },
   "5548462c": {
    "fresh": true,
    "ok": true,
-   "msg": "126 guide channels, 12603 upcoming shows",
-   "time": 1797508199.4649053,
+   "msg": "126 guide channels, 10677 upcoming shows",
+   "time": 1797555905.207716,
    "until": 1797865500
   },
   "da972621": {
    "fresh": true,
    "ok": true,
-   "msg": "16 guide channels, 887 upcoming shows",
-   "time": 1797508199.5644212,
+   "msg": "16 guide channels, 722 upcoming shows",
+   "time": 1797555905.301646,
    "until": 1797779400
   },
   "20a758a0": {
    "fresh": true,
    "ok": true,
-   "msg": "1 guide channels, 164 upcoming shows",
-   "time": 1797508199.5827816,
+   "msg": "1 guide channels, 154 upcoming shows",
+   "time": 1797555905.3202708,
    "until": 1798405199
   },
   "c1124d20": {
    "fresh": true,
    "ok": true,
-   "msg": "1 guide channels, 72 upcoming shows",
-   "time": 1797508199.5950406,
-   "until": 1797717600
+   "msg": "1 guide channels, 85 upcoming shows",
+   "time": 1797555905.333144,
+   "until": 1797801900
   },
   "6c9954e4": {
    "fresh": true,
    "ok": true,
-   "msg": "17 guide channels, 146 upcoming shows",
-   "time": 1797508199.6146324,
+   "msg": "17 guide channels, 121 upcoming shows",
+   "time": 1797555905.3523188,
    "until": 1797811200
   },
   "96a2cd32": {
    "fresh": true,
    "ok": true,
-   "msg": "3 guide channels, 83 upcoming shows",
-   "time": 1797508199.6285362,
+   "msg": "3 guide channels, 69 upcoming shows",
+   "time": 1797555905.3630762,
    "until": 1797800400
   },
   "e1638530": {
    "fresh": true,
    "ok": true,
-   "msg": "593 guide channels, 4742 upcoming shows",
-   "time": 1797508109.1144357,
-   "until": 1797544800
+   "msg": "593 guide channels, 4343 upcoming shows",
+   "time": 1797555816.4728131,
+   "until": 1797593529
   },
   "9d3f4d1d": {
    "fresh": true,
    "ok": true,
-   "msg": "560 guide channels, 24042 upcoming shows",
-   "time": 1797508154.552475,
-   "until": 1797669000
+   "msg": "560 guide channels, 28002 upcoming shows",
+   "time": 1797555860.853334,
+   "until": 1797750000
   },
   "7a5f7f33": {
    "fresh": true,
    "ok": true,
-   "msg": "560 guide channels, 24042 upcoming shows",
-   "time": 1797508157.7214217,
-   "until": 1797669000
+   "msg": "560 guide channels, 28002 upcoming shows",
+   "time": 1797555864.1457915,
+   "until": 1797750000
   },
   "8b19567b": {
    "fresh": true,
    "ok": true,
-   "msg": "836 guide channels, 17984 upcoming shows",
-   "time": 1797508159.938545,
+   "msg": "836 guide channels, 10676 upcoming shows",
+   "time": 1797555866.0618527,
    "until": 1797660000
   },
   "39d58f19": {
    "fresh": true,
    "ok": true,
-   "msg": "284 guide channels, 2274 upcoming shows",
-   "time": 1797508160.305471,
-   "until": 1797542640
+   "msg": "284 guide channels, 2174 upcoming shows",
+   "time": 1797555866.3445573,
+   "until": 1797595200
   },
   "8496682f": {
    "fresh": true,
-   "ok": true,
-   "msg": "1019 guide channels, 22700 upcoming shows",
-   "time": 1797508188.965937,
+   "ok": false,
+   "msg": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>",
+   "time": 1797555894.7777874,
    "until": 1797662464
   },
   "ff1d3114": {
    "fresh": true,
-   "ok": true,
-   "msg": "296 guide channels, 2430 upcoming shows",
-   "time": 1797508189.2751844,
-   "until": 1797543899
+   "ok": false,
+   "msg": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>",
+   "time": 1797555894.99475,
+   "until": 1797570000
   },
   "a36755d3": {
    "fresh": true,
@@ -237920,100 +238042,100 @@
   "a7d7aec4": {
    "fresh": true,
    "ok": true,
-   "msg": "595 guide channels, 24940 upcoming shows",
-   "time": 1797508693.0371528,
-   "until": 1797661800
+   "msg": "595 guide channels, 29004 upcoming shows",
+   "time": 1797556397.6148233,
+   "until": 1797739200
   },
   "7e61d332": {
    "fresh": true,
    "ok": true,
-   "msg": "525 guide channels, 1080 upcoming shows",
-   "time": 1797508693.3380485,
-   "until": 1798092000
+   "msg": "525 guide channels, 1410 upcoming shows",
+   "time": 1797556397.9604077,
+   "until": 1798153200
   },
   "1fc4b145": {
    "fresh": true,
    "ok": true,
-   "msg": "1171 guide channels, 66874 upcoming shows",
-   "time": 1797508703.1131942,
-   "until": 1797706800
+   "msg": "1171 guide channels, 80424 upcoming shows",
+   "time": 1797556408.3417633,
+   "until": 1797809400
   },
   "f7f641d6": {
    "fresh": true,
    "ok": true,
-   "msg": "595 guide channels, 24940 upcoming shows",
-   "time": 1797508706.3881245,
-   "until": 1797661800
+   "msg": "595 guide channels, 29004 upcoming shows",
+   "time": 1797556411.752587,
+   "until": 1797739200
   },
   "bc6e3da8": {
    "fresh": true,
    "ok": true,
-   "msg": "525 guide channels, 1080 upcoming shows",
-   "time": 1797508706.5526958,
-   "until": 1798092000
+   "msg": "525 guide channels, 1410 upcoming shows",
+   "time": 1797556412.1002026,
+   "until": 1798153200
   },
   "8357ebe2": {
    "fresh": true,
    "ok": true,
-   "msg": "761 guide channels, 74712 upcoming shows",
-   "time": 1797508713.4722438,
-   "until": 1797753600
+   "msg": "762 guide channels, 74642 upcoming shows",
+   "time": 1797556419.3020964,
+   "until": 1797800400
   },
   "43a7b582": {
    "fresh": true,
    "ok": true,
-   "msg": "446 guide channels, 20375 upcoming shows",
-   "time": 1797508716.313819,
+   "msg": "446 guide channels, 11833 upcoming shows",
+   "time": 1797556421.7019913,
    "until": 1797629400
   },
   "08eb90b9": {
    "fresh": true,
    "ok": true,
-   "msg": "290 guide channels, 11466 upcoming shows",
-   "time": 1797508717.6233811,
-   "until": 1797618600
+   "msg": "293 guide channels, 9709 upcoming shows",
+   "time": 1797556422.7954319,
+   "until": 1797705000
   },
   "0911a3f1": {
    "fresh": true,
    "ok": true,
-   "msg": "595 guide channels, 44 upcoming shows",
-   "time": 1797508717.6552758,
+   "msg": "606 guide channels, 49 upcoming shows",
+   "time": 1797556422.829358,
    "until": 1798245900
   },
   "38ad38f5": {
    "fresh": true,
    "ok": true,
-   "msg": "42 guide channels, 3882 upcoming shows",
-   "time": 1797508718.135751,
+   "msg": "42 guide channels, 2835 upcoming shows",
+   "time": 1797556423.2657216,
    "until": 1797699914
   },
   "48b5ff27": {
    "fresh": true,
    "ok": true,
-   "msg": "105 guide channels, 4200 upcoming shows",
-   "time": 1797508718.6572993,
-   "until": 1797633000
+   "msg": "105 guide channels, 5121 upcoming shows",
+   "time": 1797556423.7721102,
+   "until": 1797724800
   },
   "75903439": {
    "fresh": true,
    "ok": true,
-   "msg": "1 guide channels, 575 upcoming shows",
-   "time": 1797508718.7083678,
-   "until": 1797865200
+   "msg": "1 guide channels, 668 upcoming shows",
+   "time": 1797556423.8243113,
+   "until": 1797951600
   },
   "82921e46": {
    "fresh": true,
    "ok": true,
-   "msg": "27 guide channels, 2736 upcoming shows",
-   "time": 1797508719.032438,
+   "msg": "27 guide channels, 2415 upcoming shows",
+   "time": 1797556424.1375296,
    "until": 1798070400
   },
   "8a2c124a": {
    "fresh": true,
    "ok": true,
-   "msg": "525 guide channels, 1080 upcoming shows",
-   "time": 1797508719.3282022,
-   "until": 1798092000
+   "msg": "525 guide channels, 1835 upcoming shows",
+   "time": 1797556424.5131197,
+   "until": 1798131600
   },
   "4fd90019": {
    "fresh": false,
@@ -238025,723 +238147,723 @@
   "46cbba44": {
    "fresh": true,
    "ok": true,
-   "msg": "63 guide channels, 4690 upcoming shows",
-   "time": 1797508719.9691806,
-   "until": 1797825600
+   "msg": "63 guide channels, 5339 upcoming shows",
+   "time": 1797556425.133004,
+   "until": 1797846300
   },
   "7e5495c3": {
    "fresh": true,
    "ok": true,
-   "msg": "75 guide channels, 6475 upcoming shows",
-   "time": 1797508720.6358938,
-   "until": 1797859800
+   "msg": "75 guide channels, 7271 upcoming shows",
+   "time": 1797556425.8158977,
+   "until": 1797944400
   },
   "378b3150": {
    "fresh": true,
    "ok": true,
-   "msg": "165 guide channels, 8555 upcoming shows",
-   "time": 1797508721.6447792,
+   "msg": "165 guide channels, 5440 upcoming shows",
+   "time": 1797556426.6821017,
    "until": 1797670380
   },
   "297c1806": {
    "fresh": true,
    "ok": true,
-   "msg": "1 guide channels, 201 upcoming shows",
-   "time": 1797508721.6655095,
+   "msg": "1 guide channels, 183 upcoming shows",
+   "time": 1797556426.701959,
    "until": 1798071000
   },
   "a899ea25": {
    "fresh": true,
    "ok": true,
-   "msg": "1 guide channels, 159 upcoming shows",
-   "time": 1797508721.6843805,
+   "msg": "1 guide channels, 148 upcoming shows",
+   "time": 1797556426.719374,
    "until": 1798071600
   },
   "2228dd36": {
    "fresh": true,
    "ok": true,
-   "msg": "7 guide channels, 1364 upcoming shows",
-   "time": 1797508721.794939,
+   "msg": "7 guide channels, 1249 upcoming shows",
+   "time": 1797556426.825436,
    "until": 1798073280
   },
   "e4d4727a": {
    "fresh": true,
    "ok": true,
-   "msg": "1 guide channels, 334 upcoming shows",
-   "time": 1797508721.8278563,
+   "msg": "1 guide channels, 307 upcoming shows",
+   "time": 1797556426.8530145,
    "until": 1798092000
   },
   "97a6671f": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68260 upcoming shows",
-   "time": 1797508728.0970542,
+   "msg": "370 guide channels, 62216 upcoming shows",
+   "time": 1797556433.0202034,
    "until": 1798099200
   },
   "6fff98e3": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68415 upcoming shows",
-   "time": 1797508734.3536582,
+   "msg": "370 guide channels, 62359 upcoming shows",
+   "time": 1797556439.1652954,
    "until": 1798099200
   },
   "a411463b": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68260 upcoming shows",
-   "time": 1797508740.5570061,
+   "msg": "370 guide channels, 62216 upcoming shows",
+   "time": 1797556445.343357,
    "until": 1798099200
   },
   "47f1aad6": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68413 upcoming shows",
-   "time": 1797508746.8976505,
+   "msg": "370 guide channels, 62359 upcoming shows",
+   "time": 1797556451.5172148,
    "until": 1798099200
   },
   "b44aa527": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68259 upcoming shows",
-   "time": 1797508753.1263108,
+   "msg": "370 guide channels, 62216 upcoming shows",
+   "time": 1797556457.6641512,
    "until": 1798099200
   },
   "7bd0db34": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68258 upcoming shows",
-   "time": 1797508759.385313,
+   "msg": "370 guide channels, 62216 upcoming shows",
+   "time": 1797556463.8295896,
    "until": 1798099200
   },
   "1b2f3938": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68413 upcoming shows",
-   "time": 1797508765.6795807,
+   "msg": "370 guide channels, 62359 upcoming shows",
+   "time": 1797556469.992949,
    "until": 1798099200
   },
   "b928312d": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68258 upcoming shows",
-   "time": 1797508771.9256651,
+   "msg": "370 guide channels, 62216 upcoming shows",
+   "time": 1797556476.182538,
    "until": 1798099200
   },
   "c6adc4f8": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68413 upcoming shows",
-   "time": 1797508778.2408123,
+   "msg": "370 guide channels, 62359 upcoming shows",
+   "time": 1797556482.3638587,
    "until": 1798099200
   },
   "998f3fff": {
    "fresh": true,
    "ok": true,
-   "msg": "365 guide channels, 67080 upcoming shows",
-   "time": 1797508784.4585066,
+   "msg": "365 guide channels, 61143 upcoming shows",
+   "time": 1797556488.4450347,
    "until": 1798099200
   },
   "cdf017f1": {
    "fresh": true,
    "ok": true,
-   "msg": "365 guide channels, 67261 upcoming shows",
-   "time": 1797508790.6194074,
+   "msg": "365 guide channels, 61308 upcoming shows",
+   "time": 1797556494.4730842,
    "until": 1798099200
   },
   "e7284b22": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68260 upcoming shows",
-   "time": 1797508796.8873322,
+   "msg": "370 guide channels, 62218 upcoming shows",
+   "time": 1797556500.6352572,
    "until": 1798099200
   },
   "297f7fae": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68415 upcoming shows",
-   "time": 1797508803.058377,
+   "msg": "370 guide channels, 62342 upcoming shows",
+   "time": 1797556506.8325841,
    "until": 1798099200
   },
   "72860510": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68049 upcoming shows",
-   "time": 1797508809.2832105,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556513.2448266,
    "until": 1798099200
   },
   "073765db": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68204 upcoming shows",
-   "time": 1797508815.5744793,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556519.3977506,
    "until": 1798099200
   },
   "b85456a2": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68049 upcoming shows",
-   "time": 1797508821.7960875,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556525.6022022,
    "until": 1798099200
   },
   "e9e5094b": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68204 upcoming shows",
-   "time": 1797508828.045854,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556531.8154647,
    "until": 1798099200
   },
   "84f07f7b": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68049 upcoming shows",
-   "time": 1797508834.2405717,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556537.977811,
    "until": 1798099200
   },
   "a79a80f0": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68051 upcoming shows",
-   "time": 1797508840.5676043,
+   "msg": "370 guide channels, 62199 upcoming shows",
+   "time": 1797556544.130271,
    "until": 1798099200
   },
   "f60fe639": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68206 upcoming shows",
-   "time": 1797508846.1100738,
+   "msg": "370 guide channels, 62342 upcoming shows",
+   "time": 1797556550.3318615,
    "until": 1798099200
   },
   "f5365790": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68049 upcoming shows",
-   "time": 1797508852.3459635,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556556.500893,
    "until": 1798099200
   },
   "006dba88": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68204 upcoming shows",
-   "time": 1797508858.6195235,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556562.672883,
    "until": 1798099200
   },
   "7b78ac4a": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68049 upcoming shows",
-   "time": 1797508864.8483806,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556568.959739,
    "until": 1798099200
   },
   "ca45e30e": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68202 upcoming shows",
-   "time": 1797508870.9003613,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556575.2708457,
    "until": 1798099200
   },
   "e7369842": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68047 upcoming shows",
-   "time": 1797508877.0800822,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556581.6737106,
    "until": 1798099200
   },
   "14431e37": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68047 upcoming shows",
-   "time": 1797508883.2265828,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556588.175348,
    "until": 1798099200
   },
   "eb6173b1": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68202 upcoming shows",
-   "time": 1797508889.306382,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556594.7847207,
    "until": 1798099200
   },
   "1acfff0f": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68047 upcoming shows",
-   "time": 1797508895.4838002,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556600.9208405,
    "until": 1798099200
   },
   "d5e8028c": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68202 upcoming shows",
-   "time": 1797508901.8274803,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556607.097109,
    "until": 1798099200
   },
   "964fcd84": {
    "fresh": true,
    "ok": true,
-   "msg": "371 guide channels, 68097 upcoming shows",
-   "time": 1797508907.7460542,
+   "msg": "371 guide channels, 62241 upcoming shows",
+   "time": 1797556613.2375505,
    "until": 1798099200
   },
   "566ab55f": {
    "fresh": true,
    "ok": true,
-   "msg": "371 guide channels, 68097 upcoming shows",
-   "time": 1797508912.5330172,
+   "msg": "371 guide channels, 62241 upcoming shows",
+   "time": 1797556619.360527,
    "until": 1798099200
   },
   "01ce58f7": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68047 upcoming shows",
-   "time": 1797508918.148871,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556625.4632554,
    "until": 1798099200
   },
   "a53c464d": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68202 upcoming shows",
-   "time": 1797508923.9260736,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556631.6994824,
    "until": 1798099200
   },
   "702f6197": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68038 upcoming shows",
-   "time": 1797508929.5606847,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556637.9621644,
    "until": 1798099200
   },
   "682605b4": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68193 upcoming shows",
-   "time": 1797508935.8796148,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556644.1939037,
    "until": 1798099200
   },
   "bfdd2657": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68038 upcoming shows",
-   "time": 1797508942.1779728,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556650.3678422,
    "until": 1798099200
   },
   "09f7192f": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68193 upcoming shows",
-   "time": 1797508948.4497373,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556656.5734916,
    "until": 1798099200
   },
   "001ea12e": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68038 upcoming shows",
-   "time": 1797508954.6541913,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556662.7573004,
    "until": 1798099200
   },
   "29992ee4": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68193 upcoming shows",
-   "time": 1797508960.9980018,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556668.9545145,
    "until": 1798099200
   },
   "4b8c8b23": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68038 upcoming shows",
-   "time": 1797508967.303524,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556675.1590269,
    "until": 1798099200
   },
   "a6de9df8": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68193 upcoming shows",
-   "time": 1797508973.6937454,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556681.3554814,
    "until": 1798099200
   },
   "583a571f": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68038 upcoming shows",
-   "time": 1797508980.090111,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556687.617464,
    "until": 1798099200
   },
   "09a53065": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68190 upcoming shows",
-   "time": 1797508986.3537207,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556693.8254335,
    "until": 1798099200
   },
   "9bf32537": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68035 upcoming shows",
-   "time": 1797508992.453999,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556700.0337522,
    "until": 1798099200
   },
   "a8618d3a": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68190 upcoming shows",
-   "time": 1797508998.6852756,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556706.2727067,
    "until": 1798099200
   },
   "c040d543": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68035 upcoming shows",
-   "time": 1797509004.9552386,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556712.4039056,
    "until": 1798099200
   },
   "2ca4634f": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68190 upcoming shows",
-   "time": 1797509011.295445,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556718.6807928,
    "until": 1798099200
   },
   "3e8707bf": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68035 upcoming shows",
-   "time": 1797509017.4054573,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556724.9156299,
    "until": 1798099200
   },
   "aaeba9f9": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68190 upcoming shows",
-   "time": 1797509023.7086995,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556731.191014,
    "until": 1798099200
   },
   "22ed7b70": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68035 upcoming shows",
-   "time": 1797509030.0062628,
+   "msg": "370 guide channels, 62197 upcoming shows",
+   "time": 1797556737.377116,
    "until": 1798099200
   },
   "54bd83df": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68190 upcoming shows",
-   "time": 1797509036.2660024,
+   "msg": "370 guide channels, 62340 upcoming shows",
+   "time": 1797556743.5749059,
    "until": 1798099200
   },
   "639f4a95": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68035 upcoming shows",
-   "time": 1797509042.4405572,
+   "msg": "370 guide channels, 62196 upcoming shows",
+   "time": 1797556749.7529829,
    "until": 1798099200
   },
   "04948949": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68189 upcoming shows",
-   "time": 1797509048.802811,
+   "msg": "370 guide channels, 62339 upcoming shows",
+   "time": 1797556755.9745762,
    "until": 1798099200
   },
   "b4037602": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68034 upcoming shows",
-   "time": 1797509055.0563247,
+   "msg": "370 guide channels, 62196 upcoming shows",
+   "time": 1797556762.240965,
    "until": 1798099200
   },
   "de938b32": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68189 upcoming shows",
-   "time": 1797509060.5421107,
+   "msg": "370 guide channels, 62339 upcoming shows",
+   "time": 1797556768.5091026,
    "until": 1798099200
   },
   "1edb4306": {
    "fresh": true,
    "ok": true,
-   "msg": "284 guide channels, 56500 upcoming shows",
-   "time": 1797509065.8000863,
+   "msg": "284 guide channels, 51718 upcoming shows",
+   "time": 1797556773.6470842,
    "until": 1798092000
   },
   "40703c60": {
    "fresh": true,
    "ok": true,
-   "msg": "284 guide channels, 56500 upcoming shows",
-   "time": 1797509070.78676,
+   "msg": "284 guide channels, 51718 upcoming shows",
+   "time": 1797556778.7956395,
    "until": 1798092000
   },
   "1b431c88": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68034 upcoming shows",
-   "time": 1797509076.90057,
+   "msg": "370 guide channels, 62196 upcoming shows",
+   "time": 1797556784.9794846,
    "until": 1798099200
   },
   "9136a715": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68189 upcoming shows",
-   "time": 1797509083.3191164,
+   "msg": "370 guide channels, 62339 upcoming shows",
+   "time": 1797556791.2391396,
    "until": 1798099200
   },
   "d18c15c0": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68034 upcoming shows",
-   "time": 1797509089.640202,
+   "msg": "370 guide channels, 62196 upcoming shows",
+   "time": 1797556797.457802,
    "until": 1798099200
   },
   "896991fd": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68189 upcoming shows",
-   "time": 1797509095.8152282,
+   "msg": "370 guide channels, 62339 upcoming shows",
+   "time": 1797556803.6770763,
    "until": 1798099200
   },
   "83cf9a7e": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68036 upcoming shows",
-   "time": 1797509102.1439707,
+   "msg": "370 guide channels, 62192 upcoming shows",
+   "time": 1797556809.8689196,
    "until": 1798099200
   },
   "0f68ff52": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68177 upcoming shows",
-   "time": 1797509108.4860175,
+   "msg": "370 guide channels, 62335 upcoming shows",
+   "time": 1797556816.0292866,
    "until": 1798099200
   },
   "38a6afcd": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68021 upcoming shows",
-   "time": 1797509114.9445944,
+   "msg": "370 guide channels, 62192 upcoming shows",
+   "time": 1797556822.19962,
    "until": 1798099200
   },
   "6f84a378": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68177 upcoming shows",
-   "time": 1797509121.3634846,
+   "msg": "370 guide channels, 62335 upcoming shows",
+   "time": 1797556828.4367578,
    "until": 1798099200
   },
   "8fce4c1f": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68019 upcoming shows",
-   "time": 1797509127.7562723,
+   "msg": "370 guide channels, 62190 upcoming shows",
+   "time": 1797556834.6215627,
    "until": 1798099200
   },
   "0fe71d16": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68175 upcoming shows",
-   "time": 1797509134.169656,
+   "msg": "370 guide channels, 62333 upcoming shows",
+   "time": 1797556840.7398372,
    "until": 1798099200
   },
   "fed1e0c9": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68019 upcoming shows",
-   "time": 1797509140.5917957,
+   "msg": "370 guide channels, 62190 upcoming shows",
+   "time": 1797556846.8827822,
    "until": 1798099200
   },
   "51829255": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68175 upcoming shows",
-   "time": 1797509146.9187477,
+   "msg": "370 guide channels, 62333 upcoming shows",
+   "time": 1797556853.055601,
    "until": 1798099200
   },
   "a8847c15": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68019 upcoming shows",
-   "time": 1797509153.2475538,
+   "msg": "370 guide channels, 62190 upcoming shows",
+   "time": 1797556859.199502,
    "until": 1798099200
   },
   "7376977c": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68175 upcoming shows",
-   "time": 1797509159.4722836,
+   "msg": "370 guide channels, 62333 upcoming shows",
+   "time": 1797556865.3738666,
    "until": 1798099200
   },
   "5d2ae7af": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68019 upcoming shows",
-   "time": 1797509165.8177342,
+   "msg": "370 guide channels, 62190 upcoming shows",
+   "time": 1797556871.545666,
    "until": 1798099200
   },
   "bbe21b25": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68170 upcoming shows",
-   "time": 1797509172.1842813,
+   "msg": "370 guide channels, 62333 upcoming shows",
+   "time": 1797556877.7644916,
    "until": 1798099200
   },
   "d1af37f2": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68014 upcoming shows",
-   "time": 1797509178.51521,
+   "msg": "370 guide channels, 62190 upcoming shows",
+   "time": 1797556883.954987,
    "until": 1798099200
   },
   "6756ea12": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68170 upcoming shows",
-   "time": 1797509184.9031339,
+   "msg": "370 guide channels, 62333 upcoming shows",
+   "time": 1797556890.1835563,
    "until": 1798099200
   },
   "e7a40f60": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68014 upcoming shows",
-   "time": 1797509191.176116,
+   "msg": "370 guide channels, 62190 upcoming shows",
+   "time": 1797556896.4037187,
    "until": 1798099200
   },
   "236743b8": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68170 upcoming shows",
-   "time": 1797509197.573674,
+   "msg": "370 guide channels, 62333 upcoming shows",
+   "time": 1797556902.5583656,
    "until": 1798099200
   },
   "83647c69": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68014 upcoming shows",
-   "time": 1797509203.9558048,
+   "msg": "370 guide channels, 62190 upcoming shows",
+   "time": 1797556908.785651,
    "until": 1798099200
   },
   "2f864951": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68170 upcoming shows",
-   "time": 1797509210.240208,
+   "msg": "370 guide channels, 62333 upcoming shows",
+   "time": 1797556915.09674,
    "until": 1798099200
   },
   "6bf69008": {
    "fresh": true,
    "ok": true,
-   "msg": "366 guide channels, 67116 upcoming shows",
-   "time": 1797509216.3663247,
+   "msg": "366 guide channels, 61367 upcoming shows",
+   "time": 1797556921.2743156,
    "until": 1798099200
   },
   "6cbab877": {
    "fresh": true,
    "ok": true,
-   "msg": "364 guide channels, 66810 upcoming shows",
-   "time": 1797509222.648454,
+   "msg": "364 guide channels, 61086 upcoming shows",
+   "time": 1797556927.4101596,
    "until": 1798099200
   },
   "fb21284d": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68010 upcoming shows",
-   "time": 1797509228.9713001,
+   "msg": "370 guide channels, 62189 upcoming shows",
+   "time": 1797556933.6362884,
    "until": 1798099200
   },
   "7fe45e0f": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68166 upcoming shows",
-   "time": 1797509235.3772526,
+   "msg": "370 guide channels, 62332 upcoming shows",
+   "time": 1797556939.8936937,
    "until": 1798099200
   },
   "699df42a": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68010 upcoming shows",
-   "time": 1797509241.5493271,
+   "msg": "370 guide channels, 62189 upcoming shows",
+   "time": 1797556946.1385837,
    "until": 1798099200
   },
   "93c51652": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68010 upcoming shows",
-   "time": 1797509247.7446024,
+   "msg": "370 guide channels, 62189 upcoming shows",
+   "time": 1797556952.3659241,
    "until": 1798099200
   },
   "f43b8622": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68166 upcoming shows",
-   "time": 1797509253.8378406,
+   "msg": "370 guide channels, 62332 upcoming shows",
+   "time": 1797556958.5439072,
    "until": 1798099200
   },
   "c8e5921a": {
    "fresh": true,
    "ok": true,
-   "msg": "2642 guide channels, 30136 upcoming shows",
-   "time": 1797509257.1072094,
-   "until": 1798646400
+   "msg": "2605 guide channels, 30696 upcoming shows",
+   "time": 1797556961.84816,
+   "until": 1798732800
   },
   "c93bd647": {
    "fresh": true,
    "ok": true,
-   "msg": "191 guide channels, 17902 upcoming shows",
-   "time": 1797509260.8900983,
+   "msg": "191 guide channels, 13871 upcoming shows",
+   "time": 1797556965.4957817,
    "until": 1797736800
   },
   "bd09eba0": {
    "fresh": true,
    "ok": true,
-   "msg": "102 guide channels, 5078 upcoming shows",
-   "time": 1797509261.4075143,
+   "msg": "102 guide channels, 3802 upcoming shows",
+   "time": 1797556965.9749632,
    "until": 1797737400
   },
   "d2ee8bd4": {
    "fresh": true,
    "ok": true,
-   "msg": "1437 guide channels, 20971 upcoming shows",
-   "time": 1797509265.852219,
-   "until": 1797618599
+   "msg": "1437 guide channels, 15517 upcoming shows",
+   "time": 1797556970.3863528,
+   "until": 1797704999
   },
   "c47308e6": {
    "fresh": true,
    "ok": true,
-   "msg": "201 guide channels, 19722 upcoming shows",
-   "time": 1797509267.634765,
-   "until": 1798092000
+   "msg": "202 guide channels, 19452 upcoming shows",
+   "time": 1797556972.1185327,
+   "until": 1798167000
   },
   "1bde316e": {
-   "fresh": true,
+   "fresh": false,
    "ok": true,
-   "msg": "162 guide channels, 1148 upcoming shows",
-   "time": 1797509268.0873885,
-   "until": 1797550200
+   "msg": "162 guide channels, 0 upcoming shows - OUT OF DATE, not used",
+   "time": 1797556972.5470192,
+   "until": 0
   },
   "36a66b74": {
    "fresh": true,
    "ok": true,
-   "msg": "619 guide channels, 11335 upcoming shows",
-   "time": 1797509269.5691092,
+   "msg": "619 guide channels, 7424 upcoming shows",
+   "time": 1797556973.9138567,
    "until": 1797678759
   },
   "b70d7d00": {
    "fresh": true,
    "ok": true,
-   "msg": "178 guide channels, 13521 upcoming shows",
-   "time": 1797509271.4682028,
+   "msg": "178 guide channels, 10421 upcoming shows",
+   "time": 1797556975.7490304,
    "until": 1797756780
   },
   "d8da3ac4": {
    "fresh": true,
    "ok": true,
-   "msg": "283 guide channels, 40690 upcoming shows",
-   "time": 1797509276.390789,
-   "until": 1798531200
+   "msg": "283 guide channels, 44280 upcoming shows",
+   "time": 1797556980.8613162,
+   "until": 1798617600
   },
   "9353d41f": {
    "fresh": true,
    "ok": true,
-   "msg": "494 guide channels, 2798 upcoming shows",
-   "time": 1797509277.2431843,
-   "until": 1797555000
+   "msg": "496 guide channels, 9654 upcoming shows",
+   "time": 1797556982.0889182,
+   "until": 1797641400
   },
   "7ab6d253": {
    "fresh": true,
@@ -238753,85 +238875,85 @@
   "b8f8dc0f": {
    "fresh": true,
    "ok": true,
-   "msg": "283 guide channels, 38387 upcoming shows",
-   "time": 1797509280.8078535,
-   "until": 1799947800
+   "msg": "285 guide channels, 40906 upcoming shows",
+   "time": 1797556986.0142486,
+   "until": 1800034200
   },
   "7bcd962c": {
    "fresh": true,
    "ok": true,
-   "msg": "209 guide channels, 23659 upcoming shows",
-   "time": 1797509283.0605116,
-   "until": 1799947800
+   "msg": "211 guide channels, 25251 upcoming shows",
+   "time": 1797556988.4942589,
+   "until": 1800034200
   },
   "e8b6bcf0": {
    "fresh": true,
    "ok": true,
-   "msg": "266 guide channels, 4319 upcoming shows",
-   "time": 1797509283.4613657,
+   "msg": "266 guide channels, 3623 upcoming shows",
+   "time": 1797556988.8864832,
    "until": 1797839280
   },
   "240a9513": {
    "fresh": true,
    "ok": true,
-   "msg": "175 guide channels, 15253 upcoming shows",
-   "time": 1797509285.1920052,
+   "msg": "175 guide channels, 12817 upcoming shows",
+   "time": 1797556990.5684476,
    "until": 1797836100
   },
   "606090a1": {
    "fresh": true,
    "ok": true,
-   "msg": "175 guide channels, 11497 upcoming shows",
-   "time": 1797509286.4317033,
-   "until": 1797834600
+   "msg": "175 guide channels, 13213 upcoming shows",
+   "time": 1797556991.8570452,
+   "until": 1797922800
   },
   "5fc59a3f": {
    "fresh": true,
    "ok": true,
-   "msg": "100 guide channels, 6957 upcoming shows",
-   "time": 1797509287.0721838,
+   "msg": "100 guide channels, 5840 upcoming shows",
+   "time": 1797556992.481799,
    "until": 1797840000
   },
   "50c30fa0": {
    "fresh": true,
    "ok": true,
-   "msg": "177 guide channels, 14685 upcoming shows",
-   "time": 1797509288.3692644,
-   "until": 1798477200
+   "msg": "178 guide channels, 15937 upcoming shows",
+   "time": 1797556993.9513211,
+   "until": 1799625600
   },
   "9ddba40d": {
    "fresh": true,
    "ok": true,
-   "msg": "244 guide channels, 28198 upcoming shows",
-   "time": 1797509291.0005348,
-   "until": 1798477200
+   "msg": "245 guide channels, 30249 upcoming shows",
+   "time": 1797556996.7371655,
+   "until": 1799625600
   },
   "4ce30ff7": {
    "fresh": true,
    "ok": true,
-   "msg": "168 guide channels, 13215 upcoming shows",
-   "time": 1797509292.1973028,
-   "until": 1798477200
+   "msg": "169 guide channels, 14300 upcoming shows",
+   "time": 1797556998.0645206,
+   "until": 1799625600
   },
   "c2c2c168": {
    "fresh": true,
    "ok": true,
-   "msg": "167 guide channels, 13112 upcoming shows",
-   "time": 1797509293.3865013,
-   "until": 1798477200
+   "msg": "168 guide channels, 14233 upcoming shows",
+   "time": 1797556999.392106,
+   "until": 1799625600
   },
   "ad26b853": {
    "fresh": true,
    "ok": true,
-   "msg": "170 guide channels, 13471 upcoming shows",
-   "time": 1797509294.5981894,
-   "until": 1798477200
+   "msg": "171 guide channels, 14594 upcoming shows",
+   "time": 1797557000.7230623,
+   "until": 1799625600
   },
   "7b324a80": {
    "fresh": true,
    "ok": true,
-   "msg": "208 guide channels, 12152 upcoming shows",
-   "time": 1797509295.6773853,
+   "msg": "208 guide channels, 10698 upcoming shows",
+   "time": 1797557001.782573,
    "until": 1798070400
   },
   "d7eb3ae4": {
@@ -238844,8 +238966,8 @@
   "5f054e4d": {
    "fresh": true,
    "ok": true,
-   "msg": "30 guide channels, 6817 upcoming shows",
-   "time": 1797509296.3818216,
+   "msg": "30 guide channels, 6378 upcoming shows",
+   "time": 1797557002.4779253,
    "until": 1798245840
   },
   "765874d7": {
@@ -238858,57 +238980,57 @@
   "26252717": {
    "fresh": true,
    "ok": true,
-   "msg": "595 guide channels, 83630 upcoming shows",
-   "time": 1797509306.5077622,
+   "msg": "595 guide channels, 75639 upcoming shows",
+   "time": 1797557013.074,
    "until": 1798023600
   },
   "0ac53c6b": {
    "fresh": true,
    "ok": true,
-   "msg": "167 guide channels, 13131 upcoming shows",
-   "time": 1797509307.6904404,
-   "until": 1798477200
+   "msg": "168 guide channels, 14234 upcoming shows",
+   "time": 1797557014.3766224,
+   "until": 1799625600
   },
   "55d4898c": {
    "fresh": true,
    "ok": true,
-   "msg": "169 guide channels, 13848 upcoming shows",
-   "time": 1797509308.954132,
-   "until": 1798477200
+   "msg": "170 guide channels, 14973 upcoming shows",
+   "time": 1797557015.7075434,
+   "until": 1799625600
   },
   "b40cf2f2": {
    "fresh": true,
    "ok": true,
-   "msg": "167 guide channels, 12993 upcoming shows",
-   "time": 1797509310.127658,
-   "until": 1798477200
+   "msg": "168 guide channels, 14085 upcoming shows",
+   "time": 1797557016.9763517,
+   "until": 1799625600
   },
   "1e69716d": {
    "fresh": true,
    "ok": true,
-   "msg": "116 guide channels, 13794 upcoming shows",
-   "time": 1797509311.580701,
+   "msg": "116 guide channels, 11815 upcoming shows",
+   "time": 1797557018.2509317,
    "until": 1797976200
   },
   "cb89b93e": {
    "fresh": true,
    "ok": true,
-   "msg": "195 guide channels, 6455 upcoming shows",
-   "time": 1797509312.3698921,
+   "msg": "195 guide channels, 4116 upcoming shows",
+   "time": 1797557018.960519,
    "until": 1797663600
   },
   "e77100c8": {
    "fresh": true,
    "ok": true,
-   "msg": "286 guide channels, 38975 upcoming shows",
-   "time": 1797509316.2074215,
+   "msg": "286 guide channels, 34918 upcoming shows",
+   "time": 1797557022.738212,
    "until": 1798016100
   },
   "509e4967": {
    "fresh": true,
    "ok": true,
-   "msg": "356 guide channels, 26065 upcoming shows",
-   "time": 1797509318.5409396,
+   "msg": "356 guide channels, 22485 upcoming shows",
+   "time": 1797557025.2245173,
    "until": 1798070400
   },
   "65604491": {
@@ -238921,107 +239043,107 @@
   "1d6306b8": {
    "fresh": true,
    "ok": true,
-   "msg": "272 guide channels, 15037 upcoming shows",
-   "time": 1797509320.2181184,
+   "msg": "272 guide channels, 10164 upcoming shows",
+   "time": 1797557026.7427163,
    "until": 1797659820
   },
   "27256190": {
    "fresh": true,
    "ok": true,
-   "msg": "1503 guide channels, 56181 upcoming shows",
-   "time": 1797509327.7386348,
+   "msg": "1503 guide channels, 33121 upcoming shows",
+   "time": 1797557033.4459798,
    "until": 1797618599
   },
   "f007e89b": {
    "fresh": true,
    "ok": true,
-   "msg": "2704 guide channels, 66497 upcoming shows",
-   "time": 1797509336.3783345,
-   "until": 1797588000
+   "msg": "2709 guide channels, 61655 upcoming shows",
+   "time": 1797557042.687508,
+   "until": 1797629400
   },
   "eabda65b": {
    "fresh": true,
    "ok": true,
-   "msg": "283 guide channels, 38384 upcoming shows",
-   "time": 1797509339.7341425,
-   "until": 1799947800
+   "msg": "285 guide channels, 40902 upcoming shows",
+   "time": 1797557046.594251,
+   "until": 1800034200
   },
   "6c4df515": {
    "fresh": true,
    "ok": true,
-   "msg": "209 guide channels, 23658 upcoming shows",
-   "time": 1797509341.6338768,
-   "until": 1799947800
+   "msg": "211 guide channels, 25247 upcoming shows",
+   "time": 1797557049.0903087,
+   "until": 1800034200
   },
   "c9b73d25": {
    "fresh": true,
    "ok": true,
-   "msg": "244 guide channels, 28194 upcoming shows",
-   "time": 1797509343.9611151,
-   "until": 1798477200
+   "msg": "245 guide channels, 30245 upcoming shows",
+   "time": 1797557051.8315384,
+   "until": 1799625600
   },
   "d4785d8d": {
    "fresh": true,
    "ok": true,
-   "msg": "369 guide channels, 68428 upcoming shows",
-   "time": 1797509350.295171,
+   "msg": "369 guide channels, 62574 upcoming shows",
+   "time": 1797557058.0398364,
    "until": 1798099200
   },
   "45b4cbc7": {
    "fresh": true,
    "ok": true,
-   "msg": "371 guide channels, 68211 upcoming shows",
-   "time": 1797509356.2439833,
+   "msg": "371 guide channels, 62376 upcoming shows",
+   "time": 1797557064.268928,
    "until": 1798099200
   },
   "d88f4967": {
    "fresh": true,
    "ok": true,
-   "msg": "371 guide channels, 68211 upcoming shows",
-   "time": 1797509362.1917279,
+   "msg": "371 guide channels, 62376 upcoming shows",
+   "time": 1797557070.4536524,
    "until": 1798099200
   },
   "91e4bcdc": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68162 upcoming shows",
-   "time": 1797509368.2170875,
+   "msg": "370 guide channels, 62332 upcoming shows",
+   "time": 1797557076.596977,
    "until": 1798099200
   },
   "4b66c92c": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68161 upcoming shows",
-   "time": 1797509374.0825052,
+   "msg": "370 guide channels, 62332 upcoming shows",
+   "time": 1797557082.7456095,
    "until": 1798099200
   },
   "67e84b69": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68161 upcoming shows",
-   "time": 1797509380.3757732,
+   "msg": "370 guide channels, 62332 upcoming shows",
+   "time": 1797557088.8979032,
    "until": 1798099200
   },
   "3c77e8dd": {
    "fresh": true,
    "ok": true,
-   "msg": "370 guide channels, 68161 upcoming shows",
-   "time": 1797509386.5432568,
+   "msg": "370 guide channels, 62332 upcoming shows",
+   "time": 1797557095.121353,
    "until": 1798099200
   },
   "d56f382c": {
    "fresh": true,
    "ok": true,
-   "msg": "9106 guide channels, 651167 upcoming shows",
-   "time": 1797509459.2960534,
-   "until": 1798092000
+   "msg": "9106 guide channels, 518223 upcoming shows",
+   "time": 1797557165.3036363,
+   "until": 1798131600
   },
   "1fb656fc": {
    "fresh": true,
    "ok": true,
-   "msg": "525 guide channels, 1080 upcoming shows",
-   "time": 1797509459.581518,
-   "until": 1798092000
+   "msg": "525 guide channels, 1833 upcoming shows",
+   "time": 1797557165.676437,
+   "until": 1798131600
   },
   "cdace29f": {
    "fresh": false,
@@ -239032,71 +239154,71 @@
   "935f6505": {
    "fresh": true,
    "ok": true,
-   "msg": "57 guide channels, 3050 upcoming shows",
-   "time": 1797509459.8783817,
-   "until": 1797688800
+   "msg": "57 guide channels, 2661 upcoming shows",
+   "time": 1797557165.9632854,
+   "until": 1797718200
   },
   "9b5ea913": {
    "fresh": true,
    "ok": true,
-   "msg": "47 guide channels, 1742 upcoming shows",
-   "time": 1797509460.0741098,
+   "msg": "47 guide channels, 1212 upcoming shows",
+   "time": 1797557166.1387858,
    "until": 1797663360
   },
   "abdf2a2a": {
    "fresh": true,
    "ok": true,
-   "msg": "154 guide channels, 11030 upcoming shows",
-   "time": 1797509461.3463316,
+   "msg": "154 guide channels, 8579 upcoming shows",
+   "time": 1797557167.3296962,
    "until": 1797756780
   },
   "febbaca4": {
    "fresh": true,
    "ok": true,
-   "msg": "210 guide channels, 14238 upcoming shows",
-   "time": 1797509463.012558,
+   "msg": "210 guide channels, 11013 upcoming shows",
+   "time": 1797557168.868714,
    "until": 1797746400
   },
   "78a20bba": {
    "fresh": true,
    "ok": true,
-   "msg": "162 guide channels, 14349 upcoming shows",
-   "time": 1797509464.471292,
+   "msg": "162 guide channels, 11208 upcoming shows",
+   "time": 1797557170.246487,
    "until": 1797737400
   },
   "47a2a68c": {
    "fresh": true,
    "ok": true,
-   "msg": "1617 guide channels, 60940 upcoming shows",
-   "time": 1797509470.4816074,
+   "msg": "1617 guide channels, 52574 upcoming shows",
+   "time": 1797557176.068644,
    "until": 1797746100
   },
   "7228cb32": {
    "fresh": true,
    "ok": true,
-   "msg": "1068 guide channels, 71334 upcoming shows",
-   "time": 1797509478.9214168,
-   "until": 1797704999
+   "msg": "1068 guide channels, 85042 upcoming shows",
+   "time": 1797557185.558274,
+   "until": 1797791399
   },
   "873b0170": {
    "fresh": true,
    "ok": true,
-   "msg": "2708 guide channels, 20640 upcoming shows",
-   "time": 1797509481.5679662,
-   "until": 1797548400
+   "msg": "2708 guide channels, 19794 upcoming shows",
+   "time": 1797557188.2340534,
+   "until": 1797595200
   },
   "099d2f20": {
    "fresh": true,
    "ok": true,
-   "msg": "216 guide channels, 17323 upcoming shows",
-   "time": 1797509484.0485919,
+   "msg": "216 guide channels, 14000 upcoming shows",
+   "time": 1797557190.634325,
    "until": 1797901200
   },
   "ifill001": {
    "ok": true,
    "fresh": true,
-   "msg": "4435 guide channels, 233101 upcoming shows",
-   "time": 1797509509.948686,
+   "msg": "4435 guide channels, 164007 upcoming shows",
+   "time": 1797557214.8428288,
    "until": 1797721200
   },
   "pfill001": {
@@ -239107,7 +239229,7 @@
    "until": 1797625800
   }
  },
- "last_refresh": 1797510815.6142118,
+ "last_refresh": 1797558898.912503,
  "dismissed": [],
  "provider_channels": [
   {
@@ -239213,8 +239335,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "AspireTV.us",
-   "how": "same code"
+   "guide": "Aspire.TV.us",
+   "how": "code"
   },
   {
    "key": "at.home.with.family.handyman.us",
@@ -239283,8 +239405,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BETGospel.us",
-   "how": "same code"
+   "guide": "BET.Gospel.us",
+   "how": "code"
   },
   {
    "key": "bet.her.us",
@@ -239293,8 +239415,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BETHer.us",
-   "how": "same code"
+   "guide": "BET.Her.us",
+   "how": "code"
   },
   {
    "key": "bet.jams.us",
@@ -239303,8 +239425,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BETJams.us",
-   "how": "same code"
+   "guide": "BET.Jams.us",
+   "how": "code"
   },
   {
    "key": "bet.soul.us",
@@ -239313,8 +239435,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BETSOUL.us",
-   "how": "same code"
+   "guide": "BET.Soul.us",
+   "how": "code"
   },
   {
    "key": "billiard.tv.us",
@@ -239323,8 +239445,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BilliardTV.us",
-   "how": "same code"
+   "guide": "Billiard.TV.us",
+   "how": "code"
   },
   {
    "key": "black.news.channel.us",
@@ -239387,8 +239509,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "I144.104904.schedulesdirect.org",
-   "how": "name"
+   "guide": "CARACOL.INTERNATIONAL.us",
+   "how": "code"
   },
   {
    "key": "cbs.wsaw.dt.1.wi.us",
@@ -239461,8 +239583,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "CircleCountry.us",
-   "how": "same code"
+   "guide": "Circle.Country.us",
+   "how": "code"
   },
   {
    "key": "classic.arts.showcase.us",
@@ -239481,8 +239603,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "CleoTV.us",
-   "how": "same code"
+   "guide": "Cleo.TV.us",
+   "how": "code"
   },
   {
    "key": "cmt.us.eastern.us",
@@ -239511,8 +239633,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "CNBCWorld.us",
-   "how": "same code"
+   "guide": "CNBC.World.us",
+   "how": "code"
   },
   {
    "key": "cnn.international.north.america.us",
@@ -239665,8 +239787,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "DestinationAmerica.us",
-   "how": "same code"
+   "guide": "Destination.America.us",
+   "how": "code"
   },
   {
    "key": "discovery.life.channel.us",
@@ -239685,7 +239807,7 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Disney.XD.HD.(Pacific).us2",
+   "guide": "Disney.XD.West.us",
    "how": "name"
   },
   {
@@ -239695,8 +239817,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "DogTV.us",
-   "how": "same code"
+   "guide": "DOG.TV.us",
+   "how": "code"
   },
   {
    "key": "dw.english.us",
@@ -239726,8 +239848,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "ElReyNetwork.us",
-   "how": "same code"
+   "guide": "El.Rey.Network.us",
+   "how": "code"
   },
   {
    "key": "epix.east.us",
@@ -239826,8 +239948,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "FoxBusiness.us",
-   "how": "same code"
+   "guide": "Fox.Business.us",
+   "how": "code"
   },
   {
    "key": "fox.deportes.us",
@@ -239836,8 +239958,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "FoxDeportes.us",
-   "how": "same code"
+   "guide": "Fox.Deportes.us",
+   "how": "code"
   },
   {
    "key": "fox.weather.us",
@@ -239941,8 +240063,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "GameShowCentral.us",
-   "how": "same code"
+   "guide": "Game.Show.Central.us",
+   "how": "code"
   },
   {
    "key": "game.show.network.east.us",
@@ -240011,8 +240133,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "hbowest.us",
-   "how": "same code"
+   "guide": "HBO.West.us",
+   "how": "code"
   },
   {
    "key": "hbo.2.eastern.us",
@@ -240072,8 +240194,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "HDNetMovies.us",
-   "how": "same code"
+   "guide": "HDNet.Movies.us",
+   "how": "code"
   },
   {
    "key": "hi.heroes.icons.network.us",
@@ -240124,8 +240246,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "USBC2400015DO",
-   "how": "name"
+   "guide": "HollyWire.us@SD",
+   "how": "same code"
   },
   {
    "key": "hsn.2.us",
@@ -240164,7 +240286,7 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "INSP.us",
+   "guide": "Insp.us",
    "how": "code"
   },
   {
@@ -240194,8 +240316,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "JusticeCentral.us",
-   "how": "same code"
+   "guide": "Justice.Central.us",
+   "how": "code"
   },
   {
    "key": "khet.pbs.hawaii.us",
@@ -240283,8 +240405,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "LifetimeRealWomen.us",
-   "how": "same code"
+   "guide": "Lifetime.Real.Women.us",
+   "how": "code"
   },
   {
    "key": "logo.east.us",
@@ -240323,8 +240445,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "MeTvToons.us",
-   "how": "same code"
+   "guide": "MeTV.Toons.us",
+   "how": "code"
   },
   {
    "key": "metv.plus.us",
@@ -240337,14 +240459,24 @@
    "how": "same code"
   },
   {
+   "key": "mgm.usa.us",
+   "id": "mgm.usa.us",
+   "name": "MGM US",
+   "group": "US",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
+  },
+  {
    "key": "military.history.us",
    "id": "military.history.us",
    "name": "Military History",
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "MilitaryHistory.us",
-   "how": "same code"
+   "guide": "Military.History.us",
+   "how": "code"
   },
   {
    "key": "moremax.eastern.us",
@@ -240504,8 +240636,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NationalGeographic.us",
-   "how": "same code"
+   "guide": "National.Geographic.us",
+   "how": "code"
   },
   {
    "key": "nato.summit.2026.us",
@@ -240524,8 +240656,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "News12HudsonValley.us",
-   "how": "same code"
+   "guide": "News.12.Hudson.Valley.us",
+   "how": "code"
   },
   {
    "key": "newsmax.2.us",
@@ -240694,8 +240826,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "PursuitChannel.us",
-   "how": "same code"
+   "guide": "Pursuit.Channel.us",
+   "how": "code"
   },
   {
    "key": "qvc.us",
@@ -240788,8 +240920,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "RFDTV.us",
-   "how": "same code"
+   "guide": "RFD.TV.us",
+   "how": "code"
   },
   {
    "key": "rush.amc.us",
@@ -240818,8 +240950,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "ScreenPixAction.us",
-   "how": "same code"
+   "guide": "ScreenPix.Action.us",
+   "how": "code"
   },
   {
    "key": "screenpix.voices.us",
@@ -240828,8 +240960,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "ScreenPixVoices.us",
-   "how": "same code"
+   "guide": "ScreenPix.Voices.us",
+   "how": "code"
   },
   {
    "key": "screenpix.westerns.us",
@@ -240838,8 +240970,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "ScreenPixWesterns.us",
-   "how": "same code"
+   "guide": "ScreenPix.Westerns.us",
+   "how": "code"
   },
   {
    "key": "showtime.extreme.pacific.us",
@@ -240912,8 +241044,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Spectrum.News.-.Hudson.Valley.STVA.us2",
-   "how": "same words"
+   "guide": "Spectrum.News.Hudson.Valley.us",
+   "how": "code"
   },
   {
    "key": "spectrum.news.ny1.us",
@@ -240922,8 +241054,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "spectrumny1news.us",
-   "how": "name"
+   "guide": "Spectrum.News.NY1.us",
+   "how": "code"
   },
   {
    "key": "stage33.kdaf.us",
@@ -240942,8 +241074,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "StartTV.us",
-   "how": "same code"
+   "guide": "Start.TV.us",
+   "how": "code"
   },
   {
    "key": "starz.comedy.eastern.us",
@@ -241191,6 +241323,16 @@
    "manual": true
   },
   {
+   "key": "the.blaze.us",
+   "id": "the.blaze.us",
+   "name": "The Blaze",
+   "group": "US",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "Blaze.TV.us2",
+   "how": "similar name"
+  },
+  {
    "key": "the.dove.us",
    "id": "the.dove.us",
    "name": "The Dove",
@@ -241207,8 +241349,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "TheFirst.us",
-   "how": "same code"
+   "guide": "The.First.us",
+   "how": "code"
   },
   {
    "key": "movie.channel.us",
@@ -241251,8 +241393,8 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "TheWordNetwork.us",
-   "how": "same code"
+   "guide": "The.Word.Network.us",
+   "how": "code"
   },
   {
    "key": "tlc.usa.eastern.us",
@@ -241461,8 +241603,18 @@
    "group": "US",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "TVOne.us",
-   "how": "same code"
+   "guide": "TV.One.us",
+   "how": "code"
+  },
+  {
+   "key": "tves.canal.10.sv",
+   "id": "tves.canal.10.sv",
+   "name": "TVES canal 10 SV",
+   "group": "US",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
   },
   {
    "key": "ucr.television.canal.15.cr.us",
@@ -241564,16 +241716,6 @@
    "shift": 0,
    "guide": "Vice.us",
    "how": "code"
-  },
-  {
-   "key": "vm.latino.canal.29.musica.cr.us",
-   "id": "vm.latino.canal.29.musica.cr.us",
-   "name": "VM Latino (Canal 29 - Música) CR US",
-   "group": "US",
-   "prov": "Provider 1",
-   "shift": 0,
-   "guide": "",
-   "how": ""
   },
   {
    "key": "wapa.tv.us",
@@ -241750,8 +241892,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "ABCNewsLive.us",
-   "how": "same code"
+   "guide": "ABC.News.Live.us",
+   "how": "code"
   },
   {
    "key": "wa.perth.abc.news.au",
@@ -242070,8 +242212,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "CentroamericaTV.us",
-   "how": "same code"
+   "guide": "Centroamerica.TV.us",
+   "how": "code"
   },
   {
    "key": "channel11.il",
@@ -242080,8 +242222,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "channel-11-il",
-   "how": "same code"
+   "guide": "",
+   "how": ""
   },
   {
    "key": "channel11.s.il",
@@ -242110,8 +242252,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "channel13.il",
-   "how": "code"
+   "guide": "13reshet.il",
+   "how": "same words"
   },
   {
    "key": "channel14.il",
@@ -242120,8 +242262,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "channel14.il",
-   "how": "code"
+   "guide": "",
+   "how": ""
   },
   {
    "key": "channels.tg.dstv",
@@ -242335,6 +242477,16 @@
    "how": "same code"
   },
   {
+   "key": "euronews.de",
+   "id": "euronews.de",
+   "name": "Euronews",
+   "group": "News",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "Euronews.de",
+   "how": "code"
+  },
+  {
    "key": "euronewsalb.al",
    "id": "euronewsalb.al",
    "name": "EuroNews",
@@ -242379,8 +242531,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Face.HD.ba",
-   "how": "name without tags"
+   "guide": "FACETV.ba",
+   "how": "same code"
   },
   {
    "key": "canal.4.foro.tv.mx",
@@ -242409,8 +242561,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "FoxNews.us",
-   "how": "same code"
+   "guide": "Fox.News.us",
+   "how": "code"
   },
   {
    "key": "france.24.fr.fr",
@@ -242449,8 +242601,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "GBNews.uk",
-   "how": "same code"
+   "guide": "GB.News.uk",
+   "how": "code"
   },
   {
    "key": "geo.news.pk",
@@ -242495,10 +242647,9 @@
     "Global.Manitoba.ca2"
    ],
    "shift": 0,
-   "guide": "Global.Manitoba.ca2",
+   "guide": "GlobalWinnipeg.ca",
    "how": "manual",
-   "manual": true,
-   "picked_shift": 0
+   "manual": true
   },
   {
    "key": "globo.news.br",
@@ -242727,8 +242878,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NBCNewsNow.us",
-   "how": "same code"
+   "guide": "NBC.News.NOW.us",
+   "how": "code"
   },
   {
    "key": "ndtv.24x7.in",
@@ -242747,8 +242898,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "News12Brooklyn.us",
-   "how": "same code"
+   "guide": "News.12.Brooklyn.us",
+   "how": "code"
   },
   {
    "key": "news.12.connecticut.us",
@@ -242757,8 +242908,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "news12connecticut.us",
-   "how": "same code"
+   "guide": "News.12.Connecticut.us",
+   "how": "code"
   },
   {
    "key": "news.12.long.island.us",
@@ -242767,8 +242918,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "News12LongIsland.us",
-   "how": "same code"
+   "guide": "News.12.Long.Island.us",
+   "how": "code"
   },
   {
    "key": "news.12.westchester.us",
@@ -242777,8 +242928,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "News12Westchester.us",
-   "how": "same code"
+   "guide": "News.12.Westchester.us",
+   "how": "code"
   },
   {
    "key": "news.24.al",
@@ -242809,8 +242960,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NewsmaxTV.us",
-   "how": "same code"
+   "guide": "Newsmax.TV.us",
+   "how": "code"
   },
   {
    "key": "newsy.us",
@@ -243038,8 +243189,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyNews.uk@SD",
-   "how": "same code"
+   "guide": "Sky.News.uk",
+   "how": "code"
   },
   {
    "key": "sky.news.arabia.qa",
@@ -243070,8 +243221,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SpectrumNews1Cincinnati.us",
-   "how": "same code"
+   "guide": "Spectrum.News.1.Cincinnati.us",
+   "how": "code"
   },
   {
    "key": "spectrum.news.1.cleveland.us",
@@ -243090,8 +243241,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SpectrumNews1Columbus.us",
-   "how": "same code"
+   "guide": "Spectrum.News.1.Columbus.us",
+   "how": "code"
   },
   {
    "key": "spectrum.news.1.dayton.us",
@@ -243100,8 +243251,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SpectrumNews1Dayton.us",
-   "how": "same code"
+   "guide": "Spectrum.News.1.Dayton.us",
+   "how": "code"
   },
   {
    "key": "spectrum.news.1.toledo.us",
@@ -243120,8 +243271,8 @@
    "group": "News",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Spectrum.News.-.Central.NY.STVA.us2",
-   "how": "same words"
+   "guide": "Spectrum.News.Central.NY.us",
+   "how": "code"
   },
   {
    "key": "srf.info.de",
@@ -243374,16 +243525,6 @@
    "how": ""
   },
   {
-   "key": "abc.spark.ca",
-   "id": "abc.spark.ca",
-   "name": "ABC Spark CA",
-   "group": "Canada",
-   "prov": "Provider 1",
-   "shift": 0,
-   "guide": "",
-   "how": ""
-  },
-  {
    "key": "adult.swim.east.ca",
    "id": "adult.swim.east.ca",
    "name": "Adult Swim East",
@@ -243401,16 +243542,6 @@
    "prov": "Provider 1",
    "shift": 0,
    "guide": "amccanada.ca",
-   "how": "same code"
-  },
-  {
-   "key": "american.heroes.channel.ca",
-   "id": "american.heroes.channel.ca",
-   "name": "American Heroes Channel CA",
-   "group": "Canada",
-   "prov": "Provider 1",
-   "shift": 0,
-   "guide": "AmericanHeroesChannel.ca",
    "how": "same code"
   },
   {
@@ -244198,7 +244329,7 @@
    "group": "Canada",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "globalbc.ca",
+   "guide": "GlobalBC.ca",
    "how": "same code"
   },
   {
@@ -244218,8 +244349,8 @@
    "group": "Canada",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Global.Edmonton.ca2",
-   "how": "name"
+   "guide": "CITV.ca",
+   "how": "call letters"
   },
   {
    "key": "global.cihf.tv.15.antigonish.ns.ca",
@@ -244288,7 +244419,7 @@
    "group": "Canada",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "HollywoodSuite70s.ca",
+   "guide": "hollywoodsuite70s.ca",
    "how": "same code"
   },
   {
@@ -244628,17 +244759,6 @@
    "how": "name"
   },
   {
-   "key": "tln.west.ca",
-   "id": "tln.west.ca",
-   "name": "TLN Italian",
-   "group": "Canada",
-   "prov": "Provider 1",
-   "shift": 0,
-   "guide": "TLNPacific.ca",
-   "how": "manual",
-   "manual": true
-  },
-  {
    "key": "travel.escape.ca",
    "id": "travel.escape.ca",
    "name": "Travel + Escape",
@@ -244657,16 +244777,6 @@
    "shift": 0,
    "guide": "TravelXP.ca",
    "how": "code"
-  },
-  {
-   "key": "tva.quebec.ca",
-   "id": "tva.quebec.ca",
-   "name": "TVA Quebec CA",
-   "group": "Canada",
-   "prov": "Provider 1",
-   "shift": 0,
-   "guide": "tvaquébeccity.ca",
-   "how": "name"
   },
   {
    "key": "tvo.tv.ontario.ca",
@@ -246141,8 +246251,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "ABCWSBAtlantaGA.us",
-   "how": "same code"
+   "guide": "ABCWSB.us",
+   "how": "call letters"
   },
   {
    "key": "abc.wset.lynchburg.va.us",
@@ -246485,13 +246595,23 @@
    "how": "same code"
   },
   {
+   "key": "acasa.ro",
+   "id": "acasa.ro",
+   "name": "Acasa RO",
+   "group": "Entertainment",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "Acasa.ro",
+   "how": "code"
+  },
+  {
    "key": "action.gr",
    "id": "action.gr",
    "name": "Action",
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Action.HD.be",
+   "guide": "ACTION.be",
    "how": "name"
   },
   {
@@ -246764,8 +246884,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BBCOne.uk",
-   "how": "same code"
+   "guide": "BBC.One.uk",
+   "how": "code"
   },
   {
    "key": "bbc.two.uk",
@@ -246774,8 +246894,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BBCTwo.uk",
-   "how": "same code"
+   "guide": "BBC.Two.uk",
+   "how": "code"
   },
   {
    "key": "bbc.four.uk",
@@ -246784,8 +246904,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BBCFour.uk",
-   "how": "same code"
+   "guide": "BBC.Four.uk",
+   "how": "code"
   },
   {
    "key": "bbc.london.uk",
@@ -246814,8 +246934,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BBCOneNorthernIreland.uk",
-   "how": "same code"
+   "guide": "BBC.One.Northern.Ireland.uk",
+   "how": "code"
   },
   {
    "key": "bbc.one.scot.uk",
@@ -246844,8 +246964,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BBCOneWales.uk",
-   "how": "same code"
+   "guide": "BBC.One.Wales.uk",
+   "how": "code"
   },
   {
    "key": "bbc.scotland.uk",
@@ -246854,8 +246974,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BBCScotland.uk",
-   "how": "same code"
+   "guide": "BBC.Scotland.uk",
+   "how": "code"
   },
   {
    "key": "bbc.three.uk",
@@ -246864,8 +246984,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BBCThree.uk",
-   "how": "same code"
+   "guide": "BBC.Three.uk",
+   "how": "code"
   },
   {
    "key": "bbc.two.northern.ireland.uk",
@@ -246874,8 +246994,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BBCTwoNorthernIreland.uk",
-   "how": "same code"
+   "guide": "BBC.Two.Northern.Ireland.uk",
+   "how": "code"
   },
   {
    "key": "bbc.two.wales.uk",
@@ -246884,8 +247004,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BBCTwoWales.uk",
-   "how": "same code"
+   "guide": "BBC.Two.Wales.uk",
+   "how": "code"
   },
   {
    "key": "tv.belle.amie.rs",
@@ -246919,8 +247039,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "",
-   "how": ""
+   "guide": "BN.ba",
+   "how": "name without tags"
   },
   {
    "key": "c8.fr",
@@ -248503,8 +248623,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Channel4.uk",
-   "how": "same code"
+   "guide": "Channel.4.uk",
+   "how": "code"
   },
   {
    "key": "channel.5.uk",
@@ -248513,8 +248633,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Channel5.uk",
-   "how": "same code"
+   "guide": "Channel.5.uk",
+   "how": "code"
   },
   {
    "key": "channel9.il",
@@ -248770,6 +248890,16 @@
    "manual": true
   },
   {
+   "key": "e.gr",
+   "id": "e.gr",
+   "name": "E GR",
+   "group": "Entertainment",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "E!.HD.gr",
+   "how": "name without tags"
+  },
+  {
    "key": "ee.uk",
    "id": "ee.uk",
    "name": "E! UK",
@@ -248797,8 +248927,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "EExtra.za",
-   "how": "name"
+   "guide": "eExtra HD.za",
+   "how": "similar name"
   },
   {
    "key": "e4.uk",
@@ -248944,6 +249074,16 @@
    "key": "fazenda.06.br",
    "id": "fazenda.06.br",
    "name": "Fazenda 06 BR",
+   "group": "Entertainment",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
+  },
+  {
+   "key": "fazenda.07.br",
+   "id": "fazenda.07.br",
+   "name": "Fazenda 07 BR",
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
@@ -250545,8 +250685,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "globosp.br",
-   "how": "name"
+   "guide": "Globo.Brasilia.br",
+   "how": "code"
   },
   {
    "key": "globo.internatioanal.br",
@@ -250585,8 +250725,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "",
-   "how": ""
+   "guide": "GloboSat.br",
+   "how": "code"
   },
   {
    "key": "gma.pinoy.ph",
@@ -250605,8 +250745,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "GREAT!.tv.uk",
-   "how": "same code"
+   "guide": "Great.TV.uk",
+   "how": "code"
   },
   {
    "key": "guneydogu.tv.tr",
@@ -250725,17 +250865,6 @@
    "how": "call letters"
   },
   {
-   "key": "ici.radio.canada.ca",
-   "id": "ici.radio.canada.ca",
-   "name": "ICI Radio-Canada",
-   "group": "Entertainment",
-   "prov": "Provider 1",
-   "shift": 0,
-   "guide": "ICIGrandMontreal-CBFT.ca",
-   "how": "manual",
-   "manual": true
-  },
-  {
    "key": "647.ua",
    "id": "647.ua",
    "name": "ICTV UA",
@@ -250799,6 +250928,16 @@
    "key": "irib.tv.5.ir",
    "id": "irib.tv.5.ir",
    "name": "IRIB TV 5 IR",
+   "group": "Entertainment",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
+  },
+  {
+   "key": "island.luck.car",
+   "id": "island.luck.car",
+   "name": "Island Luck",
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
@@ -250970,6 +251109,16 @@
    "shift": 0,
    "guide": "kabel.eins.de",
    "how": "code"
+  },
+  {
+   "key": "kabel.1.classics.de",
+   "id": "kabel.1.classics.de",
+   "name": "Kabel Eins Classic",
+   "group": "Entertainment",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "kabel.eins.classics.de",
+   "how": "similar spelling"
   },
   {
    "key": "kairali.tv.in",
@@ -251587,6 +251736,16 @@
    "prov": "Provider 1",
    "shift": 0,
    "guide": "NBCKARK.us",
+   "how": "call letters"
+  },
+  {
+   "key": "nbc.kath.juneau.ak.us",
+   "id": "nbc.kath.juneau.ak.us",
+   "name": "NBC (KATH) Juneau AK",
+   "group": "Entertainment",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "NBCKATH.us",
    "how": "call letters"
   },
   {
@@ -253465,8 +253624,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "",
-   "how": ""
+   "guide": "pink2.rs",
+   "how": "same code"
   },
   {
    "key": "pink.extra.rs",
@@ -253518,9 +253677,11 @@
    "prov": "Provider 1",
    "backups": [],
    "shift": 0,
-   "guide": "Pink.World.rs",
+   "guide": "",
    "how": "manual",
-   "manual": true
+   "manual": true,
+   "picked_shift": 0,
+   "picked": "Pink.World.rs"
   },
   {
    "key": "pink.zabava.rs",
@@ -253805,7 +253966,7 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "record.br",
+   "guide": "Record.br",
    "how": "code"
   },
   {
@@ -253957,7 +254118,7 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Sixx.de",
+   "guide": "sixx.de",
    "how": "code"
   },
   {
@@ -254051,6 +254212,16 @@
    "shift": 0,
    "guide": "RTRS.Plus.ba",
    "how": "code"
+  },
+  {
+   "key": "rts.deux.ch",
+   "id": "rts.deux.ch",
+   "name": "RTS DEUX CH",
+   "group": "Entertainment",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "RTSDeux.ch",
+   "how": "same code"
   },
   {
    "key": "rtv.novi.pazar.rs",
@@ -254239,8 +254410,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyArts.uk",
-   "how": "same code"
+   "guide": "Sky.Arts.uk",
+   "how": "code"
   },
   {
    "key": "sky.one.uk",
@@ -254249,8 +254420,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyOne.uk",
-   "how": "same code"
+   "guide": "Sky.One.uk",
+   "how": "code"
   },
   {
    "key": "sky.one.de",
@@ -254766,8 +254937,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "TV5.ph",
-   "how": "code"
+   "guide": "TV5.HD.ph",
+   "how": "name"
   },
   {
    "key": "tv5.international.east.ca",
@@ -254808,8 +254979,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "TVIReality.pt@SD",
-   "how": "same code"
+   "guide": "tvi.reality.pt",
+   "how": "code"
   },
   {
    "key": "tvj.car",
@@ -255044,8 +255215,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Virgin.Media.One.HD.uk",
-   "how": "name"
+   "guide": "Virgin.Media.One.uk",
+   "how": "code"
   },
   {
    "key": "virgin.media.three.uk",
@@ -255064,8 +255235,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Virgin.Media.Two.HD.uk",
-   "how": "name"
+   "guide": "Virgin.Media.Two.uk",
+   "how": "code"
   },
   {
    "key": "vitaya.be",
@@ -255134,8 +255305,8 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "WAPAAmerica.us",
-   "how": "same code"
+   "guide": "WAPA.America.us",
+   "how": "code"
   },
   {
    "key": "wctx.my.tv.9.ct.us",
@@ -255204,7 +255375,7 @@
    "group": "Entertainment",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "PBSWTTW.us",
+   "guide": "WTTW.us",
    "how": "call letters"
   },
   {
@@ -255931,8 +256102,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Crime+Investigation.uk",
-   "how": "same code"
+   "guide": "Crime.Investigation.uk",
+   "how": "code"
   },
   {
    "key": "da.vinci.ru",
@@ -256087,8 +256258,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "DiscoveryEnEspanol.us",
-   "how": "same code"
+   "guide": "Discovery.en.Espanol.us",
+   "how": "code"
   },
   {
    "key": "discovery.familia.us",
@@ -256097,8 +256268,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "DiscoveryFamiliaEnEspanol.us",
-   "how": "name"
+   "guide": "Discovery.Familia.us",
+   "how": "code"
   },
   {
    "key": "discovery.family.channel.us",
@@ -256127,8 +256298,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "DiscoveryHistory.uk",
-   "how": "same code"
+   "guide": "Discovery.History.uk",
+   "how": "code"
   },
   {
    "key": "discovery.id.rs",
@@ -256140,6 +256311,16 @@
    "guide": "",
    "how": "manual",
    "manual": true
+  },
+  {
+   "key": "discovery.it",
+   "id": "discovery.it",
+   "name": "Discovery IT",
+   "group": "Documentary",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "Discovery.it",
+   "how": "code"
   },
   {
    "key": "discovery.channel.no",
@@ -256192,8 +256373,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "DiscoveryScience.uk",
-   "how": "same code"
+   "guide": "Discovery.Science.uk",
+   "how": "code"
   },
   {
    "key": "discovery.turbo.co",
@@ -256212,8 +256393,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "DiscoveryTurbo.uk",
-   "how": "same code"
+   "guide": "Discovery.Turbo.uk",
+   "how": "code"
   },
   {
    "key": "discovery.uk",
@@ -256446,8 +256627,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "HistoryenEspanol.us",
-   "how": "same code"
+   "guide": "History.en.Espanol.us",
+   "how": "code"
   },
   {
    "key": "hrt.3.hr",
@@ -256599,6 +256780,16 @@
    "how": "code"
   },
   {
+   "key": "national.geographic.rs",
+   "id": "national.geographic.rs",
+   "name": "National Geographic",
+   "group": "Documentary",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "NationalGeographic.rs",
+   "how": "same code"
+  },
+  {
    "key": "national.geographic.ru",
    "id": "national.geographic.ru",
    "name": "National Geographic",
@@ -256635,8 +256826,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NatGeo.uk",
-   "how": "same code"
+   "guide": "Nat.Geo.uk",
+   "how": "code"
   },
   {
    "key": "national.geographic.us.eastern.us",
@@ -256686,8 +256877,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NationalGeographicWild.us",
-   "how": "same code"
+   "guide": "National.Geographic.Wild.us",
+   "how": "code"
   },
   {
    "key": "ocean.tv.ru",
@@ -256806,8 +256997,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Science.us@East",
-   "how": "same code"
+   "guide": "SCIENCE.us",
+   "how": "code"
   },
   {
    "key": "sky.crime.uk",
@@ -256816,8 +257007,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyCrime.uk",
-   "how": "same code"
+   "guide": "Sky.Crime.uk",
+   "how": "code"
   },
   {
    "key": "sky.documntrs.uk",
@@ -256846,8 +257037,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyNature.uk",
-   "how": "same code"
+   "guide": "Sky.Nature.uk",
+   "how": "code"
   },
   {
    "key": "spiegel.tv.wissen.de",
@@ -257037,8 +257228,8 @@
    "group": "Documentary",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Vremya.ru",
-   "how": "code"
+   "guide": "552",
+   "how": "same name"
   },
   {
    "key": "zvezda.ru",
@@ -257068,16 +257259,6 @@
    "prov": "Provider 1",
    "shift": 0,
    "guide": "КТОЕСТЬКТО.ru",
-   "how": "same name"
-  },
-  {
-   "key": "kultura.ru",
-   "id": "kultura.ru",
-   "name": "Культура",
-   "group": "Documentary",
-   "prov": "Provider 1",
-   "shift": 0,
-   "guide": "kultura",
    "how": "same name"
   },
   {
@@ -257214,8 +257395,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "B4U.Movies.in",
-   "how": "code"
+   "guide": "B4UMovies.in",
+   "how": "same code"
   },
   {
    "key": "canal.hollywood.pt",
@@ -257264,8 +257445,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "CineEstelar.us",
-   "how": "same code"
+   "guide": "Cine.Estelar.us",
+   "how": "code"
   },
   {
    "key": "cine.plus.classic.fr",
@@ -257334,8 +257515,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Cinema.One.ph",
-   "how": "code"
+   "guide": "",
+   "how": ""
   },
   {
    "key": "cinemax.br",
@@ -257426,8 +257607,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "COLORS.CINEPLEX.in",
-   "how": "code"
+   "guide": "LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX",
+   "how": "name"
   },
   {
    "key": "comet.tv.us",
@@ -257450,6 +257631,16 @@
    "how": "same code"
   },
   {
+   "key": "cosmote.cinema.2.gr",
+   "id": "cosmote.cinema.2.gr",
+   "name": "Cosmote Cinema 2 GR",
+   "group": "Movies",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "CosmoteCinema2.gr",
+   "how": "same code"
+  },
+  {
    "key": "cosmote.cinema.3.gr",
    "id": "cosmote.cinema.3.gr",
    "name": "Cosmote Cinema 3 GR",
@@ -257466,8 +257657,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "DePeliculaClasico.us",
-   "how": "same code"
+   "guide": "De.Pelicula.Clasico.us",
+   "how": "code"
   },
   {
    "key": "emovies.ze",
@@ -257654,24 +257845,14 @@
    "how": "same code"
   },
   {
-   "key": "frissons.tv.ca",
-   "id": "frissons.tv.ca",
-   "name": "Frissons",
-   "group": "Movies",
-   "prov": "Provider 1",
-   "shift": 0,
-   "guide": "FrissonsTV.ca",
-   "how": "same code"
-  },
-  {
    "key": "fx.movie.channel.us",
    "id": "fx.movie.channel.us",
    "name": "FX Movie Channel",
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "FXMovieChannel.us@SD",
-   "how": "same code"
+   "guide": "FX.Movie.Channel.us",
+   "how": "code"
   },
   {
    "key": "great.action.uk",
@@ -257680,8 +257861,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "GREAT!.action.uk",
-   "how": "same code"
+   "guide": "Great.Action.uk",
+   "how": "code"
   },
   {
    "key": "great.movies.uk",
@@ -257690,8 +257871,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "GREAT!.movies.uk",
-   "how": "same code"
+   "guide": "Great.Movies.uk",
+   "how": "code"
   },
   {
    "key": "hallmark.movies.mysteries.eastern.us",
@@ -257866,6 +258047,16 @@
    "how": "code"
   },
   {
+   "key": "mbc.2.ae",
+   "id": "mbc.2.ae",
+   "name": "MBC 2",
+   "group": "Movies",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "MBC.2.ae",
+   "how": "code"
+  },
+  {
    "key": "mbc.max.ae",
    "id": "mbc.max.ae",
    "name": "MBC MAX",
@@ -257886,6 +258077,16 @@
    "how": ""
   },
   {
+   "key": "movistar.accion.es",
+   "id": "movistar.accion.es",
+   "name": "Movistar Accion",
+   "group": "Movies",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "movistaraccion.es",
+   "how": "same code"
+  },
+  {
    "key": "movistar.estrenos.es",
    "id": "movistar.estrenos.es",
    "name": "Movistar Estrenos",
@@ -257893,16 +258094,6 @@
    "prov": "Provider 1",
    "shift": 0,
    "guide": "movistarestrenos.es",
-   "how": "same code"
-  },
-  {
-   "key": "nova.cinema.1.gr",
-   "id": "nova.cinema.1.gr",
-   "name": "Nova Cinema 1 GR",
-   "group": "Movies",
-   "prov": "Provider 1",
-   "shift": 0,
-   "guide": "Novacinema1.gr",
    "how": "same code"
   },
   {
@@ -257948,6 +258139,16 @@
    "shift": 0,
    "guide": "",
    "how": ""
+  },
+  {
+   "key": "paramount.channel.ro",
+   "id": "paramount.channel.ro",
+   "name": "Paramount Channel",
+   "group": "Movies",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "custom.paramountnetwork",
+   "how": "similar name"
   },
   {
    "key": "pink.action.rs",
@@ -258074,6 +258275,16 @@
    "how": "code"
   },
   {
+   "key": "primafila.1.it",
+   "id": "primafila.1.it",
+   "name": "Primafila 01",
+   "group": "Movies",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
+  },
+  {
    "key": "primafila.3.it",
    "id": "primafila.3.it",
    "name": "Primafila 03",
@@ -258107,6 +258318,16 @@
    "key": "primafila.7.it",
    "id": "primafila.7.it",
    "name": "Primafila 07",
+   "group": "Movies",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
+  },
+  {
+   "key": "primafila.8.it",
+   "id": "primafila.8.it",
+   "name": "Primafila 08",
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
@@ -258353,8 +258574,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyCinemaAction.uk",
-   "how": "same code"
+   "guide": "Sky.Cinema.Action.uk",
+   "how": "code"
   },
   {
    "key": "sky.cinema.classics.de",
@@ -258387,8 +258608,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyCinemaDrama.uk",
-   "how": "same code"
+   "guide": "Sky.Cinema.Drama.uk",
+   "how": "code"
   },
   {
    "key": "sky.cinema.family.de",
@@ -258407,8 +258628,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyCinemaFamily.uk",
-   "how": "same code"
+   "guide": "Sky.Cinema.Family.uk",
+   "how": "code"
   },
   {
    "key": "sky.cinema.fun.de",
@@ -258427,8 +258648,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyCinemaGreats.uk",
-   "how": "same code"
+   "guide": "Sky.Cinema.Greats.uk",
+   "how": "code"
   },
   {
    "key": "sky.cinema.hits.uk",
@@ -258437,8 +258658,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyCinemaHits.uk",
-   "how": "same code"
+   "guide": "Sky.Cinema.Hits.uk",
+   "how": "code"
   },
   {
    "key": "sky.cinema.premiere.uk",
@@ -258447,8 +258668,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyCinemaPremiere.uk",
-   "how": "same code"
+   "guide": "Sky.Cinema.Premiere.uk",
+   "how": "code"
   },
   {
    "key": "sky.cinema.premieren.de",
@@ -258497,8 +258718,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyCinemaThriller.uk",
-   "how": "same code"
+   "guide": "Sky.Cinema.Thriller.uk",
+   "how": "code"
   },
   {
    "key": "sky.heimatkanal.de",
@@ -258607,8 +258828,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SONY.MAX.2.in",
-   "how": "code"
+   "guide": "SonyMax2.in",
+   "how": "same code"
   },
   {
    "key": "sony.sci.fi.ru",
@@ -258895,8 +259116,8 @@
    "group": "Movies",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "TalkingPicturesTV.uk",
-   "how": "same code"
+   "guide": "Talking.Pictures.TV.uk",
+   "how": "code"
   },
   {
    "key": "tcm.es",
@@ -259326,9 +259547,10 @@
    "picked": "AfricaMagicEpic.za",
    "backups": [],
    "shift": 0,
-   "guide": "AfricaMagicEpic.za",
+   "guide": "",
    "how": "manual",
-   "manual": true
+   "manual": true,
+   "picked_shift": 0
   },
   {
    "key": "africa.magic.showcase.ze",
@@ -259661,8 +259883,8 @@
    "group": "Series",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Rotana Drama",
-   "how": "name"
+   "guide": "",
+   "how": ""
   },
   {
    "key": "rtl.crime.de",
@@ -259731,8 +259953,8 @@
    "group": "Series",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyAtlantic.uk",
-   "how": "same code"
+   "guide": "Sky.Atlantic.uk",
+   "how": "code"
   },
   {
    "key": "sky.syfy.de",
@@ -259751,8 +259973,8 @@
    "group": "Series",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyWitness.uk",
-   "how": "same code"
+   "guide": "Sky.Witness.uk",
+   "how": "code"
   },
   {
    "key": "sony.br",
@@ -259793,9 +260015,10 @@
    "picked": "StarLife.za",
    "backups": [],
    "shift": 0,
-   "guide": "StarLife.za",
+   "guide": "",
    "how": "manual",
-   "manual": true
+   "manual": true,
+   "picked_shift": 0
   },
   {
    "key": "tnt.es",
@@ -260044,7 +260267,7 @@
    "group": "Music",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Etno.TV.ro",
+   "guide": "Etno.TV.HD.ro",
    "how": "name without tags"
   },
   {
@@ -260196,8 +260419,8 @@
    "group": "Music",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "MTVHits.uk",
-   "how": "same code"
+   "guide": "",
+   "how": ""
   },
   {
    "key": "mtv.live.rs",
@@ -260216,8 +260439,8 @@
    "group": "Music",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "MTVLive.us",
-   "how": "same code"
+   "guide": "MTV.Live.us",
+   "how": "code"
   },
   {
    "key": "mtv.usa.pacific.us",
@@ -260373,9 +260596,10 @@
     "Pink.Koncert.rs"
    ],
    "shift": 0,
-   "guide": "PinkKoncert.rs",
+   "guide": "",
    "how": "manual",
-   "manual": true
+   "manual": true,
+   "picked_shift": 0
   },
   {
    "key": "pink.music.rs",
@@ -260519,9 +260743,10 @@
     "Trace.Gospel.za"
    ],
    "shift": 0,
-   "guide": "TraceGospel.za",
+   "guide": "Trace.Gospel.za",
    "how": "manual",
-   "manual": true
+   "manual": true,
+   "picked_shift": 0
   },
   {
    "key": "trace.jama.ze",
@@ -260667,6 +260892,16 @@
    "shift": 0,
    "guide": "shanson-tv",
    "how": "same name"
+  },
+  {
+   "key": "espn.0017.us",
+   "id": "espn.0017.us",
+   "name": "2026 WSL Championship Tour: Lexus Pipe Masters Dec 17 12:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
   },
   {
    "key": "amazon.007.uk",
@@ -260989,6 +261224,296 @@
    "how": "event"
   },
   {
+   "key": "espn.0115.us",
+   "id": "espn.0115.us",
+   "name": "Baseball: ESPN Beisbol (ESPN Beisbol)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0082.us",
+   "id": "espn.0082.us",
+   "name": "Basketball: Fishers (IN) vs. Pike (IN) (Fishers (IN) vs. Pike (IN))",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0084.us",
+   "id": "espn.0084.us",
+   "name": "Basketball: Holy Cross vs. #23 Texas A&M (Holy Cross vs. #23 Texas A&M)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0051.us",
+   "id": "espn.0051.us",
+   "name": "Basketball: Illinois St vs. Murray St (Illinois St vs. Murray St)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0102.us",
+   "id": "espn.0102.us",
+   "name": "Basketball: Jax State vs. Missouri (Jax State vs. Missouri)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0085.us",
+   "id": "espn.0085.us",
+   "name": "Basketball: Mercyhurst vs. Pitt (Mercyhurst vs. Pitt)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0083.us",
+   "id": "espn.0083.us",
+   "name": "Basketball: N Kentucky vs. #9 Louisville (N Kentucky vs. #9 Louisville)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0032.us",
+   "id": "espn.0032.us",
+   "name": "Basketball: NBA Today (NBA Today)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "sportsnet.010.us",
+   "id": "sportsnet.010.us",
+   "name": "Calgary @ Tampa Bay",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0059.us",
+   "id": "espn.0059.us",
+   "name": "Calgary Flames vs. Tampa Bay Lightning Dec 17 6:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0060.us",
+   "id": "espn.0060.us",
+   "name": "Calgary Flames vs. Tampa Bay Lightning Dec 17 6:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0068.us",
+   "id": "espn.0068.us",
+   "name": "Cheyney (PA) vs. Temple Dec 17 6:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0077.us",
+   "id": "espn.0077.us",
+   "name": "Coppin State vs. Liberty Dec 17 7:00PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "sportsnet.018.us",
+   "id": "sportsnet.018.us",
+   "name": "Dallas @ Edmonton",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0096.us",
+   "id": "espn.0096.us",
+   "name": "Dallas Stars vs. Edmonton Oilers Dec 17 7:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0097.us",
+   "id": "espn.0097.us",
+   "name": "Dallas Stars vs. Edmonton Oilers Dec 17 7:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0079.us",
+   "id": "espn.0079.us",
+   "name": "Davidson vs. Georgetown Dec 17 7:00PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.048.uk",
+   "id": "dazn.048.uk",
+   "name": "Dazn | Grand Slam of Curling | Kingston_ Ontario : Day 3 _ Draw 11",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.046.uk",
+   "id": "dazn.046.uk",
+   "name": "Dazn | NCAA Division I Women`s Volleyball  | Women`s Volleyball Championship _ Semi_Final: TBD vs. TBD",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.029.uk",
+   "id": "dazn.029.uk",
+   "name": "Dazn | NCAA Men`s Basketball | Grambling @ Duke",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.026.uk",
+   "id": "dazn.026.uk",
+   "name": "Dazn | NCAA Men`s Basketball | Holy Cross @ Texas A&M",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.013.ca",
+   "id": "dazn.013.ca",
+   "name": "Dazn | NCAA Men`s Basketball | Mount St. Mary`s @ Nebraska",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.050.uk",
+   "id": "dazn.050.uk",
+   "name": "Dazn | NCAA Men`s Basketball | Mount St. Mary`s @ Nebraska",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.015.ca",
+   "id": "dazn.015.ca",
+   "name": "Dazn | NFL Game Pass | 49ers @ Chargers (In French)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.043.uk",
+   "id": "dazn.043.uk",
+   "name": "Dazn | NHL.TV | Flames @ Lightning",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.044.uk",
+   "id": "dazn.044.uk",
+   "name": "Dazn | NHL.TV | Kings @ Penguins",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.047.uk",
+   "id": "dazn.047.uk",
+   "name": "Dazn | NHL.TV | Kraken @ Blue Jackets",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.045.uk",
+   "id": "dazn.045.uk",
+   "name": "Dazn | NHL.TV | Red Wings @ Capitals",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "dazn.052.uk",
+   "id": "dazn.052.uk",
+   "name": "Dazn | NHL.TV | Stars @ Oilers",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
    "key": "dazn.082.ca",
    "id": "dazn.082.ca",
    "name": "DAZN 082",
@@ -261202,6 +261727,36 @@
    "key": "dazn.099.ca",
    "id": "dazn.099.ca",
    "name": "DAZN 099",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "sportsnet.011.us",
+   "id": "sportsnet.011.us",
+   "name": "Detroit @ Washington",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0058.us",
+   "id": "espn.0058.us",
+   "name": "Detroit Red Wings vs. Washington Capitals Dec 17 6:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0065.us",
+   "id": "espn.0065.us",
+   "name": "Detroit Red Wings vs. Washington Capitals Dec 17 6:30PM ET",
    "group": "Mainstream Sports Networks (Events)",
    "prov": "Provider 1",
    "shift": 0,
@@ -262222,6 +262777,376 @@
    "key": "espn.0600.us",
    "id": "espn.0600.us",
    "name": "ESPN 0600",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0075.us",
+   "id": "espn.0075.us",
+   "name": "ESPN Unlimited: #2 Penn State vs. #1 Louisville (ESP) (#2 Penn State vs. #1 Louisville (ESP))",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0047.us",
+   "id": "espn.0047.us",
+   "name": "Football: Leaguewide (Leaguewide)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0040.us",
+   "id": "espn.0040.us",
+   "name": "Football: NFL Fantasy Live (NFL Fantasy Live)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0048.us",
+   "id": "espn.0048.us",
+   "name": "Football: NFL Gameday Kickoff (NFL Gameday Kickoff)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0034.us",
+   "id": "espn.0034.us",
+   "name": "Football: NFL Live (NFL Live)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0035.us",
+   "id": "espn.0035.us",
+   "name": "Football: The Mina Kimes Show featuring Lenny (The Mina Kimes Show featuring Lenny)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0080.us",
+   "id": "espn.0080.us",
+   "name": "Grand Slam of Curling: Players` Cup Dec 17 7:00PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "sportsnet.012.us",
+   "id": "sportsnet.012.us",
+   "name": "GSOC Players` Cup _ Draw 11",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0042.us",
+   "id": "espn.0042.us",
+   "name": "Hockey: The Point (The Point)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0098.us",
+   "id": "espn.0098.us",
+   "name": "Lamar vs. UT Rio Grande Valley Dec 17 7:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "sportsnet.013.us",
+   "id": "sportsnet.013.us",
+   "name": "Los Angeles @ Pittsburgh",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0061.us",
+   "id": "espn.0061.us",
+   "name": "Los Angeles Kings vs. Pittsburgh Penguins Dec 17 6:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0064.us",
+   "id": "espn.0064.us",
+   "name": "Los Angeles Kings vs. Pittsburgh Penguins Dec 17 6:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0078.us",
+   "id": "espn.0078.us",
+   "name": "LSU New Orleans vs. Incarnate Word Dec 17 7:00PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0099.us",
+   "id": "espn.0099.us",
+   "name": "McNeese vs. East Texas A&M Dec 17 7:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0100.us",
+   "id": "espn.0100.us",
+   "name": "Middle Tennessee vs. UAB Dec 17 7:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0109.us",
+   "id": "espn.0109.us",
+   "name": "NCAA Men`s Basketball: Grambling vs. #6 Duke (Grambling vs. #6 Duke)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0086.us",
+   "id": "espn.0086.us",
+   "name": "NCAA Men`s Basketball: HC vs. #23 TA&M • #2 PSU vs. #1 LOU (HC vs. #23 TA&M )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0088.us",
+   "id": "espn.0088.us",
+   "name": "NCAA Men`s Basketball: HC vs. #23 TA&M • COPP vs. LIB (HC vs. #23 TA&M )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0103.us",
+   "id": "espn.0103.us",
+   "name": "NCAA Men`s Basketball: HC vs. #23 TA&M • TOR vs. NJ (HC vs. #23 TA&M )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0110.us",
+   "id": "espn.0110.us",
+   "name": "NCAA Men`s Basketball: MTSU vs. UAB • GRAM vs. #6 DUKE (MTSU vs. UAB )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0124.us",
+   "id": "espn.0124.us",
+   "name": "NCAA Men`s Basketball: MTSU vs. UAB • NICH vs. HCU (MTSU vs. UAB )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0053.us",
+   "id": "espn.0053.us",
+   "name": "NCAA Women`s Basketball: Georgia Tech vs. North Carolina (Georgia Tech vs. North Carolina)",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0114.us",
+   "id": "espn.0114.us",
+   "name": "NCAA Women`s Basketball: JXST vs. MIZ • SFA vs. AMCC (JXST vs. MIZ )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0113.us",
+   "id": "espn.0113.us",
+   "name": "NCAA Women`s Basketball: JXST vs. MIZ • UCD vs. UVU • SFA vs. AMCC (JXST vs. MIZ )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0092.us",
+   "id": "espn.0092.us",
+   "name": "NCAA Women`s Basketball: MERC vs. PITT • RICE vs. MTSU (MERC vs. PITT )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0095.us",
+   "id": "espn.0095.us",
+   "name": "NCAA Women`s Basketball: NCSU vs. FSU • MERC vs. PITT (NCSU vs. FSU )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0094.us",
+   "id": "espn.0094.us",
+   "name": "NCAA Women`s Basketball: NCSU vs. FSU • MERC vs. PITT • RICE vs. MTSU (NCSU vs. FSU )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0091.us",
+   "id": "espn.0091.us",
+   "name": "NCAA Women`s Basketball: NCSU vs. FSU • RICE vs. MTSU (NCSU vs. FSU )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0111.us",
+   "id": "espn.0111.us",
+   "name": "NCAA Women`s Basketball: UCD vs. UVU • SFA vs. AMCC (UCD vs. UVU )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0106.us",
+   "id": "espn.0106.us",
+   "name": "NHL: #2 PSU vs. #1 LOU • TOR vs. NJ (#2 PSU vs. #1 LOU )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0105.us",
+   "id": "espn.0105.us",
+   "name": "NHL: CGY vs. TB • TOR vs. NJ (CGY vs. TB )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0070.us",
+   "id": "espn.0070.us",
+   "name": "NHL: DET vs. WSH • SEA vs. CBJ (DET vs. WSH )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0069.us",
+   "id": "espn.0069.us",
+   "name": "NHL: LA vs. PIT • DET vs. WSH (LA vs. PIT )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0072.us",
+   "id": "espn.0072.us",
+   "name": "NHL: LA vs. PIT • DET vs. WSH • SEA vs. CBJ (LA vs. PIT )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0071.us",
+   "id": "espn.0071.us",
+   "name": "NHL: LA vs. PIT • SEA vs. CBJ (LA vs. PIT )",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0081.us",
+   "id": "espn.0081.us",
+   "name": "Northwestern State vs. SE Louisiana Dec 17 7:00PM ET",
    "group": "Mainstream Sports Networks (Events)",
    "prov": "Provider 1",
    "shift": 0,
@@ -263599,6 +264524,86 @@
    "how": "event"
   },
   {
+   "key": "espn.0076.us",
+   "id": "espn.0076.us",
+   "name": "Rice vs. Middle Tennessee Dec 17 7:00PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "sportsnet.014.us",
+   "id": "sportsnet.014.us",
+   "name": "Seattle @ Columbus",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0062.us",
+   "id": "espn.0062.us",
+   "name": "Seattle Kraken vs. Columbus Blue Jackets Dec 17 6:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0063.us",
+   "id": "espn.0063.us",
+   "name": "Seattle Kraken vs. Columbus Blue Jackets Dec 17 6:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "sportsnet.015.us",
+   "id": "sportsnet.015.us",
+   "name": "St. Louis @ Boston",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0066.us",
+   "id": "espn.0066.us",
+   "name": "St. Louis Blues vs. Boston Bruins Dec 17 6:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0067.us",
+   "id": "espn.0067.us",
+   "name": "St. Louis Blues vs. Boston Bruins Dec 17 6:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "stan.019.au",
+   "id": "stan.019.au",
+   "name": "STAN | Day 1 • Auckland  Global Youth Sevens 2026",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
    "key": "stan.050.au",
    "id": "stan.050.au",
    "name": "STAN 050",
@@ -263962,6 +264967,56 @@
    "key": "stan.100.au",
    "id": "stan.100.au",
    "name": "STAN 100",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0108.us",
+   "id": "espn.0108.us",
+   "name": "Stephen F. Austin vs. Texas A&M_Corpus Christi Dec 17 8:00PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "sportsnet.019.us",
+   "id": "sportsnet.019.us",
+   "name": "TNA iMPACT!",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0101.us",
+   "id": "espn.0101.us",
+   "name": "Toronto Maple Leafs vs. New Jersey Devils Dec 17 7:30PM ET",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "sportsnet.016.us",
+   "id": "sportsnet.016.us",
+   "name": "Vancouver @ Minnesota",
+   "group": "Mainstream Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "espn.0073.us",
+   "id": "espn.0073.us",
+   "name": "Volleyball: #2 Penn State vs. #1 Louisville (#2 Penn State vs. #1 Louisville)",
    "group": "Mainstream Sports Networks (Events)",
    "prov": "Provider 1",
    "shift": 0,
@@ -266565,8 +267620,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "ACCNetwork.us",
-   "how": "same code"
+   "guide": "ACC.Network.us",
+   "how": "code"
   },
   {
    "key": "altitude.sports.us",
@@ -266575,8 +267630,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "AltitudeSports.us",
-   "how": "same code"
+   "guide": "Altitude.Sports.us",
+   "how": "code"
   },
   {
    "key": "amazon.003",
@@ -266637,7 +267692,7 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Arenasport10.hr",
+   "guide": "ArenaSport10.hr@SD",
    "how": "same code"
   },
   {
@@ -266743,8 +267798,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "ATTSportsNetPittsburgh.us",
-   "how": "same code"
+   "guide": "SportsNet.Pittsburgh.HD.us2",
+   "how": "renamed channel"
   },
   {
    "key": "atn.cricket.plus.ca",
@@ -266783,7 +267838,7 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "beIN.Sports.En.Español.HD.us2",
+   "guide": "beIN.Sports.en.Espanol.us",
    "how": "similar spelling"
   },
   {
@@ -266925,6 +267980,16 @@
    "shift": 0,
    "guide": "beIN.SPORTS.2.fr",
    "how": "code"
+  },
+  {
+   "key": "nsw.sydney.bein.sports.2.au",
+   "id": "nsw.sydney.bein.sports.2.au",
+   "name": "beIN Sports 2 AU",
+   "group": "Sports",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "9b8f73c46fcbd26b7aa0403fc7e2f473",
+   "how": "name"
   },
   {
    "key": "bein.sports.3.fr",
@@ -267088,8 +268153,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "beINSportsXtra.us",
-   "how": "same code"
+   "guide": "beIN.SPORTS.XTRA.us",
+   "how": "code"
   },
   {
    "key": "benfica.pt",
@@ -267108,8 +268173,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "BigTenNetwork.us@SD",
-   "how": "same code"
+   "guide": "Big.Ten.Network.us",
+   "how": "code"
   },
   {
    "key": "blue.sport.1.ch",
@@ -267196,13 +268261,13 @@
    "how": "same code"
   },
   {
-   "key": "canal.plus.sport.5.pl",
-   "id": "canal.plus.sport.5.pl",
-   "name": "Canal+ Sport 5",
+   "key": "canal.plus.sport.fr",
+   "id": "canal.plus.sport.fr",
+   "name": "Canal+ Sport FR",
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "canalplussport5.pl",
+   "guide": "CanalPlusSport.fr",
    "how": "same code"
   },
   {
@@ -267302,8 +268367,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "cosmotesport7.gr",
-   "how": "same code"
+   "guide": "",
+   "how": ""
   },
   {
    "key": "cosmote.sport.8.gr",
@@ -267312,8 +268377,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "cosmotesport8.gr",
-   "how": "same code"
+   "guide": "",
+   "how": ""
   },
   {
    "key": "cosmote.sports.highlights.gr",
@@ -267672,8 +268737,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "ESPNDeportes.us",
-   "how": "same code"
+   "guide": "ESPN.Deportes.us",
+   "how": "code"
   },
   {
    "key": "espn.news.us",
@@ -267989,8 +269054,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "FoxSoccerPlus.us",
-   "how": "same code"
+   "guide": "Fox.Soccer.Plus.us",
+   "how": "code"
   },
   {
    "key": "fox.sports.br",
@@ -267999,8 +269064,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "plex.tv.FOX.Sports.plex",
-   "how": "name"
+   "guide": "Fox.Sports.br",
+   "how": "code"
   },
   {
    "key": "fox.sports.1.us",
@@ -268009,8 +269074,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "FoxSports1.us",
-   "how": "same code"
+   "guide": "Fox.Sports.1.us",
+   "how": "code"
   },
   {
    "key": "fox.sports.mx",
@@ -268029,8 +269094,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "FoxSports2.us",
-   "how": "same code"
+   "guide": "Fox.Sports.2.us",
+   "how": "code"
   },
   {
    "key": "fox.sports.2.mx",
@@ -268113,8 +269178,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "",
-   "how": ""
+   "guide": "fuboSportsNetwork2.us",
+   "how": "similar name"
   },
   {
    "key": "ginx.esports.tv.canada.us",
@@ -268305,8 +269370,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "M+LigadeCampeones3.es",
-   "how": "same code"
+   "guide": "MPlusLigadeCampeones3.es",
+   "how": "similar spelling"
   },
   {
    "key": "m.liga.de.campeones.4.es",
@@ -268315,8 +269380,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "M+LigadeCampeones4.es",
-   "how": "same code"
+   "guide": "",
+   "how": ""
   },
   {
    "key": "marquee.sports.network.us",
@@ -268325,8 +269390,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "marqueesportsnetwork.us",
-   "how": "same code"
+   "guide": "Marquee.Sports.Network.us",
+   "how": "code"
   },
   {
    "key": "mid.atlantic.sports.network.us",
@@ -268365,8 +269430,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "",
-   "how": ""
+   "guide": "Milan.TV.it",
+   "how": "code"
   },
   {
    "key": "mlb.network.canada.ca",
@@ -268385,8 +269450,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "",
-   "how": ""
+   "guide": "mlbstrikezone.us",
+   "how": "similar name"
   },
   {
    "key": "mlb.network.us",
@@ -268432,8 +269497,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "MSG.Plus.us2",
-   "how": "name"
+   "guide": "MSG.Plus.us",
+   "how": "code"
   },
   {
    "key": "msg.us",
@@ -268542,8 +269607,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NBCSportsBayArea.us",
-   "how": "same code"
+   "guide": "NBC.Sports.Bay.Area.us",
+   "how": "code"
   },
   {
    "key": "nbc.sports.bay.area.plus.us",
@@ -268562,8 +269627,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NBCSportsBoston.us",
-   "how": "same code"
+   "guide": "NBC.Sports.Boston.us",
+   "how": "code"
   },
   {
    "key": "nbc.sports.california.us",
@@ -268572,8 +269637,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NBCSportsCalifornia.us",
-   "how": "same code"
+   "guide": "NBC.Sports.California.us",
+   "how": "code"
   },
   {
    "key": "nbc.sports.chicago.us",
@@ -268606,8 +269671,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NBCSportsNetwork.us",
-   "how": "same code"
+   "guide": "I619.194412.schedulesdirect.org",
+   "how": "name"
   },
   {
    "key": "nbc.sports.philadelphia.us",
@@ -268616,8 +269681,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NBCSportsPhiladelphia.us",
-   "how": "same code"
+   "guide": "NBC.Sports.Philadelphia.us",
+   "how": "code"
   },
   {
    "key": "nbc.sports.philadelphia.plus.us",
@@ -268626,8 +269691,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NBCSportsPhiladelphiaPlus.us",
-   "how": "same code"
+   "guide": "NBC.Sports.Philadelphia.Plus.us",
+   "how": "code"
   },
   {
    "key": "nbc.sports.washington.us",
@@ -268662,8 +269727,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NewEnglandSportsNetwork.us",
-   "how": "same code"
+   "guide": "New.England.Sports.Network.us",
+   "how": "code"
   },
   {
    "key": "nfl.network.alt.canadian.ca",
@@ -268686,8 +269751,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NFLNetwork.us",
-   "how": "same code"
+   "guide": "NFL.Network.us",
+   "how": "code"
   },
   {
    "key": "nfl.red.zone.us",
@@ -268698,6 +269763,36 @@
    "shift": 0,
    "guide": "NFLRedZone.us",
    "how": "same code"
+  },
+  {
+   "key": "nhl.center.ice.2.ca",
+   "id": "nhl.center.ice.2.ca",
+   "name": "NHL Center Ice Plus 02",
+   "group": "Sports",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
+  },
+  {
+   "key": "nhl.center.ice.3.ca",
+   "id": "nhl.center.ice.3.ca",
+   "name": "NHL Center Ice Plus 03",
+   "group": "Sports",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
+  },
+  {
+   "key": "nhl.center.ice.6.ca",
+   "id": "nhl.center.ice.6.ca",
+   "name": "NHL Center Ice Plus 06",
+   "group": "Sports",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
   },
   {
    "key": "nhl.center.ice.7.ca",
@@ -268876,8 +269971,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "OLPLAY.fr",
-   "how": "code"
+   "guide": "",
+   "how": ""
   },
   {
    "key": "outside.television.us",
@@ -268886,8 +269981,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "OutsideTelevision.us",
-   "how": "same code"
+   "guide": "Outside.Television.us",
+   "how": "code"
   },
   {
    "key": "poker.go.us",
@@ -268956,8 +270051,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Premiere7.br",
-   "how": "same code"
+   "guide": "Premiere.7.br",
+   "how": "code"
   },
   {
    "key": "premiere.futebol.br",
@@ -268997,8 +270092,18 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "RacingTV.uk",
-   "how": "same code"
+   "guide": "Racing.TV.uk",
+   "how": "code"
+  },
+  {
+   "key": "radio.tv.serie.a.it",
+   "id": "radio.tv.serie.a.it",
+   "name": "Radio TV Serie A",
+   "group": "Sports",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
   },
   {
    "key": "rds.2.ca",
@@ -269087,8 +270192,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SECNetwork.us",
-   "how": "same code"
+   "guide": "SEC.Network.us",
+   "how": "code"
   },
   {
    "key": "1434.ua",
@@ -269510,8 +270615,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkySportsTennis.uk",
-   "how": "same code"
+   "guide": "Sky.Sports.Tennis.uk",
+   "how": "code"
   },
   {
    "key": "sny.sportsnet.new.york.us",
@@ -269624,7 +270729,7 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SportKlub4.hr",
+   "guide": "SportKlub4HR.hr",
    "how": "name"
   },
   {
@@ -269634,7 +270739,7 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SportKlub5.hr",
+   "guide": "SportKlub5HR.hr",
    "how": "name"
   },
   {
@@ -270110,8 +271215,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "TNTSportsUltimate.uk",
-   "how": "same code"
+   "guide": "TNT.Sports.Ultimate.uk",
+   "how": "code"
   },
   {
    "key": "bt.sportx.5.uk",
@@ -270358,8 +271463,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "WillowCricket.us",
-   "how": "same code"
+   "guide": "Willow.Cricket.us",
+   "how": "code"
   },
   {
    "key": "win.sports.co",
@@ -270388,8 +271493,8 @@
    "group": "Sports",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "YesNetwork.us",
-   "how": "same code"
+   "guide": "YES.Network.us",
+   "how": "code"
   },
   {
    "key": "ziggo.sport.golf.nl",
@@ -271612,16 +272717,6 @@
    "how": "event"
   },
   {
-   "key": "cbc.001.ca",
-   "id": "cbc.001.ca",
-   "name": "CBC | FIS Alpine Skiing World Cup Men`s Downhill _ Val Gardena",
-   "group": "Regional & Local Sports Networks (Events)",
-   "prov": "Provider 1",
-   "shift": 0,
-   "guide": "",
-   "how": "event"
-  },
-  {
    "key": "cbc.040.ca",
    "id": "cbc.040.ca",
    "name": "CBC 040",
@@ -271752,6 +272847,16 @@
    "how": "event"
   },
   {
+   "key": "rtl.plus.3.de",
+   "id": "rtl.plus.3.de",
+   "name": "DE: RTL+ Sport Event 3 HD",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
    "key": "rtl.plus.4.de",
    "id": "rtl.plus.4.de",
    "name": "DE: RTL+ Sport Event 4 HD",
@@ -271762,9 +272867,39 @@
    "how": "event"
   },
   {
+   "key": "rtl.plus.5.de",
+   "id": "rtl.plus.5.de",
+   "name": "DE: RTL+ Sport Event 5 HD",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "rtl.plus.6.de",
+   "id": "rtl.plus.6.de",
+   "name": "DE: RTL+ Sport Event 6 HD",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
    "key": "sky.sports.1.de",
    "id": "sky.sports.1.de",
    "name": "DE: Sky Sport 1 HD2 (ONLY ON MATCHDAY)",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "sky.sports.2.de",
+   "id": "sky.sports.2.de",
+   "name": "DE: Sky Sport 2 HD2 (ONLY ON MATCHDAY)",
    "group": "Regional & Local Sports Networks (Events)",
    "prov": "Provider 1",
    "shift": 0,
@@ -272562,9 +273697,169 @@
    "how": "event"
   },
   {
+   "key": "disney.023.uk",
+   "id": "disney.023.uk",
+   "name": "MAX | 1st Women`s ODI: New Zealand _ Bangladesh",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.024.uk",
+   "id": "disney.024.uk",
+   "name": "MAX | 2nd Test | Day 2: Australia _ New Zealand",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.005.uk",
+   "id": "disney.005.uk",
+   "name": "MAX | International League T20 | Eliminator: MI Emirates _ Dubai Capitals",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.009.uk",
+   "id": "disney.009.uk",
+   "name": "MAX | Men: HG Cross | Mol",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.021.uk",
+   "id": "disney.021.uk",
+   "name": "MAX | Scottish Open | Round 3: Barry Hawkins _ John Higgins",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.003.uk",
+   "id": "disney.003.uk",
+   "name": "MAX | Scottish Open | Round 3: Jiang Jun _ Kyren Wilson",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.004.uk",
+   "id": "disney.004.uk",
+   "name": "MAX | Scottish Open | Round 3: Jimmy Robertson _ Pang Junxu",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.022.uk",
+   "id": "disney.022.uk",
+   "name": "MAX | Scottish Open | Round 3: Lyu Haotian _ Mark Allen",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.006.uk",
+   "id": "disney.006.uk",
+   "name": "MAX | Scottish Open | Round 3: Neil Robertson _ Mark Williams",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.007.uk",
+   "id": "disney.007.uk",
+   "name": "MAX | Scottish Open | Round 3: Tom Ford _ Zhou Yuelong",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.011.uk",
+   "id": "disney.011.uk",
+   "name": "MAX | Scottish Open | Round 3: Zhang Anda _ Wu Yize",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.010.uk",
+   "id": "disney.010.uk",
+   "name": "MAX | Scottish Open | Round 3: Zhao Xintong _ Si Jiahui",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.012.uk",
+   "id": "disney.012.uk",
+   "name": "MAX | UEFA Conference League | League Phase: Pafos _ Hearts",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.013.uk",
+   "id": "disney.013.uk",
+   "name": "MAX | UEFA Conference League | League Phase: Panathinaikos _ Brighton and Hove Albion",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.008.uk",
+   "id": "disney.008.uk",
+   "name": "MAX | Women: HG Cross | Mol",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
    "key": "disney.001.uk",
    "id": "disney.001.uk",
    "name": "MAX | World Cup | Day 1: Val Gardena | Men`s Downhill",
+   "group": "Regional & Local Sports Networks (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "disney.002.uk",
+   "id": "disney.002.uk",
+   "name": "MAX | World Cup: Carezza | Parallel Giant Slalom",
    "group": "Regional & Local Sports Networks (Events)",
    "prov": "Provider 1",
    "shift": 0,
@@ -273052,9 +274347,49 @@
    "how": "event"
   },
   {
+   "key": "nba.005.us",
+   "id": "nba.005.us",
+   "name": "NBA | 76ers vs Mavericks (76ers In_Arena)",
+   "group": "Major League Sports (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "nba.007.us",
+   "id": "nba.007.us",
+   "name": "NBA | 76ers vs Mavericks (Mavericks In_Arena)",
+   "group": "Major League Sports (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
    "key": "nba.009.us",
    "id": "nba.009.us",
-   "name": "NBA | Pistons vs Suns (Pistons In_Arena)",
+   "name": "NBA | Nuggets vs Hawks (Nuggets In_Arena)",
+   "group": "Major League Sports (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "nba.001.us",
+   "id": "nba.001.us",
+   "name": "NBA | Pacers vs Trail Blazers (Pacers In_Arena)",
+   "group": "Major League Sports (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
+   "key": "nba.003.us",
+   "id": "nba.003.us",
+   "name": "NBA | Pacers vs Trail Blazers (Trail Blazers In_Arena)",
    "group": "Major League Sports (Events)",
    "prov": "Provider 1",
    "shift": 0,
@@ -276082,6 +277417,16 @@
    "how": "event"
   },
   {
+   "key": "fanatiz.004.es",
+   "id": "fanatiz.004.es",
+   "name": "Fanatiz | Valdivia vs Los Leones",
+   "group": "Latin & Spanish-Language (Events)",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": "event"
+  },
+  {
    "key": "fanatiz.040.es",
    "id": "fanatiz.040.es",
    "name": "FANATIZ 040",
@@ -278274,8 +279619,8 @@
    "group": "UK",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NickJr.uk",
-   "how": "same code"
+   "guide": "Nick.Jr.uk",
+   "how": "code"
   },
   {
    "key": "nick.jr.too.uk",
@@ -278284,8 +279629,8 @@
    "group": "UK",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Nick.Jr..Too.uk",
-   "how": "same code"
+   "guide": "Nick.Jr.Too.uk",
+   "how": "code"
   },
   {
    "key": "nicktoons.uk",
@@ -278318,7 +279663,7 @@
    "group": "UK",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Pop.uk",
+   "guide": "POP.uk",
    "how": "code"
   },
   {
@@ -278339,8 +279684,8 @@
    "group": "UK",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SkyComedy.uk",
-   "how": "same code"
+   "guide": "Sky.Comedy.uk",
+   "how": "code"
   },
   {
    "key": "tlc.uk",
@@ -278704,7 +280049,7 @@
    "group": "Brazil",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Off.br",
+   "guide": "OFF.br",
    "how": "code"
   },
   {
@@ -278790,6 +280135,16 @@
    "shift": 0,
    "guide": "",
    "how": ""
+  },
+  {
+   "key": "canal.capital.co",
+   "id": "canal.capital.co",
+   "name": "Canal Capital CO",
+   "group": "Caribbean",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "CanalCapital.co",
+   "how": "same code"
   },
   {
    "key": "ch.11.gt",
@@ -278918,8 +280273,8 @@
    "group": "Comedy",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "ComedyCentral.uk",
-   "how": "same code"
+   "guide": "Comedy.Central.uk",
+   "how": "code"
   },
   {
    "key": "comedy.central.eastern.us",
@@ -279334,13 +280689,43 @@
    "how": "same code"
   },
   {
-   "key": "canal.plus.live.3.fr",
-   "id": "canal.plus.live.3.fr",
-   "name": "Canal+ LIVE 3 HD",
+   "key": "canal.plus.live.10.fr",
+   "id": "canal.plus.live.10.fr",
+   "name": "Canal+ LIVE 10 HD",
    "group": "France",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "CanalPlusLive3.fr",
+   "guide": "",
+   "how": ""
+  },
+  {
+   "key": "canal.plus.live.11.fr",
+   "id": "canal.plus.live.11.fr",
+   "name": "Canal+ LIVE 11 HD",
+   "group": "France",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
+  },
+  {
+   "key": "canal.plus.live.4.fr",
+   "id": "canal.plus.live.4.fr",
+   "name": "Canal+ LIVE 4 HD",
+   "group": "France",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "CanalPlusLive4.fr",
+   "how": "same code"
+  },
+  {
+   "key": "canal.plus.live.5.fr",
+   "id": "canal.plus.live.5.fr",
+   "name": "Canal+ LIVE 5 HD",
+   "group": "France",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "CanalPlusLive5.fr",
    "how": "same code"
   },
   {
@@ -279370,8 +280755,8 @@
    "group": "France",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "CanalPlusLive9.fr",
-   "how": "same code"
+   "guide": "",
+   "how": ""
   },
   {
    "key": "cherie.25.fr",
@@ -279400,7 +280785,7 @@
    "group": "Germany",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "ANIXE.de",
+   "guide": "Anixe.de",
    "how": "code"
   },
   {
@@ -279432,6 +280817,16 @@
    "shift": 0,
    "guide": "Disney.Channel.de",
    "how": "code"
+  },
+  {
+   "key": "disney.jr.de",
+   "id": "disney.jr.de",
+   "name": "Disney Jr",
+   "group": "Germany",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
   },
   {
    "key": "kika.de",
@@ -279935,8 +281330,8 @@
    "group": "Kids",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "CartoonNetwork.uk",
-   "how": "same code"
+   "guide": "Cartoon.Network.uk",
+   "how": "code"
   },
   {
    "key": "cbeebies.uk",
@@ -280098,8 +281493,8 @@
    "group": "Kids",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "NickJr.us",
-   "how": "same code"
+   "guide": "Nick.Jr.us",
+   "how": "code"
   },
   {
    "key": "nickelodeon.nl",
@@ -280179,8 +281574,8 @@
    "group": "Kids",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "PBSKids.us@SD",
-   "how": "same code"
+   "guide": "PBS.Kids.us",
+   "how": "code"
   },
   {
    "key": "sic.k.pt",
@@ -280229,8 +281624,8 @@
    "group": "Kids",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "TinyPop.uk",
-   "how": "same code"
+   "guide": "Tiny.Pop.uk",
+   "how": "code"
   },
   {
    "key": "treehouse.ca",
@@ -280814,8 +282209,8 @@
    "group": "Latino",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "DePelicula.us",
-   "how": "same code"
+   "guide": "De.Pelicula.us",
+   "how": "code"
   },
   {
    "key": "discovery.channel.co",
@@ -281020,10 +282415,10 @@
    "prov": "Provider 1",
    "picked": "fox.mx",
    "shift": 0,
+   "picked_shift": 0,
    "guide": "",
    "how": "manual",
-   "manual": true,
-   "picked_shift": 0
+   "manual": true
   },
   {
    "key": "fox.sports.2.co",
@@ -281227,10 +282622,10 @@
    "prov": "Provider 1",
    "picked": "211mvstr.ar",
    "shift": 0,
+   "picked_shift": 0,
    "guide": "",
    "how": "manual",
-   "manual": true,
-   "picked_shift": 0
+   "manual": true
   },
   {
    "key": "rcn.co",
@@ -281791,7 +283186,7 @@
    "group": "Lifestyle",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "CanalDecasa.es",
+   "guide": "canaldecasa.es",
    "how": "same code"
   },
   {
@@ -282710,8 +284105,8 @@
    "group": "Outdoor",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "SportsmanChannel.us",
-   "how": "same code"
+   "guide": "Sportsman.Channel.us",
+   "how": "code"
   },
   {
    "key": "mujskoy.ru",
@@ -282742,16 +284137,6 @@
    "shift": 0,
    "guide": "oxotnik-i-rybolov",
    "how": "same name"
-  },
-  {
-   "key": "telewizja.republika.pl",
-   "id": "telewizja.republika.pl",
-   "name": "Telewizja Republika PL",
-   "group": "Poland",
-   "prov": "Provider 1",
-   "shift": 0,
-   "guide": "15661-telewizja-republika",
-   "how": "name without tags"
   },
   {
    "key": "sic.mulher.pt",
@@ -282927,6 +284312,36 @@
    "key": "byzbox.ilahi.1.tr",
    "id": "byzbox.ilahi.1.tr",
    "name": "BYZBOX İLAHİ 1 TR",
+   "group": "Turkey",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
+  },
+  {
+   "key": "byzbox.ilahi.2.tr",
+   "id": "byzbox.ilahi.2.tr",
+   "name": "BYZBOX İLAHİ 2 TR",
+   "group": "Turkey",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
+  },
+  {
+   "key": "byzbox.ilahi.3.tr",
+   "id": "byzbox.ilahi.3.tr",
+   "name": "BYZBOX İLAHİ 3 TR",
+   "group": "Turkey",
+   "prov": "Provider 1",
+   "shift": 0,
+   "guide": "",
+   "how": ""
+  },
+  {
+   "key": "byzbox.ilahi.4.tr",
+   "id": "byzbox.ilahi.4.tr",
+   "name": "BYZBOX İLAHİ 4 TR",
    "group": "Turkey",
    "prov": "Provider 1",
    "shift": 0,
@@ -283446,7 +284861,7 @@
    "group": "Weather",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "Accuweather.us",
+   "guide": "AccuWeather.us",
    "how": "code"
   },
   {
@@ -283456,8 +284871,8 @@
    "group": "Weather",
    "prov": "Provider 1",
    "shift": 0,
-   "guide": "TheWeatherChannel.us",
-   "how": "same code"
+   "guide": "The.Weather.Channel.us",
+   "how": "code"
   },
   {
    "key": "weather.network.ca",
