@@ -9,12 +9,12 @@
    "auto": true,
    "added": 1793322619.652116,
    "gain": 5,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408192.0818949,
-    "msg": "2877 guide channels, 74584 upcoming shows",
+    "time": 1798413615.7817986,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798526400
    }
   },
@@ -31,8 +31,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408193.7286904,
-    "msg": "266 guide channels, 20778 upcoming shows",
+    "time": 1798413617.6806388,
+    "msg": "266 guide channels, 20390 upcoming shows",
     "until": 1798763700
    }
   },
@@ -49,8 +49,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408194.235445,
-    "msg": "178 guide channels, 7986 upcoming shows",
+    "time": 1798413618.269312,
+    "msg": "178 guide channels, 7725 upcoming shows",
     "until": 1798614000
    }
   },
@@ -67,8 +67,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408195.2359614,
-    "msg": "144 guide channels, 10219 upcoming shows",
+    "time": 1798413619.4693267,
+    "msg": "144 guide channels, 9969 upcoming shows",
     "until": 1798632000
    }
   },
@@ -85,8 +85,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408197.7505968,
-    "msg": "345 guide channels, 39023 upcoming shows",
+    "time": 1798413622.3805244,
+    "msg": "345 guide channels, 38330 upcoming shows",
     "until": 1798855140
    }
   },
@@ -103,8 +103,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408199.173038,
-    "msg": "254 guide channels, 20510 upcoming shows",
+    "time": 1798413624.0267272,
+    "msg": "254 guide channels, 20005 upcoming shows",
     "until": 1798700400
    }
   },
@@ -121,8 +121,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408203.6716325,
-    "msg": "601 guide channels, 43012 upcoming shows",
+    "time": 1798413629.2257655,
+    "msg": "601 guide channels, 41912 upcoming shows",
     "until": 1798650000
    }
   },
@@ -139,8 +139,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408207.572342,
-    "msg": "751 guide channels, 46912 upcoming shows",
+    "time": 1798413634.4040303,
+    "msg": "751 guide channels, 45716 upcoming shows",
     "until": 1798632000
    }
   },
@@ -157,8 +157,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408208.0295258,
-    "msg": "134 guide channels, 6375 upcoming shows",
+    "time": 1798413634.921642,
+    "msg": "134 guide channels, 6187 upcoming shows",
     "until": 1798596000
    }
   },
@@ -175,8 +175,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408208.569264,
-    "msg": "94 guide channels, 10342 upcoming shows",
+    "time": 1798413635.545325,
+    "msg": "94 guide channels, 10117 upcoming shows",
     "until": 1798689600
    }
   },
@@ -193,8 +193,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408212.7510998,
-    "msg": "1100 guide channels, 66938 upcoming shows",
+    "time": 1798413640.7559268,
+    "msg": "1100 guide channels, 65336 upcoming shows",
     "until": 1798790400
    }
   },
@@ -211,8 +211,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408213.4409275,
-    "msg": "217 guide channels, 10573 upcoming shows",
+    "time": 1798413641.8347118,
+    "msg": "217 guide channels, 10380 upcoming shows",
     "until": 1798711200
    }
   },
@@ -229,8 +229,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408213.9948611,
-    "msg": "166 guide channels, 8466 upcoming shows",
+    "time": 1798413642.4647253,
+    "msg": "166 guide channels, 8134 upcoming shows",
     "until": 0
    }
   },
@@ -247,8 +247,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408214.499038,
-    "msg": "110 guide channels, 8155 upcoming shows",
+    "time": 1798413643.3228323,
+    "msg": "110 guide channels, 7994 upcoming shows",
     "until": 1798671600
    }
   },
@@ -265,8 +265,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408215.8282642,
-    "msg": "323 guide channels, 16631 upcoming shows",
+    "time": 1798413645.2544372,
+    "msg": "323 guide channels, 16199 upcoming shows",
     "until": 1798688400
    }
   },
@@ -283,8 +283,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408216.5051212,
-    "msg": "143 guide channels, 11257 upcoming shows",
+    "time": 1798413646.0330043,
+    "msg": "143 guide channels, 11001 upcoming shows",
     "until": 1798668000
    }
   },
@@ -301,8 +301,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408217.5937774,
-    "msg": "213 guide channels, 12610 upcoming shows",
+    "time": 1798413647.3048067,
+    "msg": "213 guide channels, 12180 upcoming shows",
     "until": 1798675800
    }
   },
@@ -319,8 +319,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408218.824547,
-    "msg": "193 guide channels, 19128 upcoming shows",
+    "time": 1798413648.719867,
+    "msg": "193 guide channels, 18747 upcoming shows",
     "until": 1798689600
    }
   },
@@ -337,8 +337,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408219.5569315,
-    "msg": "211 guide channels, 14242 upcoming shows",
+    "time": 1798413649.6434195,
+    "msg": "211 guide channels, 13843 upcoming shows",
     "until": 1798696740
    }
   },
@@ -355,8 +355,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408220.0888026,
-    "msg": "119 guide channels, 8218 upcoming shows",
+    "time": 1798413650.2496154,
+    "msg": "119 guide channels, 7997 upcoming shows",
     "until": 1798610340
    }
   },
@@ -373,8 +373,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408224.9852438,
-    "msg": "946 guide channels, 73310 upcoming shows",
+    "time": 1798413656.5279741,
+    "msg": "946 guide channels, 71977 upcoming shows",
     "until": 1798655399
    }
   },
@@ -391,8 +391,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408226.1812377,
-    "msg": "557 guide channels, 16643 upcoming shows",
+    "time": 1798413658.2408066,
+    "msg": "557 guide channels, 15667 upcoming shows",
     "until": 1798655399
    }
   },
@@ -409,8 +409,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408227.1344159,
-    "msg": "196 guide channels, 11629 upcoming shows",
+    "time": 1798413659.390757,
+    "msg": "196 guide channels, 11285 upcoming shows",
     "until": 1798607700
    }
   },
@@ -427,8 +427,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408227.2372742,
-    "msg": "25 guide channels, 1427 upcoming shows",
+    "time": 1798413659.5076132,
+    "msg": "25 guide channels, 1376 upcoming shows",
     "until": 1798628400
    }
   },
@@ -445,8 +445,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408227.7045197,
-    "msg": "123 guide channels, 7948 upcoming shows",
+    "time": 1798413660.058992,
+    "msg": "123 guide channels, 7841 upcoming shows",
     "until": 1798740000
    }
   },
@@ -463,8 +463,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408228.7151136,
-    "msg": "261 guide channels, 16082 upcoming shows",
+    "time": 1798413661.2297306,
+    "msg": "261 guide channels, 15649 upcoming shows",
     "until": 1798653600
    }
   },
@@ -481,8 +481,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408229.1625922,
-    "msg": "89 guide channels, 6363 upcoming shows",
+    "time": 1798413661.7499151,
+    "msg": "89 guide channels, 6249 upcoming shows",
     "until": 1798685400
    }
   },
@@ -499,8 +499,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408229.8203466,
-    "msg": "105 guide channels, 11684 upcoming shows",
+    "time": 1798413662.5976415,
+    "msg": "105 guide channels, 11470 upcoming shows",
     "until": 1798716900
    }
   },
@@ -517,8 +517,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408230.7107904,
-    "msg": "192 guide channels, 13868 upcoming shows",
+    "time": 1798413663.5981374,
+    "msg": "192 guide channels, 13577 upcoming shows",
     "until": 1798698600
    }
   },
@@ -535,8 +535,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408231.3311121,
-    "msg": "163 guide channels, 8844 upcoming shows",
+    "time": 1798413664.3168128,
+    "msg": "163 guide channels, 8565 upcoming shows",
     "until": 1798689600
    }
   },
@@ -553,8 +553,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408232.16023,
-    "msg": "146 guide channels, 10115 upcoming shows",
+    "time": 1798413665.2618654,
+    "msg": "146 guide channels, 9883 upcoming shows",
     "until": 1798686300
    }
   },
@@ -571,8 +571,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408232.3137412,
-    "msg": "164 guide channels, 2447 upcoming shows",
+    "time": 1798413665.434916,
+    "msg": "164 guide channels, 2406 upcoming shows",
     "until": 1798678800
    }
   },
@@ -589,8 +589,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408232.5479784,
-    "msg": "110 guide channels, 4421 upcoming shows",
+    "time": 1798413665.697476,
+    "msg": "110 guide channels, 4316 upcoming shows",
     "until": 1798686000
    }
   },
@@ -607,8 +607,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408237.923259,
-    "msg": "636 guide channels, 94736 upcoming shows",
+    "time": 1798413671.944701,
+    "msg": "636 guide channels, 93453 upcoming shows",
     "until": 1798803600
    }
   },
@@ -625,8 +625,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408238.9594626,
-    "msg": "178 guide channels, 10927 upcoming shows",
+    "time": 1798413673.1532173,
+    "msg": "178 guide channels, 10591 upcoming shows",
     "until": 1798620780
    }
   },
@@ -643,8 +643,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408240.9449124,
-    "msg": "370 guide channels, 26119 upcoming shows",
+    "time": 1798413675.5217326,
+    "msg": "370 guide channels, 25400 upcoming shows",
     "until": 1798621199
    }
   },
@@ -661,8 +661,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408245.0110822,
-    "msg": "721 guide channels, 62055 upcoming shows",
+    "time": 1798413680.52393,
+    "msg": "721 guide channels, 60673 upcoming shows",
     "until": 1798714860
    }
   },
@@ -679,8 +679,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408245.6334782,
-    "msg": "165 guide channels, 10831 upcoming shows",
+    "time": 1798413681.8865297,
+    "msg": "165 guide channels, 10559 upcoming shows",
     "until": 1798646220
    }
   },
@@ -697,8 +697,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408246.6385586,
-    "msg": "217 guide channels, 13952 upcoming shows",
+    "time": 1798413683.3602734,
+    "msg": "217 guide channels, 13666 upcoming shows",
     "until": 1798684800
    }
   },
@@ -715,8 +715,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408248.339086,
-    "msg": "476 guide channels, 24239 upcoming shows",
+    "time": 1798413685.3152568,
+    "msg": "476 guide channels, 23512 upcoming shows",
     "until": 1798635600
    }
   },
@@ -733,8 +733,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408248.8526971,
-    "msg": "178 guide channels, 9978 upcoming shows",
+    "time": 1798413685.9147046,
+    "msg": "178 guide channels, 9668 upcoming shows",
     "until": 1798663500
    }
   },
@@ -751,8 +751,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408250.4093435,
-    "msg": "287 guide channels, 24063 upcoming shows",
+    "time": 1798413687.6964066,
+    "msg": "287 guide channels, 23533 upcoming shows",
     "until": 1798693200
    }
   },
@@ -769,8 +769,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408252.420788,
-    "msg": "521 guide channels, 17863 upcoming shows",
+    "time": 1798413690.1298058,
+    "msg": "521 guide channels, 17395 upcoming shows",
     "until": 1798635060
    }
   },
@@ -787,8 +787,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408252.7645757,
-    "msg": "151 guide channels, 2107 upcoming shows",
+    "time": 1798413690.5236824,
+    "msg": "151 guide channels, 1665 upcoming shows",
     "until": 1798437540
    }
   },
@@ -805,8 +805,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408253.4800107,
-    "msg": "146 guide channels, 7727 upcoming shows",
+    "time": 1798413691.345297,
+    "msg": "146 guide channels, 7506 upcoming shows",
     "until": 1798603200
    }
   },
@@ -823,8 +823,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408260.6990175,
-    "msg": "2022 guide channels, 94617 upcoming shows",
+    "time": 1798413699.8619816,
+    "msg": "2022 guide channels, 92039 upcoming shows",
     "until": 1798981200
    }
   },
@@ -841,8 +841,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408267.0500984,
-    "msg": "988 guide channels, 113913 upcoming shows",
+    "time": 1798413707.2802608,
+    "msg": "988 guide channels, 112690 upcoming shows",
     "until": 1798875000
    }
   },
@@ -855,12 +855,12 @@
    "auto": true,
    "added": 1793339141.2593255,
    "gain": 3,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408267.6500099,
-    "msg": "169 guide channels, 11333 upcoming shows",
+    "time": 1798413707.9635975,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799625600
    }
   },
@@ -877,8 +877,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408278.578162,
-    "msg": "1667 guide channels, 171690 upcoming shows",
+    "time": 1798413720.9398894,
+    "msg": "1667 guide channels, 168424 upcoming shows",
     "until": 1800777600
    }
   },
@@ -895,8 +895,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408279.755897,
-    "msg": "339 guide channels, 17935 upcoming shows",
+    "time": 1798413722.279356,
+    "msg": "339 guide channels, 17198 upcoming shows",
     "until": 1798675200
    }
   },
@@ -913,8 +913,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408283.0796092,
-    "msg": "532 guide channels, 55562 upcoming shows",
+    "time": 1798413726.1814883,
+    "msg": "532 guide channels, 54825 upcoming shows",
     "until": 1798869420
    }
   },
@@ -931,8 +931,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408283.507948,
-    "msg": "258 guide channels, 4984 upcoming shows",
+    "time": 1798413726.7169108,
+    "msg": "258 guide channels, 5626 upcoming shows",
     "until": 1798480800
    }
   },
@@ -949,8 +949,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408287.5933845,
-    "msg": "821 guide channels, 54942 upcoming shows",
+    "time": 1798413731.7643964,
+    "msg": "821 guide channels, 53888 upcoming shows",
     "until": 1799654400
    }
   },
@@ -967,8 +967,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408287.8797424,
-    "msg": "162 guide channels, 3085 upcoming shows",
+    "time": 1798413732.1159492,
+    "msg": "162 guide channels, 3458 upcoming shows",
     "until": 1798480800
    }
   },
@@ -985,8 +985,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408289.039965,
-    "msg": "408 guide channels, 16475 upcoming shows",
+    "time": 1798413733.445795,
+    "msg": "408 guide channels, 15846 upcoming shows",
     "until": 1798675200
    }
   },
@@ -1003,8 +1003,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408293.8833413,
-    "msg": "986 guide channels, 66190 upcoming shows",
+    "time": 1798413739.1247168,
+    "msg": "986 guide channels, 64496 upcoming shows",
     "until": 1800864000
    }
   },
@@ -1021,8 +1021,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408304.7867796,
-    "msg": "782 guide channels, 165416 upcoming shows",
+    "time": 1798413751.7606847,
+    "msg": "782 guide channels, 164073 upcoming shows",
     "until": 1799151300
    }
   },
@@ -1039,8 +1039,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408306.7498708,
-    "msg": "308 guide channels, 35858 upcoming shows",
+    "time": 1798413753.982912,
+    "msg": "308 guide channels, 35435 upcoming shows",
     "until": 1798966800
    }
   },
@@ -1057,8 +1057,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408311.7950842,
-    "msg": "846 guide channels, 75276 upcoming shows",
+    "time": 1798413759.823237,
+    "msg": "846 guide channels, 73704 upcoming shows",
     "until": 1799020800
    }
   },
@@ -1075,8 +1075,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408312.0054317,
-    "msg": "37 guide channels, 4150 upcoming shows",
+    "time": 1798413760.0628119,
+    "msg": "37 guide channels, 4102 upcoming shows",
     "until": 1798934400
    }
   },
@@ -1093,8 +1093,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408318.9272642,
-    "msg": "1168 guide channels, 86333 upcoming shows",
+    "time": 1798413767.815407,
+    "msg": "1168 guide channels, 84186 upcoming shows",
     "until": 1798654020
    }
   },
@@ -1107,12 +1107,12 @@
    "auto": true,
    "added": 1793368033.033179,
    "gain": 1,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408319.8291419,
-    "msg": "158 guide channels, 18843 upcoming shows",
+    "time": 1798413768.857729,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799002809
    }
   },
@@ -1125,12 +1125,12 @@
    "auto": true,
    "added": 1793368040.5268846,
    "gain": 1,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408321.543896,
-    "msg": "224 guide channels, 36673 upcoming shows",
+    "time": 1798413770.852523,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799016712
    }
   },
@@ -1147,8 +1147,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408324.085632,
-    "msg": "343 guide channels, 45895 upcoming shows",
+    "time": 1798413773.8667,
+    "msg": "343 guide channels, 45308 upcoming shows",
     "until": 1798966800
    }
   },
@@ -1165,8 +1165,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408327.864299,
-    "msg": "307 guide channels, 42648 upcoming shows",
+    "time": 1798413778.324873,
+    "msg": "307 guide channels, 42117 upcoming shows",
     "until": 1798941600
    }
   },
@@ -1183,8 +1183,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408334.9951074,
-    "msg": "4304 guide channels, 52043 upcoming shows",
+    "time": 1798413786.3382595,
+    "msg": "4304 guide channels, 44060 upcoming shows",
     "until": 1798502400
    }
   },
@@ -1201,8 +1201,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408337.1079454,
-    "msg": "325 guide channels, 35223 upcoming shows",
+    "time": 1798413788.786045,
+    "msg": "325 guide channels, 34645 upcoming shows",
     "until": 1798959600
    }
   },
@@ -1219,8 +1219,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408338.7803435,
-    "msg": "1219 guide channels, 4808 upcoming shows",
+    "time": 1798413790.7400928,
+    "msg": "1219 guide channels, 2997 upcoming shows",
     "until": 1798426740
    }
   },
@@ -1237,8 +1237,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408340.2376328,
-    "msg": "263 guide channels, 24834 upcoming shows",
+    "time": 1798413792.4130256,
+    "msg": "263 guide channels, 24445 upcoming shows",
     "until": 1799030760
    }
   },
@@ -1255,8 +1255,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408341.924239,
-    "msg": "373 guide channels, 24382 upcoming shows",
+    "time": 1798413794.3648837,
+    "msg": "373 guide channels, 23876 upcoming shows",
     "until": 1798941600
    }
   },
@@ -1273,8 +1273,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408343.591719,
-    "msg": "312 guide channels, 27006 upcoming shows",
+    "time": 1798413796.3117676,
+    "msg": "312 guide channels, 26558 upcoming shows",
     "until": 1798728000
    }
   },
@@ -1291,8 +1291,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408347.797497,
-    "msg": "912 guide channels, 70664 upcoming shows",
+    "time": 1798413801.1224155,
+    "msg": "912 guide channels, 69052 upcoming shows",
     "until": 1798722000
    }
   },
@@ -1309,8 +1309,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408347.8753839,
-    "msg": "71 guide channels, 1054 upcoming shows",
+    "time": 1798413801.2120605,
+    "msg": "71 guide channels, 1014 upcoming shows",
     "until": 1798603140
    }
   },
@@ -1327,8 +1327,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408348.253271,
-    "msg": "97 guide channels, 6318 upcoming shows",
+    "time": 1798413801.6441844,
+    "msg": "97 guide channels, 6150 upcoming shows",
     "until": 1798610400
    }
   },
@@ -1345,8 +1345,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408350.7649086,
-    "msg": "242 guide channels, 34609 upcoming shows",
+    "time": 1798413804.5897481,
+    "msg": "242 guide channels, 34164 upcoming shows",
     "until": 1798879980
    }
   },
@@ -1363,8 +1363,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408351.5247438,
-    "msg": "115 guide channels, 11078 upcoming shows",
+    "time": 1798413805.4621475,
+    "msg": "115 guide channels, 10900 upcoming shows",
     "until": 1798812000
    }
   },
@@ -1381,8 +1381,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408354.71824,
-    "msg": "316 guide channels, 47550 upcoming shows",
+    "time": 1798413809.231106,
+    "msg": "316 guide channels, 46937 upcoming shows",
     "until": 1798934400
    }
   },
@@ -1399,8 +1399,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408363.941116,
-    "msg": "969 guide channels, 143223 upcoming shows",
+    "time": 1798413820.1238372,
+    "msg": "969 guide channels, 141350 upcoming shows",
     "until": 1798945200
    }
   },
@@ -1417,8 +1417,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408366.3201044,
-    "msg": "544 guide channels, 39340 upcoming shows",
+    "time": 1798413822.8798053,
+    "msg": "544 guide channels, 38325 upcoming shows",
     "until": 1798873200
    }
   },
@@ -1435,8 +1435,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408368.5401456,
-    "msg": "216 guide channels, 33676 upcoming shows",
+    "time": 1798413825.4649792,
+    "msg": "216 guide channels, 33235 upcoming shows",
     "until": 1798953600
    }
   },
@@ -1453,8 +1453,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408372.640676,
-    "msg": "565 guide channels, 60522 upcoming shows",
+    "time": 1798413830.261869,
+    "msg": "565 guide channels, 59434 upcoming shows",
     "until": 1799020800
    }
   },
@@ -1471,8 +1471,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408374.2001307,
-    "msg": "259 guide channels, 24910 upcoming shows",
+    "time": 1798413832.2418451,
+    "msg": "259 guide channels, 24417 upcoming shows",
     "until": 1798931760
    }
   },
@@ -1489,8 +1489,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408377.2758787,
-    "msg": "412 guide channels, 49739 upcoming shows",
+    "time": 1798413835.8650205,
+    "msg": "412 guide channels, 48923 upcoming shows",
     "until": 1798933080
    }
   },
@@ -1507,8 +1507,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408378.5943065,
-    "msg": "192 guide channels, 21897 upcoming shows",
+    "time": 1798413837.4245114,
+    "msg": "192 guide channels, 21580 upcoming shows",
     "until": 1798930800
    }
   },
@@ -1525,8 +1525,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408379.2316864,
-    "msg": "83 guide channels, 9441 upcoming shows",
+    "time": 1798413838.2120278,
+    "msg": "83 guide channels, 9296 upcoming shows",
     "until": 1798954200
    }
   },
@@ -1543,8 +1543,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408386.8142397,
-    "msg": "934 guide channels, 122941 upcoming shows",
+    "time": 1798413848.7796173,
+    "msg": "934 guide channels, 121422 upcoming shows",
     "until": 1799020800
    }
   },
@@ -1561,8 +1561,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408387.4490838,
-    "msg": "125 guide channels, 11606 upcoming shows",
+    "time": 1798413849.6044426,
+    "msg": "125 guide channels, 11403 upcoming shows",
     "until": 1798943400
    }
   },
@@ -1579,8 +1579,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408391.1223512,
-    "msg": "614 guide channels, 59403 upcoming shows",
+    "time": 1798413854.3431222,
+    "msg": "614 guide channels, 58292 upcoming shows",
     "until": 1798923600
    }
   },
@@ -1597,8 +1597,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408392.318166,
-    "msg": "177 guide channels, 18972 upcoming shows",
+    "time": 1798413856.1764646,
+    "msg": "177 guide channels, 18606 upcoming shows",
     "until": 1798847940
    }
   },
@@ -1615,8 +1615,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408421.9648693,
-    "msg": "6573 guide channels, 384656 upcoming shows",
+    "time": 1798413893.1554382,
+    "msg": "6573 guide channels, 371392 upcoming shows",
     "until": 1798934400
    }
   },
@@ -1629,12 +1629,12 @@
    "auto": true,
    "added": 1793432048.4561753,
    "gain": 0,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408430.664034,
-    "msg": "737 guide channels, 94246 upcoming shows",
+    "time": 1798413903.2138617,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798894800
    }
   },
@@ -1647,12 +1647,12 @@
    "auto": true,
    "added": 1793432066.3173177,
    "gain": 2,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408439.542949,
-    "msg": "1304 guide channels, 108746 upcoming shows",
+    "time": 1798413913.8532887,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798890900
    }
   },
@@ -1665,12 +1665,12 @@
    "auto": true,
    "added": 1793432071.9541183,
    "gain": 1,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408440.5548105,
-    "msg": "267 guide channels, 24118 upcoming shows",
+    "time": 1798413915.0145743,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799089200
    }
   },
@@ -1683,12 +1683,12 @@
    "auto": true,
    "added": 1793432077.2274647,
    "gain": 0,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408447.0761826,
-    "msg": "560 guide channels, 75095 upcoming shows",
+    "time": 1798413922.9519389,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798890900
    }
   },
@@ -1705,8 +1705,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408449.7679262,
-    "msg": "696 guide channels, 44839 upcoming shows",
+    "time": 1798413925.9909365,
+    "msg": "696 guide channels, 43510 upcoming shows",
     "until": 1798675200
    }
   },
@@ -1719,12 +1719,12 @@
    "auto": true,
    "added": 1793440523.7942295,
    "gain": 6,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408449.9085531,
-    "msg": "195 guide channels, 2018 upcoming shows",
+    "time": 1798413926.1432793,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798457400
    }
   },
@@ -1741,8 +1741,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408453.4805045,
-    "msg": "367 guide channels, 64093 upcoming shows",
+    "time": 1798413930.5310016,
+    "msg": "367 guide channels, 63385 upcoming shows",
     "until": 1798952400
    }
   },
@@ -1759,9 +1759,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408495.2104175,
-    "msg": "9097 guide channels, 539920 upcoming shows",
-    "until": 1798974000
+    "time": 1798413978.7945578,
+    "msg": "9097 guide channels, 523104 upcoming shows",
+    "until": 1799001000
    }
   },
   {
@@ -1777,9 +1777,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408507.8646915,
-    "msg": "2963 guide channels, 157009 upcoming shows",
-    "until": 1798974000
+    "time": 1798413993.574417,
+    "msg": "2963 guide channels, 152900 upcoming shows",
+    "until": 1798995600
    }
   },
   {
@@ -1795,8 +1795,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408508.0110526,
-    "msg": "39 guide channels, 2643 upcoming shows",
+    "time": 1798413993.7429197,
+    "msg": "39 guide channels, 2601 upcoming shows",
     "until": 1798853100
    }
   },
@@ -1809,12 +1809,12 @@
    "auto": true,
    "added": 1793455228.4454343,
    "gain": 2,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408510.559569,
-    "msg": "759 guide channels, 37847 upcoming shows",
+    "time": 1798413996.8945792,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798534800
    }
   },
@@ -1827,12 +1827,12 @@
    "auto": true,
    "added": 1793455247.7734845,
    "gain": 1,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408517.587455,
-    "msg": "595 guide channels, 77970 upcoming shows",
+    "time": 1798414005.679706,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798890900
    }
   },
@@ -1849,8 +1849,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408518.4762726,
-    "msg": "397 guide channels, 15045 upcoming shows",
+    "time": 1798414006.7027924,
+    "msg": "397 guide channels, 14660 upcoming shows",
     "until": 1798624800
    }
   },
@@ -1863,12 +1863,12 @@
    "auto": true,
    "added": 1793455300.578909,
    "gain": 2,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408519.5040607,
-    "msg": "236 guide channels, 14460 upcoming shows",
+    "time": 1798414007.9081292,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798623000
    }
   },
@@ -1881,12 +1881,12 @@
    "auto": true,
    "added": 1793455303.0284421,
    "gain": 1,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408520.5279558,
-    "msg": "227 guide channels, 12374 upcoming shows",
+    "time": 1798414009.002893,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798602300
    }
   },
@@ -1903,8 +1903,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408520.7517853,
-    "msg": "130 guide channels, 3504 upcoming shows",
+    "time": 1798414009.256066,
+    "msg": "130 guide channels, 3371 upcoming shows",
     "until": 1798581600
    }
   },
@@ -1917,12 +1917,12 @@
    "auto": true,
    "added": 1793467618.428289,
    "gain": 4,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408533.506565,
-    "msg": "3247 guide channels, 280368 upcoming shows",
+    "time": 1798414023.954897,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1811541600
    }
   },
@@ -1939,9 +1939,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408536.8173234,
-    "msg": "1276 guide channels, 35615 upcoming shows",
-    "until": 1799581500
+    "time": 1798414027.8319244,
+    "msg": "1256 guide channels, 37360 upcoming shows",
+    "until": 1798702200
    }
   },
   {
@@ -1957,8 +1957,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408538.4874887,
-    "msg": "362 guide channels, 19831 upcoming shows",
+    "time": 1798414029.7954202,
+    "msg": "362 guide channels, 19016 upcoming shows",
     "until": 1798608600
    }
   },
@@ -1975,8 +1975,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408547.539666,
-    "msg": "1789 guide channels, 48069 upcoming shows",
+    "time": 1798414040.8543754,
+    "msg": "1789 guide channels, 45857 upcoming shows",
     "until": 1800220253
    }
   },
@@ -1989,12 +1989,12 @@
    "auto": true,
    "added": 1793521150.4778976,
    "gain": 12,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408549.9654653,
-    "msg": "517 guide channels, 36457 upcoming shows",
+    "time": 1798414043.6427763,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798945200
    }
   },
@@ -2007,12 +2007,12 @@
    "auto": true,
    "added": 1793608054.8658338,
    "gain": 4,
-   "fails": 2,
+   "fails": 3,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": false,
-    "time": 1798408552.5863237,
-    "msg": "1023 guide channels, 0 upcoming shows - OUT OF DATE, not used",
+    "time": 1798414046.8742468,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 0
    }
   },
@@ -2025,12 +2025,12 @@
    "auto": true,
    "added": 1793703798.4627178,
    "gain": 48,
-   "fails": 5,
+   "fails": 6,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": false,
-    "time": 1798408552.6031516,
-    "msg": "708 guide channels, 0 upcoming shows - OUT OF DATE, not used",
+    "time": 1798414046.89434,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 0
    }
   },
@@ -2043,12 +2043,12 @@
    "auto": true,
    "added": 1793703804.9769611,
    "gain": 11,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408560.921929,
-    "msg": "1852 guide channels, 138249 upcoming shows",
+    "time": 1798414056.870228,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798963200
    }
   },
@@ -2061,12 +2061,12 @@
    "auto": true,
    "added": 1793703815.868178,
    "gain": 2,
-   "fails": 4,
+   "fails": 5,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": false,
-    "time": 1798408563.5556183,
-    "msg": "574 guide channels, 0 upcoming shows - OUT OF DATE, not used",
+    "time": 1798414060.0556953,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 0
    }
   },
@@ -2083,8 +2083,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408579.488749,
-    "msg": "2594 guide channels, 139099 upcoming shows",
+    "time": 1798414081.724323,
+    "msg": "2594 guide channels, 135547 upcoming shows",
     "until": 1798696800
    }
   },
@@ -2097,12 +2097,12 @@
    "auto": true,
    "added": 1793890361.2965753,
    "gain": 16,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408580.8458104,
-    "msg": "359 guide channels, 17507 upcoming shows",
+    "time": 1798414083.2883334,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798617600
    }
   },
@@ -2119,8 +2119,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408584.636659,
-    "msg": "1038 guide channels, 84576 upcoming shows",
+    "time": 1798414087.6519892,
+    "msg": "1038 guide channels, 82882 upcoming shows",
     "until": 1799625600
    }
   },
@@ -2137,8 +2137,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408584.769358,
-    "msg": "27 guide channels, 1466 upcoming shows",
+    "time": 1798414087.8052201,
+    "msg": "27 guide channels, 1439 upcoming shows",
     "until": 1798671600
    }
   },
@@ -2151,12 +2151,12 @@
    "auto": true,
    "added": 1793979267.5282795,
    "gain": 45,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408585.344005,
-    "msg": "385 guide channels, 7646 upcoming shows",
+    "time": 1798414088.4279847,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798972200
    }
   },
@@ -2173,8 +2173,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408586.0818772,
-    "msg": "122 guide channels, 11508 upcoming shows",
+    "time": 1798414089.288352,
+    "msg": "122 guide channels, 11345 upcoming shows",
     "until": 1798866000
    }
   },
@@ -2191,8 +2191,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408586.6634078,
-    "msg": "466 guide channels, 5795 upcoming shows",
+    "time": 1798414089.9187872,
+    "msg": "466 guide channels, 4876 upcoming shows",
     "until": 1798466400
    }
   },
@@ -2209,8 +2209,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408586.9326596,
-    "msg": "116 guide channels, 5368 upcoming shows",
+    "time": 1798414090.2152236,
+    "msg": "116 guide channels, 5175 upcoming shows",
     "until": 1798573680
    }
   },
@@ -2223,12 +2223,12 @@
    "auto": true,
    "added": 1794076096.8713703,
    "gain": 5,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408587.1613681,
-    "msg": "173 guide channels, 3596 upcoming shows",
+    "time": 1798414090.457532,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798739700
    }
   },
@@ -2245,8 +2245,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408634.1270878,
-    "msg": "5562 guide channels, 466353 upcoming shows",
+    "time": 1798414147.7168226,
+    "msg": "5562 guide channels, 456586 upcoming shows",
     "until": 1811556000
    }
   },
@@ -2259,11 +2259,11 @@
    "auto": true,
    "added": 1794216860.278644,
    "gain": 22,
-   "fails": 2,
+   "fails": 3,
    "st": {
     "ok": true,
     "fresh": false,
-    "time": 1798408635.2511475,
+    "time": 1798414149.0875938,
     "msg": "569 guide channels, 0 upcoming shows - OUT OF DATE, not used",
     "until": 0
    }
@@ -2277,12 +2277,12 @@
    "auto": true,
    "added": 1794263464.4035566,
    "gain": 18,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408638.861777,
-    "msg": "431 guide channels, 61791 upcoming shows",
+    "time": 1798414153.2370322,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799019480
    }
   },
@@ -2299,8 +2299,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408638.9717693,
-    "msg": "13 guide channels, 896 upcoming shows",
+    "time": 1798414153.366275,
+    "msg": "13 guide channels, 859 upcoming shows",
     "until": 1798573132
    }
   },
@@ -2317,8 +2317,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408640.6396494,
-    "msg": "263 guide channels, 29743 upcoming shows",
+    "time": 1798414155.3037448,
+    "msg": "263 guide channels, 29343 upcoming shows",
     "until": 1798903800
    }
   },
@@ -2335,8 +2335,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408640.7226229,
-    "msg": "48 guide channels, 1005 upcoming shows",
+    "time": 1798414155.4050803,
+    "msg": "48 guide channels, 1196 upcoming shows",
     "until": 1798650000
    }
   },
@@ -2349,12 +2349,12 @@
    "auto": true,
    "added": 1794354793.0307288,
    "gain": 6,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408641.3832476,
-    "msg": "125 guide channels, 16108 upcoming shows",
+    "time": 1798414156.1791737,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799002809
    }
   },
@@ -2367,12 +2367,12 @@
    "auto": true,
    "added": 1794354794.4506528,
    "gain": 2,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408641.6217756,
-    "msg": "105 guide channels, 2373 upcoming shows",
+    "time": 1798414156.452683,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798502400
    }
   },
@@ -2385,12 +2385,12 @@
    "auto": true,
    "added": 1794448334.9147506,
    "gain": 12,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408644.8750749,
-    "msg": "1711 guide channels, 53499 upcoming shows",
+    "time": 1798414160.0805242,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798610160
    }
   },
@@ -2407,8 +2407,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408645.8406126,
-    "msg": "196 guide channels, 11609 upcoming shows",
+    "time": 1798414161.1991699,
+    "msg": "196 guide channels, 11265 upcoming shows",
     "until": 1798607700
    }
   },
@@ -2425,9 +2425,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408646.392403,
-    "msg": "117 guide channels, 9144 upcoming shows",
-    "until": 1798642800
+    "time": 1798414161.8553808,
+    "msg": "117 guide channels, 10397 upcoming shows",
+    "until": 1798682864
    }
   },
   {
@@ -2443,9 +2443,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408646.5739458,
-    "msg": "131 guide channels, 1333 upcoming shows",
-    "until": 1798457400
+    "time": 1798414162.1319623,
+    "msg": "131 guide channels, 2772 upcoming shows",
+    "until": 1798480800
    }
   },
   {
@@ -2457,12 +2457,12 @@
    "auto": true,
    "added": 1794448354.7803998,
    "gain": 3,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
-    "fresh": true,
-    "time": 1798408646.628582,
-    "msg": "197 guide channels, 8 upcoming shows",
+    "ok": false,
+    "fresh": false,
+    "time": 1798414162.423883,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 0
    }
   },
@@ -2479,8 +2479,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408648.1479313,
-    "msg": "244 guide channels, 4489 upcoming shows",
+    "time": 1798414164.7541502,
+    "msg": "244 guide channels, 4078 upcoming shows",
     "until": 1798513200
    }
   },
@@ -2493,12 +2493,12 @@
    "auto": true,
    "added": 1794540961.6883025,
    "gain": 12,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408651.558926,
-    "msg": "416 guide channels, 68039 upcoming shows",
+    "time": 1798414169.049594,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798934400
    }
   },
@@ -2515,8 +2515,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408652.3266296,
-    "msg": "143 guide channels, 9391 upcoming shows",
+    "time": 1798414169.93398,
+    "msg": "143 guide channels, 9151 upcoming shows",
     "until": 1798681800
    }
   },
@@ -2529,12 +2529,12 @@
    "auto": true,
    "added": 1794587809.762367,
    "gain": 8,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408656.0398512,
-    "msg": "84 guide channels, 54303 upcoming shows",
+    "time": 1798414175.2212822,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1802595900
    }
   },
@@ -2551,8 +2551,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408656.21278,
-    "msg": "45 guide channels, 2902 upcoming shows",
+    "time": 1798414175.4306092,
+    "msg": "45 guide channels, 2819 upcoming shows",
     "until": 1798614000
    }
   },
@@ -2565,12 +2565,12 @@
    "auto": true,
    "added": 1794637772.6871548,
    "gain": 4,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408656.3602264,
-    "msg": "35 guide channels, 2353 upcoming shows",
+    "time": 1798414175.5945976,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798617600
    }
   },
@@ -2583,12 +2583,12 @@
    "auto": true,
    "added": 1794637776.2367742,
    "gain": 5,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408657.3467228,
-    "msg": "210 guide channels, 14695 upcoming shows",
+    "time": 1798414176.6937418,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798586040
    }
   },
@@ -2605,8 +2605,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408658.8261168,
-    "msg": "150 guide channels, 22627 upcoming shows",
+    "time": 1798414178.3996937,
+    "msg": "150 guide channels, 22407 upcoming shows",
     "until": 1798945200
    }
   },
@@ -2623,8 +2623,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408659.9970484,
-    "msg": "166 guide channels, 20330 upcoming shows",
+    "time": 1798414179.7958028,
+    "msg": "166 guide channels, 20106 upcoming shows",
     "until": 1798952400
    }
   },
@@ -2641,8 +2641,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408692.1620526,
-    "msg": "20676 guide channels, 542842 upcoming shows",
+    "time": 1798414216.081766,
+    "msg": "20676 guide channels, 519252 upcoming shows",
     "until": 1799002200
    }
   },
@@ -2659,8 +2659,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408708.253878,
-    "msg": "7773 guide channels, 301062 upcoming shows",
+    "time": 1798414234.2800052,
+    "msg": "7773 guide channels, 292216 upcoming shows",
     "until": 1798695000
    }
   },
@@ -2677,8 +2677,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408709.4524865,
-    "msg": "256 guide channels, 13600 upcoming shows",
+    "time": 1798414235.6458628,
+    "msg": "256 guide channels, 13224 upcoming shows",
     "until": 1798614000
    }
   },
@@ -2695,8 +2695,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408711.4263244,
-    "msg": "402 guide channels, 13686 upcoming shows",
+    "time": 1798414238.0082324,
+    "msg": "402 guide channels, 12795 upcoming shows",
     "until": 1798558140
    }
   },
@@ -2713,9 +2713,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408712.5183535,
-    "msg": "52 guide channels, 11822 upcoming shows",
-    "until": 1799279700
+    "time": 1798414239.32609,
+    "msg": "52 guide channels, 12094 upcoming shows",
+    "until": 1799279400
    }
   },
   {
@@ -2731,8 +2731,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408718.112263,
-    "msg": "531 guide channels, 48471 upcoming shows",
+    "time": 1798414245.8765612,
+    "msg": "531 guide channels, 47010 upcoming shows",
     "until": 1798779600
    }
   },
@@ -2745,12 +2745,12 @@
    "auto": true,
    "added": 1794900695.129341,
    "gain": 60,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408737.7154973,
-    "msg": "3172 guide channels, 141387 upcoming shows",
+    "time": 1798414268.9862342,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798952400
    }
   },
@@ -2767,8 +2767,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408744.9306138,
-    "msg": "4484 guide channels, 15990 upcoming shows",
+    "time": 1798414278.4480643,
+    "msg": "4484 guide channels, 12221 upcoming shows",
     "until": 1798495200
    }
   },
@@ -2785,8 +2785,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408764.7917094,
-    "msg": "3172 guide channels, 154818 upcoming shows",
+    "time": 1798414307.3373964,
+    "msg": "3172 guide channels, 152225 upcoming shows",
     "until": 1798957740
    }
   },
@@ -2803,8 +2803,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408765.7458842,
-    "msg": "258 guide channels, 20304 upcoming shows",
+    "time": 1798414308.7714407,
+    "msg": "258 guide channels, 19757 upcoming shows",
     "until": 1798905600
    }
   },
@@ -2821,8 +2821,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408766.0154438,
-    "msg": "105 guide channels, 2912 upcoming shows",
+    "time": 1798414309.1316524,
+    "msg": "105 guide channels, 2747 upcoming shows",
     "until": 1798610023
    }
   },
@@ -2835,12 +2835,12 @@
    "auto": true,
    "added": 1795463163.6499097,
    "gain": 28,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408767.7002478,
-    "msg": "322 guide channels, 15556 upcoming shows",
+    "time": 1798414311.250237,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798862916
    }
   },
@@ -2857,8 +2857,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408767.7486198,
-    "msg": "129 guide channels, 4 upcoming shows",
+    "time": 1798414311.3086188,
+    "msg": "129 guide channels, 2 upcoming shows",
     "until": 0
    }
   },
@@ -2875,8 +2875,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408768.0504863,
-    "msg": "261 guide channels, 4842 upcoming shows",
+    "time": 1798414311.7580118,
+    "msg": "261 guide channels, 4699 upcoming shows",
     "until": 1798635600
    }
   },
@@ -2893,8 +2893,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408768.604083,
-    "msg": "130 guide channels, 6333 upcoming shows",
+    "time": 1798414313.135132,
+    "msg": "130 guide channels, 6105 upcoming shows",
     "until": 1798599600
    }
   },
@@ -2911,8 +2911,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408795.8205707,
-    "msg": "8847 guide channels, 529288 upcoming shows",
+    "time": 1798414345.64943,
+    "msg": "8847 guide channels, 519704 upcoming shows",
     "until": 1799010000
    }
   },
@@ -2925,12 +2925,12 @@
    "auto": true,
    "added": 1795835287.4108815,
    "gain": 2,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408796.8496542,
-    "msg": "657 guide channels, 16308 upcoming shows",
+    "time": 1798414347.0312357,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798876800
    }
   },
@@ -2947,8 +2947,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408797.3383453,
-    "msg": "150 guide channels, 4508 upcoming shows",
+    "time": 1798414347.5750463,
+    "msg": "150 guide channels, 4270 upcoming shows",
     "until": 1798508400
    }
   },
@@ -2965,8 +2965,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408797.7122,
-    "msg": "166 guide channels, 3840 upcoming shows",
+    "time": 1798414347.9929807,
+    "msg": "166 guide channels, 3602 upcoming shows",
     "until": 1798511400
    }
   },
@@ -2983,9 +2983,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408798.7172976,
-    "msg": "52 guide channels, 11820 upcoming shows",
-    "until": 1799279700
+    "time": 1798414349.385454,
+    "msg": "52 guide channels, 12093 upcoming shows",
+    "until": 1799279400
    }
   },
   {
@@ -3001,8 +3001,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408813.6210592,
-    "msg": "1225 guide channels, 127860 upcoming shows",
+    "time": 1798414368.3512805,
+    "msg": "1225 guide channels, 126085 upcoming shows",
     "until": 1799582400
    }
   },
@@ -3019,8 +3019,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408824.0564723,
-    "msg": "1225 guide channels, 108633 upcoming shows",
+    "time": 1798414380.3924265,
+    "msg": "1225 guide channels, 107485 upcoming shows",
     "until": 1798983900
    }
   },
@@ -3033,12 +3033,12 @@
    "auto": true,
    "added": 1796109400.1692812,
    "gain": 24,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408827.6670995,
-    "msg": "534 guide channels, 39373 upcoming shows",
+    "time": 1798414384.644231,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798849800
    }
   },
@@ -3051,12 +3051,12 @@
    "auto": true,
    "added": 1796468407.588215,
    "gain": 26,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408828.8514304,
-    "msg": "330 guide channels, 25404 upcoming shows",
+    "time": 1798414385.9963417,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1801980000
    }
   },
@@ -3073,8 +3073,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408830.8690739,
-    "msg": "461 guide channels, 25731 upcoming shows",
+    "time": 1798414388.4880185,
+    "msg": "461 guide channels, 25105 upcoming shows",
     "until": 1798617599
    }
   },
@@ -3091,8 +3091,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408831.1774576,
-    "msg": "75 guide channels, 5124 upcoming shows",
+    "time": 1798414388.9261167,
+    "msg": "75 guide channels, 5049 upcoming shows",
     "until": 1798948800
    }
   },
@@ -3109,8 +3109,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408834.1523848,
-    "msg": "642 guide channels, 45821 upcoming shows",
+    "time": 1798414393.2608495,
+    "msg": "642 guide channels, 44763 upcoming shows",
     "until": 1798959600
    }
   },
@@ -3127,8 +3127,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408835.5017343,
-    "msg": "343 guide channels, 18518 upcoming shows",
+    "time": 1798414394.8374119,
+    "msg": "343 guide channels, 18016 upcoming shows",
     "until": 1798635600
    }
   },
@@ -3145,8 +3145,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408835.864096,
-    "msg": "64 guide channels, 5300 upcoming shows",
+    "time": 1798414395.259834,
+    "msg": "64 guide channels, 5134 upcoming shows",
     "until": 1798681500
    }
   },
@@ -3163,8 +3163,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408837.825984,
-    "msg": "433 guide channels, 32488 upcoming shows",
+    "time": 1798414397.5341954,
+    "msg": "433 guide channels, 31872 upcoming shows",
     "until": 1798954200
    }
   },
@@ -3181,8 +3181,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408840.3545442,
-    "msg": "324 guide channels, 44101 upcoming shows",
+    "time": 1798414400.5043912,
+    "msg": "324 guide channels, 43566 upcoming shows",
     "until": 1798952400
    }
   },
@@ -3199,8 +3199,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408840.9049506,
-    "msg": "178 guide channels, 9119 upcoming shows",
+    "time": 1798414401.1154387,
+    "msg": "178 guide channels, 8789 upcoming shows",
     "until": 1798556400
    }
   },
@@ -3213,12 +3213,12 @@
    "auto": true,
    "added": 1796737723.339177,
    "gain": 12,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408841.2462683,
-    "msg": "82 guide channels, 5692 upcoming shows",
+    "time": 1798414401.606188,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798667700
    }
   },
@@ -3235,8 +3235,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408843.9091449,
-    "msg": "320 guide channels, 44466 upcoming shows",
+    "time": 1798414404.6760466,
+    "msg": "320 guide channels, 43924 upcoming shows",
     "until": 1798954200
    }
   },
@@ -3249,12 +3249,12 @@
    "auto": true,
    "added": 1797004945.9015946,
    "gain": 2,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408844.0248184,
-    "msg": "26 guide channels, 1886 upcoming shows",
+    "time": 1798414404.8091133,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798668000
    }
   },
@@ -3271,8 +3271,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408844.971699,
-    "msg": "387 guide channels, 10622 upcoming shows",
+    "time": 1798414405.8823032,
+    "msg": "387 guide channels, 10153 upcoming shows",
     "until": 1798596000
    }
   },
@@ -3289,8 +3289,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408848.112023,
-    "msg": "1401 guide channels, 33845 upcoming shows",
+    "time": 1798414409.558488,
+    "msg": "1401 guide channels, 31796 upcoming shows",
     "until": 1798563600
    }
   },
@@ -3303,12 +3303,12 @@
    "auto": true,
    "added": 1797073806.0717964,
    "gain": 37,
-   "fails": 2,
+   "fails": 3,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": false,
-    "time": 1798408849.2258594,
-    "msg": "481 guide channels, 0 upcoming shows - OUT OF DATE, not used",
+    "time": 1798414411.0158768,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 0
    }
   },
@@ -3325,9 +3325,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408849.4722698,
-    "msg": "78 guide channels, 3668 upcoming shows",
-    "until": 1798648200
+    "time": 1798414411.299537,
+    "msg": "78 guide channels, 3698 upcoming shows",
+    "until": 1798673400
    }
   },
   {
@@ -3339,12 +3339,12 @@
    "auto": true,
    "added": 1797094012.8613026,
    "gain": 6,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408851.58196,
-    "msg": "401 guide channels, 10464 upcoming shows",
+    "time": 1798414413.9080987,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798607100
    }
   },
@@ -3361,8 +3361,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408852.7982333,
-    "msg": "218 guide channels, 19508 upcoming shows",
+    "time": 1798414415.2786572,
+    "msg": "218 guide channels, 19297 upcoming shows",
     "until": 1798837140
    }
   },
@@ -3375,11 +3375,11 @@
    "auto": true,
    "added": 1797181262.9881177,
    "gain": 8,
-   "fails": 41,
+   "fails": 42,
    "st": {
     "ok": true,
     "fresh": false,
-    "time": 1798408855.5805478,
+    "time": 1798414418.9045212,
     "msg": "1488 guide channels, 0 upcoming shows - OUT OF DATE, not used",
     "until": 0
    }
@@ -3393,12 +3393,12 @@
    "auto": true,
    "added": 1797181291.6573591,
    "gain": 25,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408859.8858676,
-    "msg": "1033 guide channels, 75005 upcoming shows",
+    "time": 1798414423.9653723,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798790400
    }
   },
@@ -3415,8 +3415,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408860.6998987,
-    "msg": "125 guide channels, 15130 upcoming shows",
+    "time": 1798414425.0556273,
+    "msg": "125 guide channels, 15731 upcoming shows",
     "until": 1798952400
    }
   },
@@ -3429,12 +3429,12 @@
    "auto": true,
    "added": 1797268013.8791173,
    "gain": 384,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408890.0445938,
-    "msg": "46778 guide channels, 516668 upcoming shows",
+    "time": 1798414458.095142,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798635600
    }
   },
@@ -3447,12 +3447,12 @@
    "auto": true,
    "added": 1797268048.8061728,
    "gain": 26,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408895.5510743,
-    "msg": "2522 guide channels, 77526 upcoming shows",
+    "time": 1798414464.3137522,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798605600
    }
   },
@@ -3469,8 +3469,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408895.900262,
-    "msg": "63 guide channels, 5741 upcoming shows",
+    "time": 1798414464.7158701,
+    "msg": "63 guide channels, 5653 upcoming shows",
     "until": 1798848000
    }
   },
@@ -3487,8 +3487,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408897.0466683,
-    "msg": "224 guide channels, 9677 upcoming shows",
+    "time": 1798414466.0668862,
+    "msg": "224 guide channels, 9517 upcoming shows",
     "until": 1798937400
    }
   },
@@ -3505,8 +3505,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408897.2811162,
-    "msg": "48 guide channels, 3307 upcoming shows",
+    "time": 1798414466.3337011,
+    "msg": "48 guide channels, 3171 upcoming shows",
     "until": 1798930740
    }
   },
@@ -3519,12 +3519,12 @@
    "auto": true,
    "added": 1797454391.9979806,
    "gain": 3,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408897.3494854,
-    "msg": "9 guide channels, 1084 upcoming shows",
+    "time": 1798414466.4128041,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798525799
    }
   },
@@ -3541,8 +3541,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408984.4104898,
-    "msg": "16691 guide channels, 1490348 upcoming shows",
+    "time": 1798414567.3078368,
+    "msg": "16691 guide channels, 1464455 upcoming shows",
     "until": 1799060400
    }
   },
@@ -3559,8 +3559,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798408984.7773488,
-    "msg": "195 guide channels, 2236 upcoming shows",
+    "time": 1798414567.7427669,
+    "msg": "195 guide channels, 1979 upcoming shows",
     "until": 1798473600
    }
   },
@@ -3573,12 +3573,12 @@
    "auto": true,
    "added": 1797644415.5810232,
    "gain": 27,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408988.7298627,
-    "msg": "1187 guide channels, 57959 upcoming shows",
+    "time": 1798414572.3261404,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798729200
    }
   },
@@ -3591,12 +3591,12 @@
    "auto": true,
    "added": 1797644444.8740785,
    "gain": 4,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408989.9171085,
-    "msg": "129 guide channels, 13474 upcoming shows",
+    "time": 1798414573.7157233,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798677000
    }
   },
@@ -3609,12 +3609,12 @@
    "auto": true,
    "added": 1797738121.1199334,
    "gain": 16,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408993.0424411,
-    "msg": "325 guide channels, 59118 upcoming shows",
+    "time": 1798414577.2931187,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799060400
    }
   },
@@ -3627,12 +3627,12 @@
    "auto": true,
    "added": 1797738126.5091095,
    "gain": 4,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408995.2392097,
-    "msg": "192 guide channels, 32563 upcoming shows",
+    "time": 1798414579.7915862,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799040600
    }
   },
@@ -3645,12 +3645,12 @@
    "auto": true,
    "added": 1797738133.5012739,
    "gain": 3,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798408999.9665568,
-    "msg": "466 guide channels, 93754 upcoming shows",
+    "time": 1798414585.9136407,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799049600
    }
   },
@@ -3667,8 +3667,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409002.2668889,
-    "msg": "191 guide channels, 39256 upcoming shows",
+    "time": 1798414589.0321066,
+    "msg": "191 guide channels, 38961 upcoming shows",
     "until": 1799047800
    }
   },
@@ -3681,12 +3681,12 @@
    "auto": true,
    "added": 1797738145.719364,
    "gain": 8,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409004.8935835,
-    "msg": "340 guide channels, 33588 upcoming shows",
+    "time": 1798414592.0869846,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799028000
    }
   },
@@ -3699,12 +3699,12 @@
    "auto": true,
    "added": 1797738150.6627157,
    "gain": 0,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409006.7136774,
-    "msg": "193 guide channels, 21418 upcoming shows",
+    "time": 1798414594.167405,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799024400
    }
   },
@@ -3721,8 +3721,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409012.0722094,
-    "msg": "2107 guide channels, 58109 upcoming shows",
+    "time": 1798414600.059571,
+    "msg": "2107 guide channels, 53459 upcoming shows",
     "until": 1799020800
    }
   },
@@ -3735,13 +3735,13 @@
    "auto": true,
    "added": 1797738162.848258,
    "gain": 8,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409012.2436473,
-    "msg": "150 guide channels, 265 upcoming shows",
-    "until": 1798424400
+    "time": 1798414600.2499464,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
+    "until": 0
    }
   },
   {
@@ -3753,13 +3753,13 @@
    "auto": true,
    "added": 1797738163.4577148,
    "gain": 1,
-   "fails": 0,
+   "fails": 1,
    "st": {
     "ok": true,
-    "fresh": true,
-    "time": 1798409012.3687162,
-    "msg": "166 guide channels, 262 upcoming shows",
-    "until": 1798420740
+    "fresh": false,
+    "time": 1798414600.3899872,
+    "msg": "166 guide channels, 53 upcoming shows - OUT OF DATE, not used",
+    "until": 0
    }
   },
   {
@@ -3771,12 +3771,12 @@
    "auto": true,
    "added": 1797833060.4207218,
    "gain": 1,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409013.037915,
-    "msg": "187 guide channels, 5186 upcoming shows",
+    "time": 1798414601.159919,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798495200
    }
   },
@@ -3789,12 +3789,12 @@
    "auto": true,
    "added": 1797833062.8826058,
    "gain": 6,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409014.5443122,
-    "msg": "343 guide channels, 28332 upcoming shows",
+    "time": 1798414602.8716178,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798722000
    }
   },
@@ -3807,12 +3807,12 @@
    "auto": true,
    "added": 1797833069.476309,
    "gain": 9,
-   "fails": 20,
+   "fails": 21,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": false,
-    "time": 1798409016.6827047,
-    "msg": "633 guide channels, 0 upcoming shows - OUT OF DATE, not used",
+    "time": 1798414605.4617412,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 0
    }
   },
@@ -3825,11 +3825,11 @@
    "auto": true,
    "added": 1797833078.9028664,
    "gain": 1,
-   "fails": 10,
+   "fails": 11,
    "st": {
     "ok": true,
     "fresh": false,
-    "time": 1798409018.0203414,
+    "time": 1798414607.1439106,
     "msg": "711 guide channels, 0 upcoming shows - OUT OF DATE, not used",
     "until": 0
    }
@@ -3843,11 +3843,11 @@
    "auto": true,
    "added": 1797833091.7991445,
    "gain": 7,
-   "fails": 21,
+   "fails": 22,
    "st": {
     "ok": true,
     "fresh": false,
-    "time": 1798409018.1332989,
+    "time": 1798414607.2808533,
     "msg": "905 guide channels, 0 upcoming shows - OUT OF DATE, not used",
     "until": 0
    }
@@ -3865,8 +3865,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409020.1719024,
-    "msg": "191 guide channels, 30598 upcoming shows",
+    "time": 1798414609.6028543,
+    "msg": "191 guide channels, 30228 upcoming shows",
     "until": 1798867800
    }
   },
@@ -3879,12 +3879,12 @@
    "auto": true,
    "added": 1797923611.8691764,
    "gain": 18,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409022.2665923,
-    "msg": "162 guide channels, 39851 upcoming shows",
+    "time": 1798414612.0700047,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1799052780
    }
   },
@@ -3901,8 +3901,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409023.6495087,
-    "msg": "816 guide channels, 23520 upcoming shows",
+    "time": 1798414613.6323442,
+    "msg": "812 guide channels, 22681 upcoming shows",
     "until": 1798588800
    }
   },
@@ -3915,12 +3915,12 @@
    "auto": true,
    "added": 1797923616.5637147,
    "gain": 5,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409024.0326633,
-    "msg": "254 guide channels, 1853 upcoming shows",
+    "time": 1798414614.085112,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798464660
    }
   },
@@ -3933,12 +3933,12 @@
    "auto": true,
    "added": 1798010179.9445553,
    "gain": 72,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409026.86358,
-    "msg": "674 guide channels, 6014 upcoming shows",
+    "time": 1798414618.5754254,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798520400
    }
   },
@@ -3955,8 +3955,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409028.534354,
-    "msg": "178 guide channels, 22277 upcoming shows",
+    "time": 1798414620.6454453,
+    "msg": "178 guide channels, 21862 upcoming shows",
     "until": 1798880400
    }
   },
@@ -3969,12 +3969,12 @@
    "auto": true,
    "added": 1798010203.3783555,
    "gain": 22,
-   "fails": 10,
+   "fails": 11,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": false,
-    "time": 1798409029.8294919,
-    "msg": "515 guide channels, 0 upcoming shows - OUT OF DATE, not used",
+    "time": 1798414622.20854,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 0
    }
   },
@@ -3991,8 +3991,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409030.0310616,
-    "msg": "37 guide channels, 3702 upcoming shows",
+    "time": 1798414622.4409714,
+    "msg": "37 guide channels, 3636 upcoming shows",
     "until": 1798930800
    }
   },
@@ -4009,8 +4009,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409032.9296105,
-    "msg": "399 guide channels, 53460 upcoming shows",
+    "time": 1798414625.8329322,
+    "msg": "399 guide channels, 52906 upcoming shows",
     "until": 1799020800
    }
   },
@@ -4027,8 +4027,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409032.947482,
-    "msg": "6 guide channels, 210 upcoming shows",
+    "time": 1798414625.8534014,
+    "msg": "6 guide channels, 196 upcoming shows",
     "until": 1798597800
    }
   },
@@ -4045,8 +4045,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409033.201999,
-    "msg": "37 guide channels, 4418 upcoming shows",
+    "time": 1798414626.1587965,
+    "msg": "37 guide channels, 4322 upcoming shows",
     "until": 1798932600
    }
   },
@@ -4063,8 +4063,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409033.4308183,
-    "msg": "192 guide channels, 4991 upcoming shows",
+    "time": 1798414626.4489114,
+    "msg": "192 guide channels, 4970 upcoming shows",
     "until": 1798929900
    }
   },
@@ -4081,8 +4081,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409034.2460282,
-    "msg": "101 guide channels, 12476 upcoming shows",
+    "time": 1798414627.4222465,
+    "msg": "101 guide channels, 12321 upcoming shows",
     "until": 1798954200
    }
   },
@@ -4099,8 +4099,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409034.3696136,
-    "msg": "38 guide channels, 2318 upcoming shows",
+    "time": 1798414627.56591,
+    "msg": "38 guide channels, 2280 upcoming shows",
     "until": 1798932600
    }
   },
@@ -4117,8 +4117,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409036.5760193,
-    "msg": "729 guide channels, 33353 upcoming shows",
+    "time": 1798414630.1836421,
+    "msg": "729 guide channels, 32841 upcoming shows",
     "until": 1798884600
    }
   },
@@ -4131,12 +4131,12 @@
    "auto": true,
    "added": 1798101509.265999,
    "gain": 1,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409038.9763782,
-    "msg": "527 guide channels, 35847 upcoming shows",
+    "time": 1798414632.925327,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798594200
    }
   },
@@ -4153,8 +4153,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409039.1856556,
-    "msg": "96 guide channels, 3388 upcoming shows",
+    "time": 1798414633.1663165,
+    "msg": "96 guide channels, 3248 upcoming shows",
     "until": 1798932600
    }
   },
@@ -4167,12 +4167,12 @@
    "auto": true,
    "added": 1798101527.8869703,
    "gain": 55,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409042.8654284,
-    "msg": "1022 guide channels, 56086 upcoming shows",
+    "time": 1798414637.641176,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798747200
    }
   },
@@ -4185,12 +4185,12 @@
    "auto": true,
    "added": 1798101544.0037446,
    "gain": 5,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409044.3955116,
-    "msg": "540 guide channels, 24528 upcoming shows",
+    "time": 1798414639.4405715,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798743600
    }
   },
@@ -4207,8 +4207,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409051.790849,
-    "msg": "1181 guide channels, 124409 upcoming shows",
+    "time": 1798414649.3346002,
+    "msg": "1181 guide channels, 123293 upcoming shows",
     "until": 1801036800
    }
   },
@@ -4221,12 +4221,12 @@
    "auto": true,
    "added": 1798197617.98629,
    "gain": 10,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409053.2840652,
-    "msg": "110 guide channels, 28638 upcoming shows",
+    "time": 1798414651.0456269,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798853100
    }
   },
@@ -4243,8 +4243,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409054.5846825,
-    "msg": "138 guide channels, 11446 upcoming shows",
+    "time": 1798414652.5379632,
+    "msg": "138 guide channels, 11150 upcoming shows",
     "until": 1798614000
    }
   },
@@ -4261,8 +4261,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409056.3155339,
-    "msg": "280 guide channels, 30184 upcoming shows",
+    "time": 1798414654.5380068,
+    "msg": "280 guide channels, 29830 upcoming shows",
     "until": 1798875000
    }
   },
@@ -4279,8 +4279,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409057.6873019,
-    "msg": "192 guide channels, 22747 upcoming shows",
+    "time": 1798414656.1936774,
+    "msg": "192 guide channels, 22444 upcoming shows",
     "until": 1798858800
    }
   },
@@ -4297,8 +4297,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409058.2939894,
-    "msg": "175 guide channels, 12048 upcoming shows",
+    "time": 1798414656.8995132,
+    "msg": "175 guide channels, 11749 upcoming shows",
     "until": 1798940460
    }
   },
@@ -4315,8 +4315,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409059.1528103,
-    "msg": "165 guide channels, 14023 upcoming shows",
+    "time": 1798414657.9089873,
+    "msg": "165 guide channels, 13825 upcoming shows",
     "until": 1798939080
    }
   },
@@ -4333,8 +4333,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409060.5260563,
-    "msg": "216 guide channels, 24512 upcoming shows",
+    "time": 1798414659.7809157,
+    "msg": "216 guide channels, 24244 upcoming shows",
     "until": 1798875000
    }
   },
@@ -4351,8 +4351,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409061.8683374,
-    "msg": "277 guide channels, 21505 upcoming shows",
+    "time": 1798414661.345258,
+    "msg": "277 guide channels, 21112 upcoming shows",
     "until": 1798939080
    }
   },
@@ -4369,8 +4369,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409062.3569767,
-    "msg": "331 guide channels, 3125 upcoming shows",
+    "time": 1798414661.9074452,
+    "msg": "331 guide channels, 2674 upcoming shows",
     "until": 1798875000
    }
   },
@@ -4387,8 +4387,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409063.3167512,
-    "msg": "214 guide channels, 16496 upcoming shows",
+    "time": 1798414663.0224502,
+    "msg": "214 guide channels, 16213 upcoming shows",
     "until": 1798934340
    }
   },
@@ -4405,8 +4405,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409063.796784,
-    "msg": "240 guide channels, 8543 upcoming shows",
+    "time": 1798414663.5714128,
+    "msg": "240 guide channels, 8383 upcoming shows",
     "until": 1798931100
    }
   },
@@ -4423,8 +4423,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409065.683243,
-    "msg": "265 guide channels, 33598 upcoming shows",
+    "time": 1798414665.7904758,
+    "msg": "265 guide channels, 33210 upcoming shows",
     "until": 1798875000
    }
   },
@@ -4441,8 +4441,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409065.7751555,
-    "msg": "66 guide channels, 1789 upcoming shows",
+    "time": 1798414665.8974319,
+    "msg": "66 guide channels, 1773 upcoming shows",
     "until": 1798851600
    }
   },
@@ -4459,8 +4459,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409066.752476,
-    "msg": "124 guide channels, 16108 upcoming shows",
+    "time": 1798414667.0346675,
+    "msg": "124 guide channels, 15892 upcoming shows",
     "until": 1798929000
    }
   },
@@ -4477,8 +4477,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409068.889818,
-    "msg": "476 guide channels, 32400 upcoming shows",
+    "time": 1798414669.542166,
+    "msg": "476 guide channels, 31630 upcoming shows",
     "until": 1798932600
    }
   },
@@ -4495,8 +4495,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409070.2373955,
-    "msg": "212 guide channels, 23659 upcoming shows",
+    "time": 1798414671.153868,
+    "msg": "212 guide channels, 23391 upcoming shows",
     "until": 1798939080
    }
   },
@@ -4513,8 +4513,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409070.550193,
-    "msg": "82 guide channels, 4515 upcoming shows",
+    "time": 1798414671.5204265,
+    "msg": "82 guide channels, 4411 upcoming shows",
     "until": 1798844400
    }
   },
@@ -4531,8 +4531,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409071.3490589,
-    "msg": "173 guide channels, 15922 upcoming shows",
+    "time": 1798414672.4546325,
+    "msg": "173 guide channels, 15683 upcoming shows",
     "until": 1798957800
    }
   },
@@ -4549,9 +4549,9 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409071.9488919,
-    "msg": "157 guide channels, 10337 upcoming shows",
-    "until": 1798615200
+    "time": 1798414673.2927597,
+    "msg": "158 guide channels, 13361 upcoming shows",
+    "until": 1798665300
    }
   },
   {
@@ -4567,8 +4567,8 @@
    "st": {
     "ok": true,
     "fresh": true,
-    "time": 1798409072.3615406,
-    "msg": "551 guide channels, 887 upcoming shows",
+    "time": 1798414673.7823813,
+    "msg": "551 guide channels, 703 upcoming shows",
     "until": 1798480800
    }
   },
@@ -4581,11 +4581,11 @@
    "auto": true,
    "added": 1798304539.9542606,
    "gain": 2,
-   "fails": 2,
+   "fails": 3,
    "st": {
     "ok": false,
     "fresh": true,
-    "time": 1798409072.4341943,
+    "time": 1798414673.8706105,
     "msg": "HTTP Error 404: Not Found",
     "until": 1798502400
    }
@@ -4599,12 +4599,12 @@
    "auto": true,
    "added": 1798304544.8030431,
    "gain": 7,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409076.1847122,
-    "msg": "916 guide channels, 57551 upcoming shows",
+    "time": 1798414678.1695702,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798594200
    }
   },
@@ -4617,12 +4617,12 @@
    "auto": true,
    "added": 1798304558.3855681,
    "gain": 33,
-   "fails": 0,
+   "fails": 1,
    "st": {
-    "ok": true,
+    "ok": false,
     "fresh": true,
-    "time": 1798409082.8868043,
-    "msg": "2136 guide channels, 129014 upcoming shows",
+    "time": 1798414685.7536268,
+    "msg": "HTTP Error 503: Backend.max_conn reached",
     "until": 1798693200
    }
   }
@@ -11148,7 +11148,7 @@
   "https://xmltv.net/xml_files/Perth.xml",
   "https://xmltv.net/xml_files/Sydney.xml"
  ],
- "last_discovery": 1798409294.80456,
+ "last_discovery": 1798414919.5808842,
  "known": 493,
  "cache": {
   "i.mjh.nz": {
@@ -11675,7 +11675,7 @@
    "t": 1798321361.091313,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 12
+   "count": 13
   },
   "https://iptv-epg.org/files/epg-gb.xml.gz": {
    "t": 1798217408.7742193,
@@ -11687,90 +11687,948 @@
    "t": 1798391095.6110628,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 3
+   "count": 4
   },
   "https://raw.githubusercontent.com/DebugDyno/epg-guides/main/guides/dishtv.in.xml": {
-   "t": 1798249392.383355,
-   "kind": "stale",
-   "why": "guide has no upcoming shows",
-   "count": 20
+   "t": 1798414605.4617789,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
   },
   "https://raw.githubusercontent.com/martindidriksen/iptv-epg/main/dr/dr1.xml": {
-   "t": 1798389477.178599,
-   "kind": "stale",
-   "why": "guide has no upcoming shows",
-   "count": 3
+   "t": 1798413083.066805,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
   },
   "https://raw.githubusercontent.com/martindidriksen/iptv-epg/main/dr/dr2.xml": {
    "t": 1798253829.2601793,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 19
+   "count": 20
   },
   "https://raw.githubusercontent.com/DebugDyno/epg-guides/main/guides/airtelxstream.in.xml": {
    "t": 1798391095.4692364,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 3
+   "count": 4
   },
   "https://raw.githubusercontent.com/janlofredy/iptv-epg-playlist/main/epg.xml.gz": {
-   "t": 1798335185.3080318,
-   "kind": "stale",
-   "why": "guide has no upcoming shows",
-   "count": 10
+   "t": 1798414622.2085729,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
   },
   "https://i.mjh.nz/hgtv_go/epg.xml.gz": {
    "t": 1798388906.7452211,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 3
+   "count": 4
   },
   "https://raw.githubusercontent.com/JulioCesarXY/EPG-Plex-Brazil/main/plex_epg_brasil.xml": {
-   "t": 1798390512.8454528,
-   "kind": "stale",
-   "why": "guide has no upcoming shows",
-   "count": 3
-  },
-  "https://raw.githubusercontent.com/mitthu786/tvepg/main/epg.xml.gz": {
-   "t": 1798389861.8669672,
-   "kind": "stale",
-   "why": "guide has no upcoming shows",
-   "count": 3
+   "t": 1798414046.8943624,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
   },
   "https://raw.githubusercontent.com/Shincyann128/iptv-epg/main/epg/epg.xml": {
-   "t": 1798390526.7038789,
-   "kind": "stale",
-   "why": "guide has no upcoming shows",
-   "count": 3
+   "t": 1798414060.055728,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
   },
   "https://raw.githubusercontent.com/satashi2012/epg/main/light-epg.xml.gz": {
-   "t": 1798402727.5803976,
-   "kind": "stale",
-   "why": "guide has no upcoming shows",
-   "count": 2
+   "t": 1798414046.874279,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
   },
   "https://raw.githubusercontent.com/satashi2012/epg/main/epg.xml.gz": {
    "t": 1798402870.7612238,
    "kind": "stale",
    "why": "guide has no upcoming shows",
-   "count": 2
+   "count": 3
   },
   "https://raw.githubusercontent.com/satashi2012/epg/main/ssiptv.xml.gz": {
-   "t": 1798403243.0196257,
-   "kind": "stale",
-   "why": "guide has no upcoming shows",
-   "count": 2
+   "t": 1798414411.0159144,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
   },
   "https://raw.githubusercontent.com/Cabletvunleashed/CTVU-EPG-OWN/main/grab/ext/tv24.se.xml.gz": {
    "t": 1798403638.8879838,
    "kind": "dead",
    "why": "HTTP Error 404: Not Found",
-   "count": 2
+   "count": 3
   },
   "https://raw.githubusercontent.com/JulioCesarXY/EPG-SOULTV/main/soul_tv_guia.xml": {
    "t": 1798407734.6277096,
    "kind": "stale",
    "why": "guide has no upcoming shows",
+   "count": 2
+  },
+  "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_us.m3u": {
+   "t": 1798412349.4350219,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_us.m3u": {
+   "t": 1798412349.4579668,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_playlist.m3u": {
+   "t": 1798412349.4675434,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/PlutoTV/us.xml.gz": {
+   "t": 1798412357.807437,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/Roku/all.xml.gz": {
+   "t": 1798412361.8964715,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/US_guide.xml.gz": {
+   "t": 1798412582.2684438,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/US_local_guide.xml.gz": {
+   "t": 1798412654.528737,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/docs/US_lite.xml.gz": {
+   "t": 1798412657.4428983,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/elevidallc/tv-guide-mirror/main/guides/us.xml": {
+   "t": 1798412663.899345,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/us.xml.gz": {
+   "t": 1798412666.192871,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_uk.m3u8": {
+   "t": 1798412666.5637093,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_gb.m3u": {
+   "t": 1798412666.657529,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml": {
+   "t": 1798412681.1457698,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/Plex/gb.xml.gz": {
+   "t": 1798412683.977755,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/PlutoTV/gb.xml.gz": {
+   "t": 1798412684.2958348,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/SamsungTVPlus/gb.xml.gz": {
+   "t": 1798412684.4439662,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/docs/UK_lite.xml.gz": {
+   "t": 1798412691.5984914,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/gb.xml.gz": {
+   "t": 1798412693.0899763,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_canada.m3u8": {
+   "t": 1798412693.090008,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_ca.m3u": {
+   "t": 1798412693.1549191,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_ca.m3u": {
+   "t": 1798412693.1549416,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/Plex/ca.xml.gz": {
+   "t": 1798412723.239043,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/PlutoTV/ca.xml.gz": {
+   "t": 1798412723.706755,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/elevidallc/tv-guide-mirror/main/guides/ca.xml": {
+   "t": 1798412725.5611844,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/SlickVic78/tivimate-epg/main/super8k-matched.xml.gz": {
+   "t": 1798412843.4594426,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Sports_guide.xml.gz": {
+   "t": 1798413063.4380178,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/docs/Latino_lite.xml.gz": {
+   "t": 1798413073.5726724,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/docs/Sports_guide.xml.gz": {
+   "t": 1798413073.8269305,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml.gz": {
+   "t": 1798413078.1933944,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/quique48/tivimate-epg/main/guides/chicago.xml.gz": {
+   "t": 1798413081.3497803,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/farleyflex/epg-guide/main/epg.xml.gz": {
+   "t": 1798413082.5168083,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/martindidriksen/iptv-epg/main/epg.xml": {
+   "t": 1798413083.0860653,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/atherstone_sd.xml": {
+   "t": 1798413091.2317922,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/brighton_hd.xml": {
+   "t": 1798413107.8237433,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/brighton_sd.xml": {
+   "t": 1798413112.2762692,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/channelisles_hd.xml": {
+   "t": 1798413125.2803662,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/channelisles_sd.xml": {
+   "t": 1798413129.3270493,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/dundee_hd.xml": {
+   "t": 1798413133.4252398,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/eastmidlands_sd.xml": {
+   "t": 1798413145.6755722,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/grampian_hd.xml": {
+   "t": 1798413162.192897,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/htvwest_thamesvalley_hd.xml": {
+   "t": 1798413191.991127,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/htvwest_thamesvalley_sd.xml": {
+   "t": 1798413196.079482,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/london_hd.xml": {
+   "t": 1798413213.2066598,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/meridiansoutheast_hd.xml": {
+   "t": 1798413259.396544,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/meridiansoutheast_sd.xml": {
+   "t": 1798413263.4617639,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/norfolk_hd.xml": {
+   "t": 1798413275.7246337,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/northwestyorkshire_hd.xml": {
+   "t": 1798413292.033327,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/oxford_hd.xml": {
+   "t": 1798413308.4089084,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/scarborough_hd.xml": {
+   "t": 1798413331.4101422,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/scottisheast_hd.xml": {
+   "t": 1798413339.5289698,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/scottisheast_sd.xml": {
+   "t": 1798413343.5986233,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/sheffield_sd.xml": {
+   "t": 1798413359.8549948,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/southlakeland_hd.xml": {
+   "t": 1798413363.9149806,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/southlakeland_sd.xml": {
+   "t": 1798413368.0150156,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/southyorkshire_hd.xml": {
+   "t": 1798413372.0818,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/tees_sd.xml": {
+   "t": 1798413384.3571165,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/thamesvalley_hd.xml": {
+   "t": 1798413388.4230397,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/tring_sd.xml": {
+   "t": 1798413400.6995492,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/tyne_hd.xml": {
+   "t": 1798413404.780766,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/tyne_sd.xml": {
+   "t": 1798413408.8641682,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/wales_hd.xml": {
+   "t": 1798413412.8914933,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/wales_sd.xml": {
+   "t": 1798413416.904749,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/westanglia_hd.xml": {
+   "t": 1798413420.9791627,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/westcountry_hd.xml": {
+   "t": 1798413429.1403077,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/westdorset_hd.xml": {
+   "t": 1798413433.2074623,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/waastudios/Cathy-epg/master/data/epg.xml.gz": {
+   "t": 1798413446.357035,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/elevidallc/tv-guide-mirror/main/guides/pt.xml": {
+   "t": 1798413448.5720072,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/CCSH/IPTV/main/e.xml.gz": {
+   "t": 1798413453.4959736,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/nzau/epg.xml.gz": {
+   "t": 1798413461.3791394,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/au/Perth/epg.xml.gz": {
+   "t": 1798413468.2626293,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/au/Sydney/epg.xml.gz": {
+   "t": 1798413468.9569468,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/au/Darwin/epg.xml.gz": {
+   "t": 1798413479.568854,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://epg.pw/xmltv/epg_VN.xml.gz": {
+   "t": 1798413491.5232356,
+   "kind": "stale",
+   "why": "guide has no upcoming shows",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/all.xml": {
+   "t": 1798413502.7641332,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/au/all/epg.xml": {
+   "t": 1798413508.034326,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/gloucester_sd.xml": {
+   "t": 1798413528.3736,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/htvwest_sd.xml": {
+   "t": 1798413532.4306352,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Permanently/sky-epg-xmltv/main/guides/westcountry_sd.xml": {
+   "t": 1798413536.4964547,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/quique48/tivimate-epg/main/guides/layerseven.xml.gz": {
+   "t": 1798413584.759874,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/quique48/tivimate-epg/main/guides/sports.xml": {
+   "t": 1798413584.998836,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-meo-pt.xml.gz": {
+   "t": 1798413587.5884025,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-vodafone-pt.xml.gz": {
+   "t": 1798413588.470414,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Robync27/personal-epg/main/public/epg.xml.gz": {
+   "t": 1798413592.134957,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.xml": {
+   "t": 1798413601.289648,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/Plex/all.xml.gz": {
+   "t": 1798413615.7818537,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/au/Adelaide/epg.xml.gz": {
+   "t": 1798413707.9636295,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Animenosekai/japanterebi-xmltv/main/guide.xml": {
+   "t": 1798413768.8577619,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/AqFad2811/epg/main/epg.xml": {
+   "t": 1798413770.852557,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/docs/US_guide.xml.gz": {
+   "t": 1798413903.2138975,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/quique48/tivimate-epg/main/guides/gb.xml.gz": {
+   "t": 1798413913.8533223,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/tv1973/xmltv_uk/master/epg.xml": {
+   "t": 1798413915.014606,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/docs/UK_guide.xml.gz": {
+   "t": 1798413922.951975,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/pfk2027/tv-epg/main/epg.xml.gz": {
+   "t": 1798413926.1433084,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/yuvakmandaldhyari-alt/my-epg/main/guide.xml": {
+   "t": 1798413996.8946133,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/docs/Latino_guide.xml.gz": {
+   "t": 1798414005.6797369,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-main.xml.gz": {
+   "t": 1798414007.9081595,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Rootzpower/epg/main/epg/epg-orangetv-orange-es.xml.gz": {
+   "t": 1798414009.0029244,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/KipkoechVictor3/MyEPG/main/combined_epg.xml.gz": {
+   "t": 1798414023.95493,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml": {
+   "t": 1798414043.6428077,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Vachler/iptv-epg/main/epg.xml": {
+   "t": 1798414056.870261,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Gabriel-A-Gama/GamaTV-EPG/main/guides/brasil.xml": {
+   "t": 1798414083.2883651,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/ariel-figue/my-epg/main/docs/guide.xml": {
+   "t": 1798414088.428017,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/epg.xml": {
+   "t": 1798414090.457565,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/juanfadev/streamvault-epg-es/main/guide.xml.gz": {
+   "t": 1798414153.2370675,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Animenosekai/japanterebi-xmltv/main/partial/guide%40skyperfectv.xml": {
+   "t": 1798414156.1792126,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Animenosekai/japanterebi-xmltv/main/partial/guide%40jcom.xml": {
+   "t": 1798414156.4527225,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Robync27/personal-epg/main/Canada_EPG.xml.gz": {
+   "t": 1798414160.0805533,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/JonaDev2026/xvb-playlists/main/epg/xvb-SamTv.xml": {
+   "t": 1798414162.423917,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/ccm789/epg/main/epg_sgmy.xml": {
+   "t": 1798414169.0496273,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://i.mjh.nz/SkyGo/epg.xml.gz": {
+   "t": 1798414175.2213154,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/WildContagion/xmltv/main/guide/USA-C-BAND-DEFAULT.xml": {
+   "t": 1798414175.5946295,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/CesarOvies/EPG-AutoAdjusted/main/output/epg.xml": {
+   "t": 1798414176.693776,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/epg2.xml.gz": {
+   "t": 1798414268.9862747,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/YoavR1/hot-family-epg/main/guide.xml.gz": {
+   "t": 1798414311.2502737,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/wzy80119-cell/wsgc-EPG/main/EPG/wsgc-desc.xml.gz": {
+   "t": 1798414347.0312681,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/jondrover/epg/main/epg.xml.gz": {
+   "t": 1798414384.6442554,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/fasill232323-cloud/fasel-tv-guide/main/guide-review.xml": {
+   "t": 1798414385.9963741,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/criand81-art/EPG/main/ZusEPG_Romania_corectat.xml": {
+   "t": 1798414401.6062229,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/arkulkarni/xmltv-guide/main/guide.xml": {
+   "t": 1798414404.8091507,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/impacted56/tv-guide-xmltv/main/filtered_tv_guide.xml.gz": {
+   "t": 1798414413.9081361,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/afriafri/tv-epg/main/epg.xml.gz": {
+   "t": 1798414423.965399,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Cabletvunleashed/CTVU-EPG-OWN/main/epg.xml.gz": {
+   "t": 1798414458.0952065,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Cabletvunleashed/CTVU-EPG-OWN/main/grab/guide.xml.gz": {
+   "t": 1798414464.313793,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/Cabletvunleashed/CTVU-EPG-OWN/main/grab/ext/programetv.ro.xml.gz": {
+   "t": 1798414466.4128304,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/QingYan1012/streamtv-sources/main/epg.xml.gz": {
+   "t": 1798414572.3261838,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/runntv.xml": {
+   "t": 1798414573.7157583,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/riverpso/epg/main/epg-directv.us.xml.gz": {
+   "t": 1798414577.2931557,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/riverpso/epg/main/epg-xfinity.us.xml.gz": {
+   "t": 1798414579.7916188,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/riverpso/epg/main/epg-sky.uk.xml.gz": {
+   "t": 1798414585.9136782,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/riverpso/epg/main/epg-rogers.ca.xml.gz": {
+   "t": 1798414592.0870106,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/riverpso/epg/main/epg-bell.ca.xml.gz": {
+   "t": 1798414594.1674292,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/mateodd1/VodafoneEPG/main/epg1.xml.gz": {
+   "t": 1798414600.2499845,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/mateodd1/MovistarEPG/main/epg1.xml.gz": {
+   "t": 1798414600.3900228,
+   "kind": "stale",
+   "why": "guide has no upcoming shows",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/vzy.xml": {
+   "t": 1798414601.159957,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/m3bdelaziz-netizen/amwaj-epg/main/arabic-tv.xml": {
+   "t": 1798414602.8716552,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/riverpso/epg/main/epg-vodafone.pt.xml.gz": {
+   "t": 1798414612.0700438,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/jmbozo/iptv-lista/main/epg/chile.xml.gz": {
+   "t": 1798414614.0851488,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/jeffersonjtf/iptv_tivimate/main/guide.xml": {
+   "t": 1798414618.5754626,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/tataplaysmart.xml": {
+   "t": 1798414632.9253604,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/satoshi2003/epg/main/light-epg.xml.gz": {
+   "t": 1798414637.6412106,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/satoshi2003/epg/main/epg.xml.gz": {
+   "t": 1798414639.4406023,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/ali-vcs/bein-mena-epg/main/docs/guide.xml": {
+   "t": 1798414651.0456676,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/tataplay.xml": {
+   "t": 1798414678.1696131,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
+   "count": 1
+  },
+  "https://raw.githubusercontent.com/asbirdsell/tivimate-epg/main/guide.xml.gz": {
+   "t": 1798414685.7536705,
+   "kind": "dead",
+   "why": "HTTP Error 503: Backend.max_conn reached",
    "count": 1
   }
  },
@@ -12145,14 +13003,14 @@
  "last_good_shows": 1958377,
  "guard_trips": 0,
  "good_sizes": {
-  "epg-uk.xml.gz": 13563125,
-  "playlist.m3u": 4529023,
-  "epg.xml.gz": 19037079,
-  "epg-full.xml.gz": 237622822,
-  "epg-lite.xml.gz": 22280741,
-  "epg-ca.xml.gz": 17104125,
-  "epg-week.xml.gz": 44361887,
-  "epg-us.xml.gz": 141087044
+  "epg-full.xml.gz": 233037860,
+  "playlist.m3u": 4533964,
+  "epg.xml.gz": 18836963,
+  "epg-us.xml.gz": 136093766,
+  "epg-ca.xml.gz": 18042577,
+  "epg-lite.xml.gz": 22093119,
+  "epg-uk.xml.gz": 13522121,
+  "epg-week.xml.gz": 43904428
  },
  "guard_since": 0,
  "health_recent": [
@@ -12415,65 +13273,69 @@
   [
    1798411041,
    2558
+  ],
+  [
+   1798416668,
+   2557
   ]
  ],
- "health_lost_week": 26,
+ "health_lost_week": 27,
  "nhl_fix": {
   "1ebcf8d2 Sportsnet.West.HD.ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "1ebcf8d2 Sportsnet.East.ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "1ebcf8d2 Sportsnet.(Pacific).HD.ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "1ebcf8d2 Sportsnet.(Pacific).ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "1ebcf8d2 Sportsnet.Ontario.HD.ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "1ebcf8d2 Sportsnet.East.HD.ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "78306880 SportsnetEast.ca": [
    0,
-   1798409338
+   1798414971
   ],
   "78306880 SportsnetOntario.ca": [
    0,
-   1798409338
+   1798414971
   ],
   "78306880 SportsnetPacific.ca": [
    0,
-   1798409338
+   1798414971
   ],
   "78306880 SportsnetWest.ca": [
    0,
-   1798409338
+   1798414971
   ],
   "736dd003 sportsnetontario.ca": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 Sportsnet.Ontario.HD.ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 sportsnet.ontario.hd.ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 sportsnetontario": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 SportsnetOntario.ca": [
    0,
@@ -12481,27 +13343,27 @@
   ],
   "736dd003 sportsnetpacific.ca": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 Sportsnet.(Pacific).HD.ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 sportsnet.(pacific).hd.ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 sportsnetpacific": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 Sportsnet.(Pacific).ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 sportsnet.(pacific).ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 SportsnetPacific.ca": [
    0,
@@ -12509,27 +13371,27 @@
   ],
   "736dd003 sportsneteast.ca": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 Sportsnet.East.ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 sportsnet.east.ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 sportsneteast": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 Sportsnet.East.HD.ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 sportsnet.east.hd.ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 SportsnetEast.ca": [
    0,
@@ -12537,19 +13399,19 @@
   ],
   "736dd003 sportsnetwest.ca": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 Sportsnet.West.HD.ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 sportsnet.west.hd.ca2": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 sportsnetwest": [
    0,
-   1798409338
+   1798414972
   ],
   "736dd003 SportsnetWest.ca": [
    0,
@@ -12557,83 +13419,83 @@
   ],
   "45074959 SportsnetOntario.ca": [
    0,
-   1798409338
+   1798414972
   ],
   "45074959 SportsnetEast.ca": [
    0,
-   1798409338
+   1798414972
   ],
   "45074959 SportsnetPacific.ca": [
    0,
-   1798409338
+   1798414972
   ],
   "45074959 SportsnetWest.ca": [
    0,
-   1798409338
+   1798414972
   ],
   "2c074dc1 Sportsnet.West.HD.ca2": [
    0,
-   1798409339
+   1798414972
   ],
   "2c074dc1 Sportsnet.East.ca2": [
    0,
-   1798409339
+   1798414972
   ],
   "2c074dc1 Sportsnet.(Pacific).HD.ca2": [
    0,
-   1798409339
+   1798414972
   ],
   "2c074dc1 Sportsnet.(Pacific).ca2": [
    0,
-   1798409339
+   1798414972
   ],
   "2c074dc1 Sportsnet.Ontario.HD.ca2": [
    0,
-   1798409339
+   1798414972
   ],
   "2c074dc1 Sportsnet.East.HD.ca2": [
    0,
-   1798409339
+   1798414972
   ],
   "aa4fd840 Sportsnet.West.HD.ca2": [
    0,
-   1798409340
+   1798414973
   ],
   "aa4fd840 Sportsnet.East.ca2": [
    0,
-   1798409340
+   1798414973
   ],
   "aa4fd840 Sportsnet.(Pacific).HD.ca2": [
    0,
-   1798409340
+   1798414973
   ],
   "aa4fd840 Sportsnet.(Pacific).ca2": [
    0,
-   1798409340
+   1798414973
   ],
   "aa4fd840 Sportsnet.Ontario.HD.ca2": [
    0,
-   1798409340
+   1798414973
   ],
   "aa4fd840 Sportsnet.East.HD.ca2": [
    0,
-   1798409340
+   1798414973
   ],
   "a19ff40e Sportsnet.Ontario.HD.ca2": [
    0,
-   1798409340
+   1798414973
   ],
   "a19ff40e Sportsnet.West.HD.ca2": [
    0,
-   1798409340
+   1798414973
   ],
   "a19ff40e Sportsnet.(Pacific).HD.ca2": [
    0,
-   1798409340
+   1798414973
   ],
   "d8da3ac4 SportsnetWest.ca": [
    0,
-   1798409339
+   1798414972
   ],
   "a89d5e9e Sportsnet.West.HD.ca2": [
    0,
@@ -12653,143 +13515,143 @@
   ],
   "ae5ff8b4 SportsnetOntario.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "ae5ff8b4 SportsnetEast.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "ae5ff8b4 SportsnetWest.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "ae5ff8b4 sportsneteast.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "ae5ff8b4 sportsnetontario.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "ae5ff8b4 sportsnetwest.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "af067405 SportsnetOntario.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "af067405 SportsnetPacific.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "ae5ff8b4 SportsnetPacific.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "aa8d9266 SportsnetEast.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "aa8d9266 SportsnetOntario.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "aa8d9266 SportsnetPacific.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "aa8d9266 SportsnetWest.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a80affbf sportsneteast.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a80affbf sportsnetontario.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a80affbf sportsnetpacific.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a80affbf sportsnetwest.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "d8da3ac4 SportsnetEast.ca": [
    0,
-   1798409339
+   1798414972
   ],
   "d8da3ac4 SportsnetOntario.ca": [
    0,
-   1798409339
+   1798414972
   ],
   "d8da3ac4 SportsnetPacific.ca": [
    0,
-   1798409339
+   1798414972
   ],
   "a6f00df0 SportsnetEast.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a6f00df0 SportsnetOntario.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a6f00df0 SportsnetWest.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a6f00df0 SportsnetPacific.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a8494c58 SportsnetEast.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a8494c58 SportsnetOntario.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a8494c58 SportsnetPacific.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a8494c58 SportsnetWest.ca": [
    0,
-   1798409340
+   1798414974
   ],
   "a8494c58 Sportsnet.West.HD.ca2": [
    0,
-   1798409340
+   1798414974
   ],
   "af137c9c Sportsnet.West.HD.ca2": [
    0,
-   1798409341
+   1798414975
   ],
   "af137c9c Sportsnet.(Pacific).HD.ca2": [
    0,
-   1798409341
+   1798414975
   ],
   "af137c9c Sportsnet.(Pacific).ca2": [
    0,
-   1798409341
+   1798414975
   ],
   "af137c9c Sportsnet.East.HD.ca2": [
    0,
-   1798409341
+   1798414975
   ],
   "af137c9c Sportsnet.East.ca2": [
    0,
-   1798409341
+   1798414975
   ],
   "af137c9c Sportsnet.Ontario.HD.ca2": [
    0,
-   1798409341
+   1798414975
   ],
   "a8936827 Sportsnet.Ontario.HD.ca2": [
    0,
@@ -12825,35 +13687,35 @@
   ],
   "acff01e2 Sportsnet.Ontario.HD.ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "acff01e2 Sportsnet.East.ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "acff01e2 Sportsnet.(Pacific).ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "acff01e2 Sportsnet.West.HD.ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "a7c06e19 Sportsnet.Ontario.HD.ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "a7c06e19 Sportsnet.East.ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "a7c06e19 Sportsnet.(Pacific).ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "a7c06e19 Sportsnet.West.HD.ca2": [
    0,
-   1798409338
+   1798414971
   ],
   "ae5ff8b4 sportsnetpacific.ca": [
    0,
@@ -12861,11 +13723,11 @@
   ],
   "78306880 sportsnetontario(alt.)minussponet2t.ca": [
    0,
-   1798409338
+   1798414971
   ],
   "abfc6fcb sportsnetontario.bm": [
    0,
-   1798409341
+   1798414975
   ]
  },
  "plays": {
